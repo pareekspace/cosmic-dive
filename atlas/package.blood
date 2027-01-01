@@ -1,0 +1,10 @@
+/// Gaia DR4 browser viewer using the official blood-web host.
+Package {
+    name: "atlas"
+    src: "."
+    entry: "atlas.root"
+    deps: [Dep { name: "science" }, Dep { name: "field" }, Dep { name: "web", caps: [] }]
+    caps: []
+    test_caps: []
+    ffi: Ffi { symbols: ["bw_*"] }
+}

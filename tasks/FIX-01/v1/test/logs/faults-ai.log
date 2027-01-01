@@ -1,0 +1,5 @@
+data-reversed-moon | ephemeris 2x | FAIL Moon all 571041579501.1891 mm, RMS 334373166610.23773, limit 10
+data-reversed-moon | earth 2x | FAIL Error: Moon knots changed
+data-reversed-triton | satellites 2x | FAIL Triton knots are not the source values
+data-moon-rate | ephemeris 2x | FAIL Moon 3135.9572154432917 arcsec
+data-moon-rate | orientation 2x | FAIL Error: Moon knots 450.6315120000142 arcsec

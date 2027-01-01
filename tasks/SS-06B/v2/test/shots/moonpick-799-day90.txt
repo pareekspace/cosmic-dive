@@ -1,0 +1,2 @@
+Uranus 2027-03-29 labels 38 (Ariel, Miranda, Oberon, Umbriel, Titania), worst 0.005 px; markers worst 0.000 px; picks 7, 2 of them on the label (Ariel, Miranda, Oberon, Umbriel); picks while playing 6
+RESULT PASS

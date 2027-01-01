@@ -1,0 +1,18 @@
+namespace science
+
+@derive(Copy)
+pub struct Position { pub x: f64, pub y: f64, pub z: f64, pub pc: f64 }
+
+/// ICRS barycentric axes: +X RA 0, +Y RA 90, +Z north celestial pole.
+/// Simple inverse observed parallax, not a posterior distance estimate.
+pub fn cartesian(ra_deg: f64, dec_deg: f64, mas: f64) -> Option<Position> {
+    if !(ra_deg >= 0.0 && ra_deg < 360.0 && dec_deg >= -90.0 && dec_deg <= 90.0 && mas > 0.0) {
+        return .None
+    }
+    let radians: f64 = 0.017453292519943295
+    let a = ra_deg * radians
+    let d = dec_deg * radians
+    let r = 1000.0 / mas
+    let xy = r * std.f64.cos(d)
+    .Some(Position { x: xy * std.f64.cos(a), y: xy * std.f64.sin(a), z: r * std.f64.sin(d), pc: r })
+}

@@ -1,0 +1,16 @@
+-6.60 easternmost land lon -34.937
+-6.69 easternmost land lon -34.937
+-6.78 easternmost land lon -34.937
+-6.86 easternmost land lon -34.849
+-6.95 easternmost land lon -34.849
+-7.04 easternmost land lon -34.893
+-7.13 easternmost land lon -34.805
+-7.22 easternmost land lon -34.805
+-7.30 easternmost land lon -34.805
+-7.39 easternmost land lon -34.805
+-7.48 easternmost land lon -34.805
+-7.57 easternmost land lon -34.805
+-7.65 easternmost land lon -34.849
+-7.74 easternmost land lon -34.805
+-7.83 easternmost land lon -34.849
+-7.92 easternmost land lon -34.805

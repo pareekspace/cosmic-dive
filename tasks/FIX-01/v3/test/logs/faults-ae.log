@@ -1,0 +1,5 @@
+label-one-way | clock 2x | FAIL Earth label at 0: Mean radius6,371 km Earth orientation: long-range estimate, lower accuracy (about 2 arcseconds, 60 m) From Sun0.983 AU
+hash-week-off | ephemeris 2x | FAIL Accepted one flipped bit
+hash-manifest-off | ephemeris 2x | FAIL Accepted manifest with a flipped bit
+hash-js-skipped | ephemeris 2x | FAIL SHA-256 of 
+never-drops | ephemeris 2x | FAIL Held 0,1,11,12 at 7862400

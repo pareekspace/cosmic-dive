@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cosmic Dive · Universe explorer</title><script>
+// A browser asks for a script or style only once per page. If the connection loses one, the page
+// reloads itself after a short wait, at most three times, as load.js does for every other file.
+// An HTTP error is final. Then the message names the file.
+const page=document.documentElement.dataset;
+let loaded=false;
+function reportLoss(text){
+ page.failure=text+'. Reload the page to try again.';
+ const status=document.getElementById('status');
+ if(status){
+  // Keep an error in view even when the missing file was the style itself.
+  if(!document.querySelector('link[rel=stylesheet]')?.sheet)
+   status.style.cssText='position:fixed;inset:1em 1em auto;z-index:10;background:#061321;color:white;padding:1em';
+  status.hidden=false;status.textContent=page.failure;
+ }
+ dispatchEvent(new Event('resourcefailure'));
+}
+function resetRetries(){try{delete sessionStorage.lost}catch{}}
+function lost(url){
+ if(page.lost)return;
+ const duringStartup=!loaded;
+ page.lost=url;
+ setTimeout(()=>{ // The browser's record of the request may come after the error.
+  const own=performance.getEntriesByType('resource').filter(e=>/\.(js|css)\b/.test(e.name)),refused=own.find(e=>e.responseStatus>=400);
+  // If the browser cannot tell a refusal from a drop, stop rather than repeat a possible 404.
+  if(duringStartup&&!refused&&window.PerformanceResourceTiming&&'responseStatus' in PerformanceResourceTiming.prototype){
+   try{
+    const n=Number(sessionStorage.lost||0);
+    if(Number.isInteger(n)&&n>=0&&n<3){
+     sessionStorage.lost=String(n+1);
+     if(sessionStorage.lost===String(n+1)){
+      setTimeout(()=>location.reload(),[150,500,1500][n]);
+      return;
+     }
+    }
+   }catch{} // Access blocked or storage full.
+  }
+  resetRetries();
+  const culprit=(refused??own.find(e=>e.responseStatus===0))?.name,file=new URL(culprit??url).pathname.split('/').pop();
+  const name=culprit||/css$/.test(file)?file:file+' or a script it uses';
+  reportLoss(refused?'Unavailable: '+name:'Could not load '+name+': the connection failed');
+ },100);
+}
+// The browser, rather than load.js, requests CSS and modules. A stall fires no error event.
+const watchdog=setTimeout(()=>{
+ if(!page.lost){
+  page.lost='startup';
+  // A stalled render-blocking style would also hide this message.
+  const css=document.querySelector('link[rel=stylesheet]');
+  if(css&&!css.sheet)css.remove();
+  reportLoss('Timed out loading the explorer script or style');
+ }
+},10000);
+addEventListener('load',()=>{loaded=true;clearTimeout(watchdog);if(!page.lost)resetRetries()});
+</script>
+<link rel="stylesheet" href="explorer.css?v=controls2" onerror="lost(this.href)">
+</head>
+<body>
+<canvas id="space" aria-label="Three-dimensional solar system. Drag to orbit, scroll or pinch to zoom."></canvas>
+<svg id="paths" aria-hidden="true"><path/></svg>
+<div id="labels"></div>
+<header>
+<div class="brand"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="12"/><ellipse cx="20" cy="20" rx="21" ry="6" transform="rotate(-36 20 20)"/><circle cx="33" cy="8" r="2.5" fill="currentColor"/></svg>COSMIC DIVE</div>
+<div id="finder"><label><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="search" aria-label="Search planets, moons, stars or Gaia DR4 ID" placeholder="Find a planet, star or Gaia ID" autocomplete="off"><kbd>/</kbd></label><div id="results" hidden></div></div>
+<div class="actions">
+<button id="layers" aria-expanded="false" aria-label="Layers"><svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><span>Layers</span></button>
+<button id="fullscreen" aria-label="Toggle fullscreen" title="Fullscreen (F)"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+</div>
+</header>
+<aside id="options" hidden>
+<strong>Scene layers</strong>
+<label><input id="gaia" type="checkbox" checked> Gaia DR4 · 100,000 sources</label>
+<small id="coverage">All sky · parallax ≥12 mas. Replaces the illustrative sky.</small>
+<label><input id="names" type="checkbox" checked> Object labels</label>
+<label for="scale">Scale</label>
+<select id="scale" aria-describedby="scaleNote"><option value="enhanced">Enhanced visibility</option><option value="true">True scale</option></select>
+<small id="scaleNote">Enhanced visibility adds rings around small moons. Both modes keep physical sizes and distances.</small>
+<label><input id="trails" type="checkbox" checked> Trails for the TDB day</label>
+<fieldset id="moonFilters"><legend>Moon markers and destinations</legend></fieldset>
+<small>Zoom out and orbit the planet to follow wider paths, or search for a moon to center it.</small>
+<a href="coverage.html">Sampling coverage ↗</a><a href="gaia.html">Open scientific atlas ↗</a>
+</aside>
+<main id="panel">
+<div id="type" class="eyebrow"></div><h1 id="title">Earth</h1>
+<div id="facts"></div><div id="accuracy" hidden>Earth orientation · lower accuracy</div>
+<button id="details">Object details <span>↗</span></button>
+<div id="ruler"><span></span><div></div></div>
+</main>
+<div id="tools">
+<button id="near" title="Nearby stars (N)" aria-label="Nearby stars">✧</button>
+<button id="focus" title="Refocus (R)" aria-label="Refocus destination">◎</button>
+<button id="home" title="Return to Earth (H)" aria-label="Return to Earth"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8v10h-6v-7H9v7H3z"/></svg></button>
+<button id="system" title="Solar system overview (O)" aria-label="Solar system overview"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="21" cy="12" r="2" fill="currentColor"/></svg></button>
+<button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button>
+</div>
+<section id="bottom">
+<div id="marsPanel" hidden>
+ <button id="play">Play ×600</button>
+ <select id="speed" aria-label="Playback speed"><option value="1">×1</option><option value="60">×60</option><option value="600" selected>×600</option><option value="3600">×3,600</option><option value="86400">×86,400</option></select>
+ <input aria-label="Seconds of the TDB day" id="elapsed" type="range" min="0" max="86399" value="0">
+ <span class="stamp"><output id="clock"></output> TDB</span>
+ <button id="previousDay" aria-label="Previous day" title="Previous day">‹</button>
+ <input type="date" id="date" aria-label="TDB date" title="Type a date, then press Enter" min="2026-12-29" max="2027-03-29" value="2026-12-29">
+ <button id="nextDay" aria-label="Next day" title="Next day">›</button>
+ <button id="now">Now</button>
+ <small id="markerNote">Marker rings, not to scale</small>
+</div>
+<div id="hint">Drag to orbit <i></i> Scroll to zoom <i></i> Select a destination</div>
+<div id="trips"><button id="local">Solar system</button><button id="stellar">Nearby stars</button></div><div id="dock"><nav aria-label="Destinations"></nav></div>
+<footer><span id="credit">JPL HORIZONS &nbsp; / &nbsp; 28 DEC 2026 23:58:50 UTC</span><button id="sources">Illustrative imagery · Sources & controls</button></footer>
+</section>
+<dialog id="modal"><button id="close" aria-label="Close">×</button><div id="content"></div></dialog>
+<div id="messages">
+<div id="status" role="status">Loading Earth…</div>
+<div id="notice" role="status" aria-atomic="true"></div>
+</div>
+<script type="module" src="explorer.js?v=controls6" onerror="lost(this.src)"></script>
+</body></html>

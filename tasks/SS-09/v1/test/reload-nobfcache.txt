@@ -1,0 +1,14 @@
+0-before controls: {"speed":"86400","play":"Play ×86400","scale":"true","note":"True scale, no marker rings","trails":false,"names":false,"gaia":false,"jupiter":true,"slider":"0","date":"2026-12-29 00:00:00","persisted":true,"type":"navigate"}
+0-before behaviour: {"rings":0,"labels":0,"trail":0,"stars":0,"starsAtOnce":0,"rate":85359,"playText":"Play ×86400"}
+1-reload controls: {"speed":"600","play":"Play ×600","scale":"enhanced","note":"Marker rings, not to scale","trails":true,"names":true,"gaia":true,"jupiter":true,"slider":"0","date":"2026-12-29 00:00:00","persisted":false,"type":"reload"}
+1-reload behaviour: {"rings":3,"labels":4,"trail":6960,"stars":100000,"starsAtOnce":100000,"rate":594,"playText":"Play ×600"}
+1-reload: choosing the shown speed again leaves Play ×1
+2-fresh navigation controls: {"speed":"600","play":"Play ×600","scale":"enhanced","note":"Marker rings, not to scale","trails":true,"names":true,"gaia":true,"jupiter":true,"slider":"0","date":"2026-12-29 00:00:00","persisted":false,"type":"navigate"}
+left to /coverage.html
+3-back controls: {"speed":"86400","play":"Play ×600","scale":"true","note":"Marker rings, not to scale","trails":false,"names":false,"gaia":false,"jupiter":true,"slider":"0","date":"2026-12-29 00:00:00","persisted":false,"type":"back_forward"}
+3-back behaviour: {"rings":0,"labels":0,"trail":0,"stars":0,"starsAtOnce":0,"rate":596,"playText":"Play ×600"}
+FAIL 3-back: the speed control does not match the behaviour
+FAIL 3-back: the play control does not match the behaviour
+FAIL 3-back: the note control does not match the behaviour
+GL errors [] | console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18700/favicon.ico"] | requests 314 refused or remote [[404,"http://127.0.0.1:18700/favicon.ico"]]
+checks 87 RESULT FAIL 3

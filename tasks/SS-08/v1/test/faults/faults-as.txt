@@ -1,0 +1,8 @@
+w-text-time-s0 | weeks 2x | FAIL Mercury details have another time: Mercury
+w-text-time-s6 | weeks 2x | FAIL Mercury details have another time: Mercury
+w-credit-bad | weeks 2x | FAIL UTC JPL HORIZONS  /  26 MAR 2027 22:48:49 UTC, expected 26 Mar 2027 22:48:50 UTC
+p-skip-body | weeks 2x | FAIL Last week, by a seek: position from the Sun covers 28 of 29: 199,299,301,399,401,402,499,501,502,503,504,599,601,602,603,605,606,608,699,701,702,703,704,705,799,801,802,899
+p-skip-marker | weeks 2x | FAIL First week, by a seek: marker covers 20 of 21: 301,401,402,501,502,503,504,601,602,603,604,605,606,608,701,702,703,704,801,802
+p-skip-visit | weeks 2x | FAIL position from the Sun: 116 cases, expected 145
+p-count-twice | weeks 2x | FAIL light counted twice: 299
+p-light-reference-still | weeks 2x | FAIL light of Mercury at 3911400 s is too near an older value: 0 limits

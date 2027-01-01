@@ -1,0 +1,1 @@
+Every published ID, position and photometry pair matched its archive record.

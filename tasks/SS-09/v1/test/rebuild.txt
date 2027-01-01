@@ -1,0 +1,41 @@
+$ check_sample.py
+Every published ID, position and photometry pair matched its archive record.
+exit 0
+$ coverage_check.py
+{'rows': 100000, 'north': 100000, 'south': 0, 'declination_deg': [35.77130153467457, 78.23681869905494], 'parallax_mas': [2.0000005180360727, 128.3025789203957], 'missing_rv': 59542, 'occupied_order3': 17, 'occupied_equal_area': 20, 'min_median_max': [0, 0.0, 18772]}
+{'rows': 100000, 'north': 49829, 'south': 50171, 'declination_deg': [-89.47740340828054, 89.63757592543675], 'parallax_mas': [12.000062644000746, 768.0238494578335], 'missing_rv': 31116, 'occupied_order3': 768, 'occupied_equal_area': 384, 'min_median_max': [87, 130.0, 228]}
+exit 0
+coverage.json identical
+$ .sky-tools/spice/venv/bin/python acquisition/ephemeris.py
+week 1219888 bytes, manifest 45958 5936577aad213aeee484cd17cdcf67a984fdf8727161c2b05784ec2a2668f566
+exit 0
+$ .sky-tools/spice/venv/bin/python acquisition/satellites.py
+exit 0
+$ python3 acquisition/horizons.py
+Saturn [1365180601.563913, 332828226.8144343, 78677867.13633849]
+Uranus [1288830995.512115, 2392382989.118375, 1029553898.851703]
+Neptune [4461163464.218821, 270848533.8608747, -202005.9007491803]
+exit 0
+$ ruby --disable-gems acquisition/earth.rb
+exit 0
+$ ruby --disable-gems acquisition/mars.rb
+exit 0
+$ ruby --disable-gems acquisition/planets.rb
+exit 0
+$ ruby --disable-gems acquisition/orientation.rb
+exit 0
+$ ruby --disable-gems acquisition/check_sun.rb
+exit 0
+$ python3 acquisition/allsky.py
+40-None https://gaia.aip.de/tap/async/169f5f8b-b598-4df7-846a-f2a700900a3b
+3700
+130324 candidates; 100000 selected
+exit 0
+$ python3 acquisition/prepare.py
+exit 0
+$ python3 acquisition/coverage_check.py
+{'rows': 100000, 'north': 100000, 'south': 0, 'declination_deg': [35.77130153467457, 78.23681869905494], 'parallax_mas': [2.0000005180360727, 128.3025789203957], 'missing_rv': 59542, 'occupied_order3': 17, 'occupied_equal_area': 20, 'min_median_max': [0, 0.0, 18772]}
+{'rows': 100000, 'north': 49829, 'south': 50171, 'declination_deg': [-89.47740340828054, 89.63757592543675], 'parallax_mas': [12.000062644000746, 768.0238494578335], 'missing_rv': 31116, 'occupied_order3': 768, 'occupied_equal_area': 384, 'min_median_max': [87, 130.0, 228]}
+exit 0
+$ diff -rq public
+public folder identical to the shipped one

@@ -1,0 +1,21 @@
+2026-12-29-earth JPL HORIZONS  /  28 DEC 2026 23:58:50 UTC | Mean radius6,371 km From Sun0.983 AU | 
+2026-12-29-moon JPL HORIZONS  /  28 DEC 2026 23:58:50 UTC | Mean radius1,737.5 km From Earth374,214.4 km | 
+2026-12-29-jupiter JPL HORIZONS  /  28 DEC 2026 23:58:50 UTC | Mean radius69,911 km From Sun5.335 AU | 
+2026-12-29-mimas JPL HORIZONS  /  28 DEC 2026 23:58:50 UTC | Volume radius198.2 km ParentSaturn | 
+2026-12-29-saturn-system JPL HORIZONS  /  28 DEC 2026 23:58:50 UTC | Mean radius58,232 km From Sun9.408 AU | 
+2026-12-31-earth JPL HORIZONS  /  31 DEC 2026 12:34:56 UTC | Mean radius6,371 km From Sun0.983 AU | 
+2026-12-31-saturn-system JPL HORIZONS  /  31 DEC 2026 12:34:56 UTC | Mean radius58,232 km From Sun9.407 AU | 
+2027-02-14-earth JPL HORIZONS  /  14 FEB 2027 11:58:50 UTC | Mean radius6,371 km From Sun0.987 AU | 
+2027-02-14-moon JPL HORIZONS  /  14 FEB 2027 11:58:50 UTC | Mean radius1,737.5 km From Earth374,979 km | 
+2027-02-14-jupiter JPL HORIZONS  /  14 FEB 2027 11:58:50 UTC | Mean radius69,911 km From Sun5.349 AU | 
+2027-02-14-mimas JPL HORIZONS  /  14 FEB 2027 11:58:50 UTC | Volume radius198.2 km ParentSaturn | 
+2027-02-14-saturn-system JPL HORIZONS  /  14 FEB 2027 11:58:50 UTC | Mean radius58,232 km From Sun9.393 AU | 
+2027-03-27-earth JPL HORIZONS  /  27 MAR 2027 11:58:50 UTC | Mean radius6,371 km Earth orientation: long-range estimate, lower accuracy (about 2 arcseconds, 60 m) From Sun0.998 AU | 
+2027-03-27-moon JPL HORIZONS  /  27 MAR 2027 11:58:50 UTC | Mean radius1,737.5 km From Earth396,428.4 km | 
+2027-03-27-jupiter JPL HORIZONS  /  27 MAR 2027 11:58:50 UTC | Mean radius69,911 km From Sun5.360 AU | 
+2027-03-27-mimas JPL HORIZONS  /  27 MAR 2027 11:58:50 UTC | Volume radius198.2 km ParentSaturn | 
+2027-03-27-saturn-system JPL HORIZONS  /  27 MAR 2027 11:58:50 UTC | Mean radius58,232 km From Sun9.381 AU | 
+outside-coverage JPL HORIZONS  /  27 MAR 2027 11:58:50 UTC | Mean radius6,371 km Earth orientation: long-range estimate, lower accuracy (about 2 arcseconds, 60 m) From Sun0.998 AU | No data for 20 Apr 2027. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+inspector-earth-late JPL HORIZONS  /  27 MAR 2027 11:58:50 UTC | Mean radius6,371 km Earth orientation: long-range estimate, lower accuracy (about 2 arcseconds, 60 m) From Sun0.998 AU | No data for 20 Apr 2027. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+sources JPL HORIZONS  /  27 MAR 2027 11:58:50 UTC | Mean radius6,371 km Earth orientation: long-range estimate, lower accuracy (about 2 arcseconds, 60 m) From Sun0.998 AU | No data for 20 Apr 2027. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+[]

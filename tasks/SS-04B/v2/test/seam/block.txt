@@ -1,0 +1,25 @@
+Running…
+Earth: pole 0.15° from ICRF north, turns forward
+Moon: pole 22.25° from ICRF north, turns forward
+Mars: pole 37.13° from ICRF north, turns forward
+Mercury: pole 28.59° from ICRF north, turns forward
+Venus: pole 22.84° from ICRF north, turns backward
+Jupiter: pole 25.50° from ICRF north, turns forward
+Saturn: pole 6.46° from ICRF north, turns forward
+Uranus: pole 105.17° from ICRF north, turns backward
+Neptune: pole 47.04° from ICRF north, turns forward
+GPU matrices equal the production sampler in float32; at most 0.0080 arcsec from Horizons
+Forward and backward scrub, play, pause, resume and endpoint PASS
+91 sphere draws, trails, labels and picks identical with rotation switched off; other bodies unrotated PASS
+Saturn ring and map poles agree to 0.0020° PASS
+FAIL Error: Saturn: the ring crosses every crop of the map edge
+    at check (http://127.0.0.1:8795/verify-orientation-playback.js:6:41)
+    at seamLine (http://127.0.0.1:8795/verify-orientation-playback.js:273:2)
+    at seams (http://127.0.0.1:8795/verify-orientation-playback.js:514:95)
+    at async run (http://127.0.0.1:8795/verify-orientation-playback.js:516:14)
+LOG error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:8795/favicon.ico
+error Error: Saturn: the ring crosses every crop of the map edge
+    at check (http://127.0.0.1:8795/verify-orientation-playback.js:6:41)
+    at seamLine (http://127.0.0.1:8795/verify-orientation-playback.js:273:2)
+    at seams (http://127.0.0.1:8795/verify-orientation-playback.js:514:95)
+    at async run (http://127.0.0.1:8795/verify-orientation-playback.js:516:14)

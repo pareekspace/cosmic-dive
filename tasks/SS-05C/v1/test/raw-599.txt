@@ -1,0 +1,36 @@
+Jupiter 3m header: Jupiter (599) {source: jup365_merged} | Sun (10) {source: jup365_merged}
+
+Io: range 420004 to 422741 km. Raw consistency Sun-(planet+moon) mm 0.1863 / 0.08842, mm/s 1.051e-08 / 4.259e-09
+  knots and endpoints exact; midpoints(144) mm 420.2 / 413.5, mm/s 0.003574 / 0.00346
+  withheld(432) planet mm 420.2 / 277.8 limit 837; mm/s 2.152 / 1.602; seeded 60 420.1 / 287.5
+  withheld(432) Sun mm 420.2 / 277.8 limit 840.0; mm/s 2.151 / 1.602; seeded 60 420.1 / 287.5; Sun knots(49) 0.1813 / 0.09328; endpoints 0.0596, 0.0666
+  motion: orbit normal to Jupiter spin axis 0.03 deg (prograde; planet W rate 870.536), to Jupiter orbit normal 3.13; production motion vs raw normal 0.0000; range day start 422741 end 421506 km; moved 155.645 deg
+  measured +Y equals Z x X to 7.8e-16
+  arcsec: Horizons withheld(432) 7.147e-06 / 5.298e-06, knots 1.501e-06 / 6.78e-07, endpoints 5.217e-11 / 4.232e-11; SPICE withheld(1296, 60 s) 7.15e-06 / 5.288e-06, seeded 2000 7.057e-06 / 4.968e-06
+  matrix error 2.0e-15 over 6441; spin +203.48895 deg/day (PCK 203.4889538); +X to Jupiter max 0.87 deg; spin axis (pole x sign of W rate) to orbit normal 0.006 deg
+
+Europa: range 674124 to 677266 km. Raw consistency Sun-(planet+moon) mm 0.1916 / 0.08839, mm/s 7.86e-09 / 3.205e-09
+  knots and endpoints exact; midpoints(144) mm 38.41 / 37.39, mm/s 0.0001657 / 0.0001442
+  withheld(432) planet mm 38.38 / 25.12 limit 85.1; mm/s 0.1965 / 0.1449; seeded 60 37.72 / 26.01
+  withheld(432) Sun mm 38.38 / 25.11 limit 88.1; mm/s 0.1965 / 0.1448; seeded 60 37.84 / 26; Sun knots(49) 0.1686 / 0.09347; endpoints 0.133, 0.0843
+  motion: orbit normal to Jupiter spin axis 0.46 deg (prograde; planet W rate 870.536), to Jupiter orbit normal 3.11; production motion vs raw normal 0.0000; range day start 674124 end 675713 km; moved 99.779 deg
+  arcsec: Horizons withheld(432) 1.022e-05 / 7.835e-06, knots 2.047e-10 / 8.756e-11, endpoints 1.386e-10 / 1.145e-10; SPICE withheld(1296, 60 s) 1.022e-05 / 7.835e-06, seeded 2000 1.018e-05 / 7.368e-06
+  matrix error 2.0e-15 over 6441; spin +101.37472 deg/day (PCK 101.3747235); +X to Jupiter max 2.19 deg; spin axis (pole x sign of W rate) to orbit normal 0.004 deg
+
+Ganymede: range 1070424 to 1072478 km. Raw consistency Sun-(planet+moon) mm 0.1903 / 0.08784, mm/s 8.201e-09 / 3.297e-09
+  knots and endpoints exact; midpoints(144) mm 3.874 / 3.831, mm/s 8.468e-06 / 7.734e-06
+  withheld(432) planet mm 3.869 / 2.574 limit 10; mm/s 0.01981 / 0.01485; seeded 60 3.835 / 2.666
+  withheld(432) Sun mm 3.991 / 2.576 limit 13.0; mm/s 0.01994 / 0.01483; seeded 60 3.856 / 2.664; Sun knots(49) 0.1712 / 0.09912; endpoints 0.0596, 0.107
+  motion: orbit normal to Jupiter spin axis 0.14 deg (prograde; planet W rate 870.536), to Jupiter orbit normal 3.22; production motion vs raw normal 0.0000; range day start 1072478 end 1070424 km; moved 50.216 deg
+  arcsec: Horizons withheld(432) 8.057e-07 / 4.876e-07, knots 3.752e-07 / 1.198e-07, endpoints 6.539e-11 / 5.817e-11; SPICE withheld(1296, 60 s) 8.73e-07 / 4.84e-07, seeded 2000 7.87e-07 / 4.61e-07
+  matrix error 8.9e-16 over 6441; spin +50.31761 deg/day (PCK 50.3176081); +X to Jupiter max 2.71 deg; spin axis (pole x sign of W rate) to orbit normal 0.003 deg
+
+Callisto: range 1869342 to 1871170 km. Raw consistency Sun-(planet+moon) mm 0.1843 / 0.08886, mm/s 3.689e-09 / 1.445e-09
+  knots and endpoints exact; midpoints(144) mm 0.2637 / 0.2505, mm/s 2.845e-06 / 1.114e-06
+  withheld(432) planet mm 0.2631 / 0.1683 limit 10; mm/s 0.001349 / 0.000971; seeded 60 0.2616 / 0.175
+  withheld(432) Sun mm 0.4009 / 0.1996 limit 13.0; mm/s 0.00159 / 0.0009654; seeded 60 0.377 / 0.2216; Sun knots(49) 0.1788 / 0.08694; endpoints 0.0298, 0.146
+  motion: orbit normal to Jupiter spin axis 0.27 deg (prograde; planet W rate 870.536), to Jupiter orbit normal 2.89; production motion vs raw normal 0.0000; range day start 1871170 end 1869342 km; moved 21.863 deg
+  arcsec: Horizons withheld(432) 2.686e-07 / 1.026e-07, knots 1.876e-07 / 6.426e-08, endpoints 9.383e-08 / 6.635e-08; SPICE withheld(1296, 60 s) 2.913e-07 / 9.93e-08, seeded 2000 2.415e-07 / 8.727e-08
+  matrix error 2.0e-15 over 6441; spin +21.57107 deg/day (PCK 21.5710715); +X to Jupiter max 0.69 deg; spin axis (pole x sign of W rate) to orbit normal 0.007 deg
+
+RESULT PASS

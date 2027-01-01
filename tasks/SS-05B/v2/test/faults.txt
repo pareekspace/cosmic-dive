@@ -1,0 +1,22 @@
+nolabel-Iapetus | satellites-playback 2x | FAIL Iapetus has no label at 0
+nolabel-Iapetus-edge | satellites-playback 2x | FAIL Iapetus has no label at 0
+nolabel-Mimas | satellites-playback 2x | FAIL Mimas has no label at 0
+nolabel-Titan | satellites-playback 2x | FAIL Titan has no label at 0
+nolabel-Rhea | satellites-playback 2x | FAIL Rhea has no label at 0
+nolabel-Io | satellites-playback 2x | FAIL Io has no label at 36
+nolabel-Callisto | satellites-playback 2x | FAIL Callisto has no label at 0
+nolabel-Dione-once | satellites-playback 2x | FAIL Dione has no label at 108
+page-blind | satellites-playback 2x | FAIL Label test missed the removed label of Europa at 0
+page-anylabel | satellites-playback 2x | FAIL Label test missed the removed label of Europa at 0
+page-v1exemption | satellites-playback 2x | FAIL Labels never tested: Iapetus
+page-duenone | satellites-playback 2x | FAIL Labels never tested: Io,Europa,Ganymede,Callisto
+nodisclosure | satellites-playback 2x | FAIL Saturn marker disclosure
+pickother | satellites-playback 2x | FAIL Titan moving pick: Rhea
+parentname-unchecked-599 | satellites 2x | FAIL Accepted Jupiter parentName
+parentname-unchecked-699 | satellites 2x | FAIL Accepted Saturn parentName
+oldtext | playback 2x | FAIL Error: Marker disclosure
+notext | playback 2x | FAIL Error: Marker disclosure
+missing699 | planets-playback 2x | FAIL Saturn map does not turn
+missing699 | orientation-playback 2x | FAIL Error: Saturn GPU matrix at 0
+transposed699 | planets-playback 2x | FAIL Saturn turned -33.54033516685785 degrees per hour
+transposed699 | orientation-playback 2x | FAIL Error: Saturn GPU matrix at 0

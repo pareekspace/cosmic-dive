@@ -1,0 +1,19 @@
+http://127.0.0.1:8765/verify-budget.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 56.9 s
+PASS
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36
+ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version), 10 threads, density 2, viewport 1280 x 800, HTTP cache bypassed
+Week load, ms: 52 samples, median 3.800, p95 5.000, max 14.800, budget p95 50 PASS
+Week load with the digest computed in JS, ms: 26 samples, p95 22.1 (no budget)
+Uncached seek, ms: 60 samples, median 4.100, p95 4.600, max 4.700, budget p95 150 PASS
+Sampling a frame, ms: 5000 samples, median 0.000, p95 0.100, max 0.200, budget p95 0.5 PASS
+Startup ephemeris, bytes: 1 samples, median 1265846.000, p95 1265846.000, max 1265846.000, budget max 1500000 PASS
+Weekly file, bytes: 13 samples, median 1219888.000, p95 1219888.000, max 1219888.000, budget max 1300000 PASS
+Explorer startup, ms: 5 samples, median 463.900, p95 479.500, max 479.500, budget max 3000 PASS
+Earth at x600 across a seam, frame ms: 599 samples, median 16.700, p95 16.700, max 16.800, budget p95 20 PASS
+Earth at x600 across a seam, longest frame ms: 599 samples, median 16.700, p95 16.700, max 16.800, budget max 100 PASS
+Jupiter at x600 across a seam, frame ms: 599 samples, median 16.700, p95 16.700, max 16.800, budget p95 20 PASS
+Jupiter at x600 across a seam, longest frame ms: 599 samples, median 16.700, p95 16.700, max 16.800, budget max 100 PASS
+Saturn at x600 across a seam, frame ms: 599 samples, median 16.700, p95 16.800, max 16.800, budget p95 20 PASS
+Saturn at x600 across a seam, longest frame ms: 599 samples, median 16.700, p95 16.800, max 16.800, budget max 100 PASS
+JS heap of this page and the explorer, bytes: 1 samples, median 62428262.000, p95 62428262.000, max 62428262.000, budget max 150000000 PASS
+--- console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18700/favicon.ico"] http>=400 [[404,"http://127.0.0.1:18700/favicon.ico"]]

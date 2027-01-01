@@ -1,0 +1,15 @@
+# SS-04A v1 independent test · d4c3468051ab2fa3e2fade81f175a7309507220acb7c5c84cc33009770321816
+
+From root on macOS (system Ruby and JavaScriptCore):
+
+    ruby --disable-gems tasks/SS-04A/audit-inputs.rb | diff - tasks/SS-04A/inputs.txt
+    ruby --disable-gems tasks/SS-04A/v1/test/check.rb > tasks/SS-04A/v1/test/results.txt
+    ruby --disable-gems tasks/SS-04A/v1/test/browser-check.rb
+
+No audit differences. All 361 hashes verified. Rebuilt offline with the builder's writes intercepted and byte-compared in memory to avoid touching candidate files. Independently parsed both raw API grids/body; validated target, center, axes, geometric states, units, solution pairs, JD and calendar TDB, exact knots and all fixtures. Evaluated production JS (export keywords removed) with actual sky.wasm; independent analytic velocity diagnostic, not a new runtime feature. [Statistics](results.txt) use independent norm rounding for radial residuals, so these can differ from browser Math.hypot. Per body 673 unique epochs; 145 exact knots, 528 distinct withheld (144 + 432 − 48); shared, endpoints and seeded rows are subsets. All budgets pass. Comparison to same Horizons models, not physical uncertainty. No UTC conversion. Grid/time mutation tests cover invalid schema, provenance, cadence, malformed states, missing/duplicate bodies and bounds. Startup awaits required grid before rendering; shape checks are not authentication of arbitrary finite edits to individual values.
+
+Browser execution by main session as tester proxy (no browser tool in tester context). Serve public on 127.0.0.1:8765; visit verify-{planets,planets-playback,earth,earth-playback,orientation,orientation-playback,playback,sky}.html; inspect [captures](browser/). Independently checked all eight outputs; position/velocity max and RMS agree with raw calculations. Earth/Moon/Mars orientation 432 withheld each, max/RMS arcsec 0.00054629/0.00026095, 0.00001073/0.00000745, 0.00000421/0.00000129. Unchanged Mars numerical method; expensive comparison not required. Sky: 100,000 rows, eight nonempty views, zero misses/GL errors. All eight planet IDs and names, focus, pointer picks, AU within 0.0005, clock sharing, reverse seek, stop, replay state, tracking and 145-point arcs pass at 960×640 iframe. No new rotation claims.
+
+[Route](browser/route.txt): VS Code Electron 43.8.13 / Chrome 150.0.7871.250, 1024×768 CSS px, scripted mouse/keyboard, not physical touch. Drag, wheel, refocus, overview (10 AU), nearby (2 ly), arbitrary sky pick and DR4 details, Proxima (5853498713190525696, 1.30 pc), Earth (2,000 km); no GL errors. [Overview](browser/overview.jpg) has readable separated labels despite clustered inner markers, loops explicitly illustrative; 24 h arcs too small to resolve at this scale as expected. [Jupiter](browser/jupiter.jpg) at +12 h shows a faint short inclined segment through the planet, no closed loop. No performance, other-browser, owner visual or physical-device signoff.
+
+[Mercury](browser/mercury.jpg) at +12 h, 0.1 AU ruler: short, nearly horizontal open segment, faint but visible; disk unresolved at this scale. **PASS** for assigned technical gates.

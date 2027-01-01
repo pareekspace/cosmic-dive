@@ -1,0 +1,223 @@
+{
+ "source": "https://planetarynames.wr.usgs.gov/Feature/<id>",
+ "retrieved": "2026-12-31",
+ "order": [
+  "Kuiper",
+  "Debussy",
+  "Hokusai",
+  "Degas",
+  "Tolstoj"
+ ],
+ "features": [
+  {
+   "id": 3140,
+   "name": "Kuiper",
+   "target": "Mercury",
+   "system": "Planetographic, +West, 0 - 360",
+   "sha256": "e19850db938fad0664b1d8ed781437a63e294dc622ae1dcc0ce5725301d54af1",
+   "sets": [
+    {
+     "network": "UNKNOWN",
+     "selected": false,
+     "Northmost Latitude": -11.2,
+     "Southmost Latitude": -11.3,
+     "Eastmost Longitude": 30.4,
+     "Westmost Longitude": 31.8,
+     "Diameter": 62.0,
+     "Center Latitude": -11.3,
+     "Center Longitude": 31.1
+    },
+    {
+     "network": "Preliminary MESSENGER",
+     "selected": false,
+     "Northmost Latitude": -10.59,
+     "Southmost Latitude": -12.05,
+     "Eastmost Longitude": 30.65,
+     "Westmost Longitude": 32.15,
+     "Diameter": 62.32,
+     "Center Latitude": -11.32,
+     "Center Longitude": 31.4
+    },
+    {
+     "network": "MESSENGER Team",
+     "selected": true,
+     "Northmost Latitude": -10.61,
+     "Southmost Latitude": -12.06,
+     "Eastmost Longitude": 30.58,
+     "Westmost Longitude": 32.06,
+     "Diameter": 62.0,
+     "Center Latitude": -11.34,
+     "Center Longitude": 31.32
+    }
+   ]
+  },
+  {
+   "id": 14647,
+   "name": "Debussy",
+   "target": "Mercury",
+   "system": "Planetographic, +West, 0 - 360",
+   "sha256": "06c249aee80ec2fb06420b2b614aec2be6e2094cc33590fc006fb32c9fac85ac",
+   "sets": [
+    {
+     "network": "UNKNOWN",
+     "selected": false,
+     "Northmost Latitude": -33.9,
+     "Southmost Latitude": -33.9,
+     "Eastmost Longitude": 347.5,
+     "Westmost Longitude": 347.5,
+     "Diameter": 85.0,
+     "Center Latitude": -33.9,
+     "Center Longitude": 347.5
+    },
+    {
+     "network": "MESSENGER Team",
+     "selected": true,
+     "Northmost Latitude": -33.0,
+     "Southmost Latitude": -34.9,
+     "Eastmost Longitude": 346.31,
+     "Westmost Longitude": 348.61,
+     "Diameter": 81.0,
+     "Center Latitude": -33.95,
+     "Center Longitude": 347.46
+    },
+    {
+     "network": "Preliminary MESSENGER",
+     "selected": false,
+     "Northmost Latitude": -33.03,
+     "Southmost Latitude": -34.91,
+     "Eastmost Longitude": 346.17,
+     "Westmost Longitude": 348.44,
+     "Diameter": 80.16,
+     "Center Latitude": -33.97,
+     "Center Longitude": 347.31
+    }
+   ]
+  },
+  {
+   "id": 14644,
+   "name": "Hokusai",
+   "target": "Mercury",
+   "system": "Planetographic, +West, 0 - 360",
+   "sha256": "e008c12376b5b787e9cc92f320870b3261cbff1f38671f2ea9a3d1319caf3d7d",
+   "sets": [
+    {
+     "network": "UNKNOWN",
+     "selected": false,
+     "Northmost Latitude": 58.3,
+     "Southmost Latitude": 58.3,
+     "Eastmost Longitude": 342.3,
+     "Westmost Longitude": 342.3,
+     "Diameter": 95.0,
+     "Center Latitude": 58.3,
+     "Center Longitude": 342.3
+    },
+    {
+     "network": "Preliminary MESSENGER",
+     "selected": false,
+     "Northmost Latitude": 59.1,
+     "Southmost Latitude": 56.43,
+     "Eastmost Longitude": 340.59,
+     "Westmost Longitude": 345.61,
+     "Diameter": 114.03,
+     "Center Latitude": 57.76,
+     "Center Longitude": 343.1
+    },
+    {
+     "network": "MESSENGER Team",
+     "selected": true,
+     "Northmost Latitude": 59.0,
+     "Southmost Latitude": 56.67,
+     "Eastmost Longitude": 341.25,
+     "Westmost Longitude": 345.46,
+     "Diameter": 114.0,
+     "Center Latitude": 57.84,
+     "Center Longitude": 343.35
+    }
+   ]
+  },
+  {
+   "id": 1458,
+   "name": "Degas",
+   "target": "Mercury",
+   "system": "Planetographic, +West, 0 - 360",
+   "sha256": "a2c9474d0b819eea4903796d540c76d33eda840cb62b3987a3dfde26a6dcd075",
+   "sets": [
+    {
+     "network": "UNKNOWN",
+     "selected": false,
+     "Northmost Latitude": 37.5,
+     "Southmost Latitude": 37.3,
+     "Eastmost Longitude": 125.5,
+     "Westmost Longitude": 127.2,
+     "Diameter": 60.0,
+     "Center Latitude": 37.4,
+     "Center Longitude": 126.4
+    },
+    {
+     "network": "Preliminary MESSENGER",
+     "selected": false,
+     "Northmost Latitude": 37.76,
+     "Southmost Latitude": 36.47,
+     "Eastmost Longitude": 127.18,
+     "Westmost Longitude": 128.8,
+     "Diameter": 54.9,
+     "Center Latitude": 37.12,
+     "Center Longitude": 127.99
+    },
+    {
+     "network": "MESSENGER Team",
+     "selected": true,
+     "Northmost Latitude": 37.71,
+     "Southmost Latitude": 36.45,
+     "Eastmost Longitude": 126.57,
+     "Westmost Longitude": 128.11,
+     "Diameter": 54.0,
+     "Center Latitude": 37.08,
+     "Center Longitude": 127.34
+    }
+   ]
+  },
+  {
+   "id": 6052,
+   "name": "Tolstoj",
+   "target": "Mercury",
+   "system": "Planetographic, +West, 0 - 360",
+   "sha256": "2b007601d56c6862863d608acfb1be9c4f7e943da8910ffce75038219157d4d0",
+   "sets": [
+    {
+     "network": "UNKNOWN",
+     "selected": false,
+     "Northmost Latitude": -15.4,
+     "Southmost Latitude": -17.2,
+     "Eastmost Longitude": 159.7,
+     "Westmost Longitude": 167.3,
+     "Diameter": 390.0,
+     "Center Latitude": -16.3,
+     "Center Longitude": 163.5
+    },
+    {
+     "network": "Preliminary MESSENGER",
+     "selected": false,
+     "Northmost Latitude": -12.07,
+     "Southmost Latitude": -20.42,
+     "Eastmost Longitude": 160.31,
+     "Westmost Longitude": 169.0,
+     "Diameter": 355.55,
+     "Center Latitude": -16.24,
+     "Center Longitude": 164.66
+    },
+    {
+     "network": "MESSENGER Team",
+     "selected": true,
+     "Northmost Latitude": -12.05,
+     "Southmost Latitude": -20.4,
+     "Eastmost Longitude": 160.29,
+     "Westmost Longitude": 168.98,
+     "Diameter": 355.0,
+     "Center Latitude": -16.23,
+     "Center Longitude": 164.64
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+http://127.0.0.1:8765/verify-mars.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 2.6 s
+Mars PASS max midpoint error 0.0001341104507446289 m; 96 former knots 0.0001273155770498146 m; 49 knots 0 km
+Phobos PASS max midpoint error 9.646899861044046 m; 0 former knots 0 m; 145 knots 2.1030176252973027e-8 km
+Deimos PASS max midpoint error 0.08740085734477579 m; 0 former knots 0 m; 145 knots 2.0661821127000238e-8 km
+
+--- console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18804/favicon.ico"] http>=400 [[404,"http://127.0.0.1:18804/favicon.ico"]]

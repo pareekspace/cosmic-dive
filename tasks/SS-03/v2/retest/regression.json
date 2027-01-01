@@ -1,0 +1,182 @@
+{
+ "draws": 25,
+ "diff": [],
+ "pix": [
+  [
+   "Earth",
+   0,
+   0,
+   12582912,
+   171
+  ],
+  [
+   "Earth",
+   21600,
+   0,
+   12582912,
+   171
+  ],
+  [
+   "Earth",
+   54321,
+   0,
+   12582912,
+   171
+  ],
+  [
+   "Earth",
+   86400,
+   0,
+   12582912,
+   171
+  ],
+  [
+   "Moon",
+   0,
+   0,
+   12582912,
+   186
+  ],
+  [
+   "Moon",
+   21600,
+   0,
+   12582912,
+   186
+  ],
+  [
+   "Moon",
+   54321,
+   0,
+   12582912,
+   186
+  ],
+  [
+   "Moon",
+   86400,
+   0,
+   12582912,
+   186
+  ],
+  [
+   "Mars",
+   0,
+   0,
+   12582912,
+   182
+  ],
+  [
+   "Mars",
+   21600,
+   0,
+   12582912,
+   182
+  ],
+  [
+   "Mars",
+   54321,
+   0,
+   12582912,
+   182
+  ],
+  [
+   "Mars",
+   86400,
+   0,
+   12582912,
+   182
+  ],
+  [
+   "Phobos",
+   0,
+   0,
+   12582912,
+   182
+  ],
+  [
+   "Phobos",
+   21600,
+   0,
+   12582912,
+   182
+  ],
+  [
+   "Phobos",
+   54321,
+   0,
+   12582912,
+   182
+  ],
+  [
+   "Phobos",
+   86400,
+   0,
+   12582912,
+   182
+  ],
+  [
+   "Jupiter",
+   0,
+   0,
+   12582912,
+   189
+  ],
+  [
+   "Sun",
+   0,
+   0,
+   12582912,
+   203
+  ]
+ ],
+ "text": {
+  "Earth": [
+   "Mean radius: 6,371 km. Orientation: ITRF93 frame, predicted (EOP 2026-12-29), accurate to about 1 arcsecond (about 31 m). Map alignment is inferred from landmarks. Surface imagery and clouds are illustrative.",
+   "Mean radius: 6,371 km. Orientation: ITRF93 frame, predicted (EOP 2026-12-29). Map alignment is inferred from landmarks; clouds are illustrative."
+  ],
+  "Moon": [
+   "Mean radius: 1,737.5 km. Orientation: Mean Earth (ME, DE421) frame. Map alignment is inferred from landmarks. Surface imagery is illustrative.",
+   "Mean radius: 1,737.5 km. Orientation: Mean Earth (ME, DE421) frame. Map alignment is inferred from landmarks."
+  ],
+  "Mars": [
+   "Mean radius: 3,389.5 km. Orientation: IAU 2015 model. Map alignment is inferred from landmarks. Surface imagery is illustrative.",
+   "Mean radius: 3,389.5 km. Orientation: IAU 2015 model. Map alignment is inferred from landmarks."
+  ],
+  "Phobos": [
+   "Volume-equivalent sphere from radii 13.1 × 11.1 × 9.3 km. Earth’s Moon texture is illustrative and does not rotate.",
+   "Volume-equivalent sphere from radii 13.1 × 11.1 × 9.3 km. Earth’s Moon texture is illustrative and does not rotate."
+  ],
+  "Jupiter": [
+   "Surface, orientation and atmosphere are illustrative. Not live imagery.",
+   "Surface, orientation and atmosphere are illustrative. Not live imagery."
+  ],
+  "Sun": [
+   "Surface, orientation and atmosphere are illustrative. Not live imagery.",
+   "Surface, orientation and atmosphere are illustrative. Not live imagery."
+  ]
+ },
+ "gl": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "errs": [
+  [],
+  []
+ ]
+}

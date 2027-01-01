@@ -1,0 +1,68 @@
+{
+  "rows": 100000,
+  "maxCartesianErrorPc": 7.815970093361102e-14,
+  "projections": [
+    {
+      "ra": 0,
+      "dec": 0,
+      "zoom": 0.3,
+      "visible": 25748,
+      "missed": 0
+    },
+    {
+      "ra": 90,
+      "dec": 0,
+      "zoom": 0.3,
+      "visible": 25874,
+      "missed": 0
+    },
+    {
+      "ra": 180,
+      "dec": 0,
+      "zoom": 0.3,
+      "visible": 25559,
+      "missed": 0
+    },
+    {
+      "ra": 270,
+      "dec": 0,
+      "zoom": 0.3,
+      "visible": 26615,
+      "missed": 0
+    },
+    {
+      "ra": 0,
+      "dec": 89,
+      "zoom": 0.3,
+      "visible": 25934,
+      "missed": 0
+    },
+    {
+      "ra": 0,
+      "dec": -89,
+      "zoom": 0.3,
+      "visible": 26387,
+      "missed": 0
+    },
+    {
+      "ra": 315,
+      "dec": 53,
+      "zoom": 2,
+      "visible": 1985,
+      "missed": 0
+    },
+    {
+      "ra": 48,
+      "dec": -26,
+      "zoom": 1,
+      "eyePC": [
+        3,
+        -7,
+        4
+      ],
+      "visible": 7351,
+      "missed": 0
+    }
+  ]
+}
+External gl.getError() after completion: 0; context lost: false

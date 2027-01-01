@@ -1,0 +1,11 @@
+http://127.0.0.1:8765/verify-planets-playback.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 3.2 s
+PASS
+Earth search, focus, pick, distance, playback and arc PASS
+Mars search, focus, pick, distance, playback and arc PASS
+Mercury search, focus, pick, distance, playback and arc PASS
+Venus search, focus, pick, distance, playback and arc PASS
+Jupiter search, focus, pick, distance, playback and arc PASS
+Saturn search, focus, pick, distance, playback and arc PASS
+Uranus search, focus, pick, distance, playback and arc PASS
+Neptune search, focus, pick, distance, playback and arc PASS
+--- console ["error Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8765/favicon.ico"] http>=400 [[404,"http://127.0.0.1:8765/favicon.ico"]]

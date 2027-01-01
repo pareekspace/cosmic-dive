@@ -1,0 +1,18 @@
+http://127.0.0.1:8765/verify-satellites-playback.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 5.0 s
+PASS
+Jupiter: dock, 4 trails, markers and separate labels PASS; each of 4 removed labels noticed
+Io: search, focus, pick, tracking, surface, details and playback PASS
+Europa: search, focus, pick, tracking, surface, details and playback PASS
+Ganymede: search, focus, pick, tracking, surface, details and playback PASS
+Callisto: search, focus, pick, tracking, surface, details and playback PASS
+Saturn: dock, 7 trails, markers and separate labels PASS; each of 7 removed labels noticed
+Mimas: search, focus, pick, tracking, surface, details and playback PASS
+Enceladus: search, focus, pick, tracking, surface, details and playback PASS
+Tethys: search, focus, pick, tracking, surface, details and playback PASS
+Dione: search, focus, pick, tracking, surface, details and playback PASS
+Rhea: search, focus, pick, tracking, surface, details and playback PASS
+Titan: search, focus, pick, tracking, surface, details and playback PASS
+Iapetus: search, focus, pick, tracking, surface, details and playback PASS
+Overview PASS
+Viewer refuses missing, exchanged and wrong satellites PASS
+--- console ["error Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8765/favicon.ico","error Error: Unavailable: satellites-599.json\n    at get (http://127.0.0.1:8765/explorer.js?v=sat3:42:65)\n    at async http://127.0.0.1:8765/explorer.js?v=sat3:53:103\n    at async Promise.all (index 1)\n    at async start (http://127.0.0.1:8765/explorer.js?v=sat3:53:34)","error Error: Incompatible satellites of Jupiter\n    at satelliteTracks (http://127.0.0.1:8765/mars.js?v=sat2:70:14)\n    at http://127.0.0.1:8765/mars.js?v=sat2:90:25\n    at Array.map (<anonymous>)\n    at planetSystems (http://127.0.0.1:8765/mars.js?v=sat2:83:19)\n    at start (http://127.0.0.1:8765/explorer.js?v=sat3:54:18)","error Error: Incompatible satellites of Jupiter\n    at satelliteTracks (http://127.0.0.1:8765/mars.js?v=sat2:70:14)\n    at http://127.0.0.1:8765/mars.js?v=sat2:90:25\n    at Array.map (<anonymous>)\n    at planetSystems (http://127.0.0.1:8765/mars.js?v=sat2:83:19)\n    at start (http://127.0.0.1:8765/explorer.js?v=sat3:54:18)","error Error: Incompatible satellites of Jupiter\n    at satelliteTracks (http://127.0.0.1:8765/mars.js?v=sat2:70:14)\n    at http://127.0.0.1:8765/mars.js?v=sat2:90:25\n    at Array.map (<anonymous>)\n    at planetSystems (http://127.0.0.1:8765/mars.js?v=sat2:83:19)\n    at start (http://127.0.0.1:8765/explorer.js?v=sat3:54:18)","error Error: Incompatible orientation grid or reference frame\n    at orientationSampler (http://127.0.0.1:8765/orientation.js?v=sat2:98:9)\n    at start (http://127.0.0.1:8765/explorer.js?v=sat3:58:21)"] http>=400 [[404,"http://127.0.0.1:8765/favicon.ico"]]

@@ -1,0 +1,192 @@
+http://127.0.0.1:8932/instrumented/verify-satellites-playback.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 6.7 s
+PASS
+Jupiter: dock, 4 trails, markers and separate labels PASS; every removed or moved marker and label noticed
+Io: search, focus, pick, tracking, surface, details and playback PASS
+Europa: search, focus, pick, tracking, surface, details and playback PASS
+Ganymede: search, focus, pick, tracking, surface, details and playback PASS
+Callisto: search, focus, pick, tracking, surface, details and playback PASS
+Saturn: dock, 7 trails, markers and separate labels PASS; every removed or moved marker and label noticed
+Mimas: search, focus, pick, tracking, surface, details and playback PASS
+Enceladus: search, focus, pick, tracking, surface, details and playback PASS
+Tethys: search, focus, pick, tracking, surface, details and playback PASS
+Dione: search, focus, pick, tracking, surface, details and playback PASS
+Rhea: search, focus, pick, tracking, surface, details and playback PASS
+Titan: search, focus, pick, tracking, surface, details and playback PASS
+Iapetus: search, focus, pick, tracking, surface, details and playback PASS
+Uranus: dock, 5 trails, markers and separate labels PASS; every removed or moved marker and label noticed
+Miranda: search, focus, pick, tracking, surface, details and playback PASS
+Ariel: search, focus, pick, tracking, surface, details and playback PASS
+Umbriel: search, focus, pick, tracking, surface, details and playback PASS
+Titania: search, focus, pick, tracking, surface, details and playback PASS
+Oberon: search, focus, pick, tracking, surface, details and playback PASS
+Neptune: dock, 2 trails, markers and separate labels PASS; every removed or moved marker and label noticed
+Triton: search, focus, pick, tracking, surface, details and playback PASS
+Nereid: search, focus, pick, tracking, surface, details and playback PASS
+Overview PASS
+Viewer refuses missing, exchanged and wrong satellites PASS
+Jupiter | 0 | 0 | Io | 429,335 | EXEMPT marker hidden
+Jupiter | 0 | 0 | Europa | 475,339 | tested
+Jupiter | 0 | 0 | Ganymede | 547,295 | tested
+Jupiter | 0 | 0 | Callisto | 336,456 | tested
+Jupiter | 0 | 21600 | Io | 520,318 | tested
+Jupiter | 0 | 21600 | Europa | 463,349 | tested
+Jupiter | 0 | 21600 | Ganymede | 517,310 | tested
+Jupiter | 0 | 21600 | Callisto | 379,440 | tested
+Jupiter | 0 | 43200 | Io | 511,328 | tested
+Jupiter | 0 | 43200 | Europa | 473,349 | tested
+Jupiter | 0 | 43200 | Ganymede | 487,325 | tested
+Jupiter | 0 | 43200 | Callisto | 428,420 | tested
+Jupiter | 0 | 64800 | Io | 558,310 | tested
+Jupiter | 0 | 64800 | Europa | 508,336 | tested
+Jupiter | 0 | 64800 | Ganymede | 460,340 | tested
+Jupiter | 0 | 64800 | Callisto | 482,397 | tested
+Jupiter | 0 | 86400 | Io | 626,277 | tested
+Jupiter | 0 | 86400 | Europa | 563,313 | tested
+Jupiter | 0 | 86400 | Ganymede | 436,354 | tested
+Jupiter | 0 | 86400 | Callisto | 540,371 | tested
+Saturn | 0 | 0 | Mimas | 567,296 | tested
+Saturn | 0 | 0 | Enceladus | 587,301 | tested
+Saturn | 0 | 0 | Tethys | 588,283 | tested
+Saturn | 0 | 0 | Dione | 614,293 | tested
+Saturn | 0 | 0 | Rhea | 619,305 | tested
+Saturn | 0 | 0 | Titan | 570,344 | tested
+Saturn | 0 | 0 | Iapetus | 882,394 | tested
+Saturn | 0 | 21600 | Mimas | 591,298 | tested
+Saturn | 0 | 21600 | Enceladus | 601,294 | tested
+Saturn | 0 | 21600 | Tethys | 567,283 | tested
+Saturn | 0 | 21600 | Dione | 608,286 | tested
+Saturn | 0 | 21600 | Rhea | 626,299 | tested
+Saturn | 0 | 21600 | Titan | 582,344 | tested
+Saturn | 0 | 21600 | Iapetus | 880,390 | tested
+Saturn | 0 | 43200 | Mimas | 591,288 | tested
+Saturn | 0 | 43200 | Enceladus | 590,285 | tested
+Saturn | 0 | 43200 | Tethys | 554,290 | tested
+Saturn | 0 | 43200 | Dione | 593,281 | tested
+Saturn | 0 | 43200 | Rhea | 627,293 | tested
+Saturn | 0 | 43200 | Titan | 594,344 | tested
+Saturn | 0 | 43200 | Iapetus | 879,386 | tested
+Saturn | 0 | 64800 | Mimas | 567,289 | tested
+Saturn | 0 | 64800 | Enceladus | 567,286 | tested
+Saturn | 0 | 64800 | Tethys | 558,298 | tested
+Saturn | 0 | 64800 | Dione | 575,280 | tested
+Saturn | 0 | 64800 | Rhea | 623,287 | tested
+Saturn | 0 | 64800 | Titan | 607,344 | tested
+Saturn | 0 | 64800 | Iapetus | 877,382 | tested
+Saturn | 0 | 86400 | Mimas | 571,298 | tested
+Saturn | 0 | 86400 | Enceladus | 559,294 | tested
+Saturn | 0 | 86400 | Tethys | 576,303 | tested
+Saturn | 0 | 86400 | Dione | 558,282 | tested
+Saturn | 0 | 86400 | Rhea | 614,281 | tested
+Saturn | 0 | 86400 | Titan | 618,342 | tested
+Saturn | 0 | 86400 | Iapetus | 876,378 | tested
+Uranus | 0 | 0 | Miranda | 640,317 | tested
+Uranus | 0 | 0 | Ariel | 498,245 | tested
+Uranus | 0 | 0 | Umbriel | 703,363 | tested
+Uranus | 0 | 0 | Titania | 463,88 | EXEMPT off screen or vertical
+Uranus | 0 | 0 | Oberon | 506,-32 | EXEMPT off screen or vertical
+Uranus | 0 | 21600 | Miranda | 596,354 | tested
+Uranus | 0 | 21600 | Ariel | 529,205 | tested
+Uranus | 0 | 21600 | Umbriel | 673,396 | tested
+Uranus | 0 | 21600 | Titania | 495,69 | EXEMPT off screen or vertical
+Uranus | 0 | 21600 | Oberon | 542,-40 | EXEMPT off screen or vertical
+Uranus | 0 | 43200 | Miranda | 539,323 | tested
+Uranus | 0 | 43200 | Ariel | 584,196 | tested
+Uranus | 0 | 43200 | Umbriel | 633,413 | tested
+Uranus | 0 | 43200 | Titania | 532,57 | EXEMPT off screen or vertical
+Uranus | 0 | 43200 | Oberon | 579,-43 | EXEMPT off screen or vertical
+Uranus | 0 | 64800 | Miranda | 526,259 | tested
+Uranus | 0 | 64800 | Ariel | 641,226 | tested
+Uranus | 0 | 64800 | Umbriel | 588,413 | tested
+Uranus | 0 | 64800 | Titania | 573,53 | EXEMPT off screen or vertical
+Uranus | 0 | 64800 | Oberon | 619,-41 | EXEMPT off screen or vertical
+Uranus | 0 | 86400 | Miranda | 574,227 | tested
+Uranus | 0 | 86400 | Ariel | 673,283 | tested
+Uranus | 0 | 86400 | Umbriel | 545,397 | tested
+Uranus | 0 | 86400 | Titania | 616,58 | EXEMPT off screen or vertical
+Uranus | 0 | 86400 | Oberon | 659,-33 | EXEMPT off screen or vertical
+Uranus | 1 | 0 | Miranda | 635,326 | tested
+Uranus | 1 | 0 | Ariel | 503,237 | tested
+Uranus | 1 | 0 | Umbriel | 696,374 | tested
+Uranus | 1 | 0 | Titania | 458,86 | EXEMPT off screen or vertical
+Uranus | 1 | 0 | Oberon | 490,-30 | EXEMPT off screen or vertical
+Uranus | 1 | 21600 | Miranda | 597,348 | tested
+Uranus | 1 | 21600 | Ariel | 529,207 | tested
+Uranus | 1 | 21600 | Umbriel | 668,397 | tested
+Uranus | 1 | 21600 | Titania | 487,72 | EXEMPT off screen or vertical
+Uranus | 1 | 21600 | Oberon | 524,-35 | EXEMPT off screen or vertical
+Uranus | 1 | 43200 | Miranda | 545,311 | tested
+Uranus | 1 | 43200 | Ariel | 579,207 | tested
+Uranus | 1 | 43200 | Umbriel | 632,403 | tested
+Uranus | 1 | 43200 | Titania | 521,65 | EXEMPT off screen or vertical
+Uranus | 1 | 43200 | Oberon | 562,-33 | EXEMPT off screen or vertical
+Uranus | 1 | 64800 | Miranda | 530,253 | tested
+Uranus | 1 | 64800 | Ariel | 634,244 | tested
+Uranus | 1 | 64800 | Umbriel | 593,395 | tested
+Uranus | 1 | 64800 | Titania | 561,67 | EXEMPT off screen or vertical
+Uranus | 1 | 64800 | Oberon | 602,-26 | EXEMPT off screen or vertical
+Uranus | 1 | 86400 | Miranda | 571,234 | tested
+Uranus | 1 | 86400 | Ariel | 666,300 | tested
+Uranus | 1 | 86400 | Umbriel | 554,374 | tested
+Uranus | 1 | 86400 | Titania | 604,78 | EXEMPT off screen or vertical
+Uranus | 1 | 86400 | Oberon | 645,-12 | EXEMPT off screen or vertical
+Uranus | 2 | 0 | Miranda | 629,336 | tested
+Uranus | 2 | 0 | Ariel | 509,228 | tested
+Uranus | 2 | 0 | Umbriel | 685,388 | tested
+Uranus | 2 | 0 | Titania | 456,88 | EXEMPT off screen or vertical
+Uranus | 2 | 0 | Oberon | 473,-11 | EXEMPT off screen or vertical
+Uranus | 2 | 21600 | Miranda | 598,341 | tested
+Uranus | 2 | 21600 | Ariel | 529,210 | tested
+Uranus | 2 | 21600 | Umbriel | 662,397 | tested
+Uranus | 2 | 21600 | Titania | 480,83 | EXEMPT off screen or vertical
+Uranus | 2 | 21600 | Oberon | 505,-6 | EXEMPT off screen or vertical
+Uranus | 2 | 43200 | Miranda | 552,296 | tested
+Uranus | 2 | 43200 | Ariel | 574,224 | tested
+Uranus | 2 | 43200 | Umbriel | 631,391 | tested
+Uranus | 2 | 43200 | Titania | 511,86 | EXEMPT off screen or vertical
+Uranus | 2 | 43200 | Oberon | 541,5 | EXEMPT off screen or vertical
+Uranus | 2 | 64800 | Miranda | 534,246 | tested
+Uranus | 2 | 64800 | Ariel | 625,269 | tested
+Uranus | 2 | 64800 | Umbriel | 597,374 | tested
+Uranus | 2 | 64800 | Titania | 548,99 | tested
+Uranus | 2 | 64800 | Oberon | 581,23 | EXEMPT off screen or vertical
+Uranus | 2 | 86400 | Miranda | 569,243 | tested
+Uranus | 2 | 86400 | Ariel | 656,322 | tested
+Uranus | 2 | 86400 | Umbriel | 563,348 | tested
+Uranus | 2 | 86400 | Titania | 589,120 | tested
+Uranus | 2 | 86400 | Oberon | 623,48 | EXEMPT off screen or vertical
+Uranus | 3 | 0 | Miranda | 621,345 | tested
+Uranus | 3 | 0 | Ariel | 516,217 | tested
+Uranus | 3 | 0 | Umbriel | 671,400 | tested
+Uranus | 3 | 0 | Titania | 456,95 | tested
+Uranus | 3 | 0 | Oberon | 458,29 | EXEMPT off screen or vertical
+Uranus | 3 | 21600 | Miranda | 598,332 | tested
+Uranus | 3 | 21600 | Ariel | 531,215 | tested
+Uranus | 3 | 21600 | Umbriel | 654,394 | tested
+Uranus | 3 | 21600 | Titania | 476,103 | tested
+Uranus | 3 | 21600 | Oberon | 487,48 | EXEMPT off screen or vertical
+Uranus | 3 | 43200 | Miranda | 559,280 | tested
+Uranus | 3 | 43200 | Ariel | 569,245 | tested
+Uranus | 3 | 43200 | Umbriel | 629,377 | tested
+Uranus | 3 | 43200 | Titania | 502,120 | tested
+Uranus | 3 | 43200 | Oberon | 519,74 | EXEMPT off screen or vertical
+Uranus | 3 | 64800 | Miranda | 540,239 | tested
+Uranus | 3 | 64800 | Ariel | 614,298 | tested
+Uranus | 3 | 64800 | Umbriel | 600,351 | tested
+Uranus | 3 | 64800 | Titania | 534,146 | tested
+Uranus | 3 | 64800 | Oberon | 555,106 | tested
+Uranus | 3 | 86400 | Miranda | 566,255 | tested
+Uranus | 3 | 86400 | Ariel | 644,346 | tested
+Uranus | 3 | 86400 | Umbriel | 571,320 | tested
+Uranus | 3 | 86400 | Titania | 571,181 | tested
+Uranus | 3 | 86400 | Oberon | 594,144 | tested
+Neptune | 0 | 0 | Triton | 603,342 | tested
+Neptune | 0 | 0 | Nereid | 268,404 | tested
+Neptune | 0 | 21600 | Triton | 602,349 | tested
+Neptune | 0 | 21600 | Nereid | 281,409 | tested
+Neptune | 0 | 43200 | Triton | 600,352 | tested
+Neptune | 0 | 43200 | Nereid | 295,414 | tested
+Neptune | 0 | 64800 | Triton | 596,351 | tested
+Neptune | 0 | 64800 | Nereid | 309,419 | tested
+Neptune | 0 | 86400 | Triton | 590,345 | tested
+Neptune | 0 | 86400 | Nereid | 323,424 | tested
+--- console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:8932/favicon.ico","error Error: Unavailable: satellites-599.json\n    at get (http://127.0.0.1:8932/instrumented/explorer.js?v=sat4:42:65)\n    at async http://127.0.0.1:8932/instrumented/explorer.js?v=sat4:53:103\n    at async Promise.all (index 1)\n    at async start (http://127.0.0.1:8932/instrumented/explorer.js?v=sat4:53:34)","error Error: Incompatible satellites of Jupiter\n    at satelliteTracks (http://127.0.0.1:8932/instrumented/mars.js?v=sat4:80:14)\n    at http://127.0.0.1:8932/instrumented/mars.js?v=sat4:100:25\n    at Array.map (<anonymous>)\n    at planetSystems (http://127.0.0.1:8932/instrumented/mars.js?v=sat4:93:19)\n    at start (http://127.0.0.1:8932/instrumented/explorer.js?v=sat4:54:18)","error Error: Incompatible satellites of Jupiter\n    at satelliteTracks (http://127.0.0.1:8932/instrumented/mars.js?v=sat4:80:14)\n    at http://127.0.0.1:8932/instrumented/mars.js?v=sat4:100:25\n    at Array.map (<anonymous>)\n    at planetSystems (http://127.0.0.1:8932/instrumented/mars.js?v=sat4:93:19)\n    at start (http://127.0.0.1:8932/instrumented/explorer.js?v=sat4:54:18)","error Error: Incompatible satellites of Jupiter\n    at satelliteTracks (http://127.0.0.1:8932/instrumented/mars.js?v=sat4:80:14)\n    at http://127.0.0.1:8932/instrumented/mars.js?v=sat4:100:25\n    at Array.map (<anonymous>)\n    at planetSystems (http://127.0.0.1:8932/instrumented/mars.js?v=sat4:93:19)\n    at start (http://127.0.0.1:8932/instrumented/explorer.js?v=sat4:54:18)","error Error: Incompatible orientation grid or reference frame\n    at orientationSampler (http://127.0.0.1:8932/instrumented/orientation.js?v=sat4:110:9)\n    at start (http://127.0.0.1:8932/instrumented/explorer.js?v=sat4:58:21)","error Error: Incompatible orientation grid or reference frame\n    at orientationSampler (http://127.0.0.1:8932/instrumented/orientation.js?v=sat4:110:9)\n    at start (http://127.0.0.1:8932/instrumented/explorer.js?v=sat4:58:21)"] http>=400 [[404,"http://127.0.0.1:8932/favicon.ico"]]

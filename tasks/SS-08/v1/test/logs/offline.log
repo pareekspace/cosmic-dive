@@ -1,0 +1,5 @@
+times { rel: 299, sun: 299, axes: 144, seed: 402 } bodies 29 turning 26
+raw exit 0
+engine exit 0
+check_sample exit 0
+offline done

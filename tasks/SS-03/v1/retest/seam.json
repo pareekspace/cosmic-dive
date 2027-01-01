@@ -1,0 +1,182 @@
+[
+ {
+  "control": false,
+  "n": "Earth",
+  "size": "1024x768",
+  "zoom": 0,
+  "R": 338,
+  "seam": 28.4,
+  "neighbourMedian": 35.47,
+  "neighbourMax": 44.84
+ },
+ {
+  "control": false,
+  "n": "Moon",
+  "size": "1024x768",
+  "zoom": 0,
+  "R": 338,
+  "seam": 1.93,
+  "neighbourMedian": 2.21,
+  "neighbourMax": 2.59
+ },
+ {
+  "control": false,
+  "n": "Mars",
+  "size": "1024x768",
+  "zoom": 0,
+  "R": 69,
+  "seam": 12.99,
+  "neighbourMedian": 11.82,
+  "neighbourMax": 14.23
+ },
+ {
+  "control": false,
+  "n": "Earth",
+  "size": "1024x768",
+  "zoom": 3,
+  "R": 1245,
+  "seam": 2.58,
+  "neighbourMedian": 5.3,
+  "neighbourMax": 6.32
+ },
+ {
+  "control": false,
+  "n": "Moon",
+  "size": "1024x768",
+  "zoom": 3,
+  "R": 1245,
+  "seam": 0.54,
+  "neighbourMedian": 0.65,
+  "neighbourMax": 0.87
+ },
+ {
+  "control": false,
+  "n": "Mars",
+  "size": "1024x768",
+  "zoom": 3,
+  "R": 213,
+  "seam": 10.7,
+  "neighbourMedian": 9.89,
+  "neighbourMax": 12.6
+ },
+ {
+  "control": false,
+  "n": "Earth",
+  "size": "375x667",
+  "zoom": 0,
+  "R": 101,
+  "seam": 41.72,
+  "neighbourMedian": 54.43,
+  "neighbourMax": 64.99
+ },
+ {
+  "control": false,
+  "n": "Moon",
+  "size": "375x667",
+  "zoom": 0,
+  "R": 101,
+  "seam": 1.96,
+  "neighbourMedian": 2.11,
+  "neighbourMax": 2.37
+ },
+ {
+  "control": false,
+  "n": "Mars",
+  "size": "375x667",
+  "zoom": 0,
+  "R": 34,
+  "seam": 16.29,
+  "neighbourMedian": 13.3,
+  "neighbourMax": 18.43
+ },
+ {
+  "control": true,
+  "n": "Earth",
+  "size": "1024x768",
+  "zoom": 0,
+  "R": 338,
+  "seam": 75.68,
+  "neighbourMedian": 35.47,
+  "neighbourMax": 45.34
+ },
+ {
+  "control": true,
+  "n": "Moon",
+  "size": "1024x768",
+  "zoom": 0,
+  "R": 338,
+  "seam": 3.35,
+  "neighbourMedian": 2.21,
+  "neighbourMax": 2.58
+ },
+ {
+  "control": true,
+  "n": "Mars",
+  "size": "1024x768",
+  "zoom": 0,
+  "R": 69,
+  "seam": 20.18,
+  "neighbourMedian": 11.91,
+  "neighbourMax": 17.86
+ },
+ {
+  "control": true,
+  "n": "Earth",
+  "size": "1024x768",
+  "zoom": 3,
+  "R": 1245,
+  "seam": 110.54,
+  "neighbourMedian": 5.3,
+  "neighbourMax": 6.32
+ },
+ {
+  "control": true,
+  "n": "Moon",
+  "size": "1024x768",
+  "zoom": 3,
+  "R": 1245,
+  "seam": 2.56,
+  "neighbourMedian": 0.65,
+  "neighbourMax": 0.87
+ },
+ {
+  "control": true,
+  "n": "Mars",
+  "size": "1024x768",
+  "zoom": 3,
+  "R": 213,
+  "seam": 19.9,
+  "neighbourMedian": 9.89,
+  "neighbourMax": 12.6
+ },
+ {
+  "control": true,
+  "n": "Earth",
+  "size": "375x667",
+  "zoom": 0,
+  "R": 101,
+  "seam": 125.02,
+  "neighbourMedian": 54.76,
+  "neighbourMax": 64.91
+ },
+ {
+  "control": true,
+  "n": "Moon",
+  "size": "375x667",
+  "zoom": 0,
+  "R": 101,
+  "seam": 3.43,
+  "neighbourMedian": 2.11,
+  "neighbourMax": 2.37
+ },
+ {
+  "control": true,
+  "n": "Mars",
+  "size": "375x667",
+  "zoom": 0,
+  "R": 34,
+  "seam": 20.03,
+  "neighbourMedian": 14.24,
+  "neighbourMax": 20.11
+ }
+]

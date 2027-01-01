@@ -1,0 +1,4 @@
+camera turned 20 steps
+camera distance 3117841 km; trail residual px 0.068
+occlusion: 64 moon epochs behind Jupiter {"Callisto":37,"Io":14,"Europa":13}, 0 in front of the disk, 6 at an edge or behind another moon skipped, 11 picks through the disk gave Jupiter unless listed; disagreements []
+RESULT PASS

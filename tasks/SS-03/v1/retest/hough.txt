@@ -1,0 +1,9 @@
+Tycho                 limit 0.5: E+0.00 N-0.10 |0.10| sd 0.07,0.00 range 0.05-0.11 inside 24/24; displaced-crop repeat E+0.00 N-0.10; peak 7.8 sigma
+Copernicus            limit 0.5: E+0.65 N+0.25 |0.70| sd 0.15,0.41 range 0.70-0.80 inside 0/24; displaced-crop repeat E+0.65 N+0.28; peak 4.4 sigma
+Tsiolkovskiy          limit 0.5: E-0.10 N+0.35 |0.36| sd 0.07,0.07 range 0.21-0.46 inside 24/24; displaced-crop repeat E-0.10 N+0.33; peak 3.8 sigma
+Olympus edifice       limit 1: E-0.07 N-0.20 |0.21| sd 0.11,0.15 range 0.05-0.53 inside 24/24; displaced-crop repeat E-0.07 N-0.20; peak 2.6 sigma
+Olympus caldera       limit 1: E+0.55 N-0.27 |0.61| sd 0.15,0.41 range 0.55-1.10 inside 22/24; displaced-crop repeat E-0.20 N+0.00; peak 5.1 sigma
+Arsia caldera r~1.05  limit 1: E-0.38 N-0.40 |0.55| sd 0.11,0.11 range 0.49-1.75 inside 16/24; displaced-crop repeat E-0.38 N-0.40; peak 5.1 sigma
+Arsia ring r~2.3      limit 1: E+1.90 N-1.85 |2.65| sd 0.22,0.15 range 0.90-2.80 inside 1/24; displaced-crop repeat E-0.70 N-0.95; peak 3.8 sigma
+Lyot rim              limit 1: E-0.50 N-0.05 |0.50| sd 0.15,0.07 range 0.30-1.48 inside 23/24; displaced-crop repeat E-0.50 N-0.05; peak 4.1 sigma
+Lyot inner ring       limit 1: E+0.03 N-0.65 |0.65| sd 0.04,0.07 range 0.60-0.75 inside 24/24; displaced-crop repeat E+0.03 N-0.65; peak 8.6 sigma

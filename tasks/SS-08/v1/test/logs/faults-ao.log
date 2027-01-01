@@ -1,0 +1,8 @@
+w-trail-swap-bad | weeks 2x | FAIL trail of Triton at 7599000 s, point 0: 1536.9,-199.8, expected 542.4743184282856,289.9713345286373
+w-arc-mercury-s0 | weeks 2x | FAIL arc of Mercury at 3911400 s, point 0: -2331.2,30497.7, expected 133.00615381395568,244.7782302183527
+w-arc-mercury-s6 | weeks 2x | FAIL arc of Mercury at 7599000 s, point 0: -3707.8,-29870.9, expected 1321.7229754767561,175.90475947463375
+w-arc-mars-s0 | weeks 2x | FAIL arc of Mars at 3911400 s, point 0: -17175.1,-16134.3, expected 390.34991506896415,168.8639714655319
+w-arc-mars-s6 | weeks 2x | FAIL arc of Mars at 7599000 s, point 0: -11486.9,-22840.8, expected 328.71383418129847,-228.21973230186222
+w-arc-jupiter-s0 | weeks 2x | FAIL arc of Jupiter at 3911400 s, point 0: -3597.1,-3761.3, expected 457.8638074766261,265.76950082314215
+w-arc-jupiter-s6 | weeks 2x | FAIL arc of Jupiter at 7599000 s, point 0: -3681.6,-4351.5, expected 400.14547513059,193.7406571148419
+w-arc-uranus-s0 | weeks 2x | FAIL arc of Uranus at 3911400 s, point 0: -7114.3,3844.7, expected 434.402830967677,315.0426063474037

@@ -1,0 +1,12 @@
+round 1: heap 22.892 MB, nodes 558, listeners 116, GPU objects made 19, freed 0
+round 2: heap 22.895 MB, nodes 558, listeners 116, GPU objects made 19, freed 0
+round 3: heap 22.851 MB, nodes 552, listeners 116, GPU objects made 19, freed 0
+round 4: heap 22.861 MB, nodes 552, listeners 116, GPU objects made 19, freed 0
+round 5: heap 22.897 MB, nodes 555, listeners 116, GPU objects made 19, freed 0
+round 6: heap 22.911 MB, nodes 555, listeners 116, GPU objects made 19, freed 0
+round 7: heap 22.878 MB, nodes 552, listeners 116, GPU objects made 19, freed 0
+round 8: heap 22.947 MB, nodes 558, listeners 116, GPU objects made 19, freed 0
+round 9: heap 22.906 MB, nodes 552, listeners 116, GPU objects made 19, freed 0
+round 10: heap 22.934 MB, nodes 558, listeners 116, GPU objects made 19, freed 0
+second to last round: heap 0.039 MB, nodes 0, listeners 0, GPU objects 0 (recorded, no limit)
+checks 293 RESULT PASS

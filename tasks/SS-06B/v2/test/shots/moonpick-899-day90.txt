@@ -1,0 +1,2 @@
+Neptune 2027-03-29 labels 7 (Triton), worst 0.001 px; markers worst 0.000 px; picks 5, 1 of them on the label (Triton); picks while playing 6
+RESULT PASS

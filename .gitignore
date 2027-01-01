@@ -1,0 +1,66 @@
+# Secrets
+.env*
+*.pem
+*.key
+.claude/settings.local.json
+
+# Downloaded tools and build output
+/.blood-src/
+/.blood-web/
+/.toolchain/
+/.sky-tools/
+/lld/
+/stars
+__pycache__/
+
+# Personal and temporary
+.DS_Store
+/.codex/
+/Cosmic-Dive-Agent-Kit/
+/.preview.*
+/.earth.jpg
+/.saturn.jpg
+/.overview.jpg
+/.mobile.jpg
+/chrome-diagnostics.log
+
+# Raw data: publish only the JPL responses and the Gaia job record
+/cache/*
+!/cache/jpl/
+!/cache/provenance.json
+
+# Test screenshots (kept locally)
+/tasks/**/*.jpg
+/tasks/**/*.png
+
+# Test scripts containing local paths
+/tasks/SS-03/v1/retest/spice_check.py
+/tasks/SS-03/v1/retest/gate_ca.py
+/tasks/SS-03/v1/retest/dump.mjs
+/tasks/SS-03/v*/retest/bad.mjs
+/tasks/SS-06B/v3/test/rebuild.sh
+/tasks/SS-06B/v3/test/offline.sh
+
+# Test scripts, logs and summaries containing local paths (kept locally)
+/tasks/FIX-01/v3/test/aborted/
+/tasks/FIX-01/v1/test/offline.sh
+/tasks/FIX-01/v1/test/own/own.sh
+/tasks/FIX-01/v1/test/own/rerun.sh
+/tasks/FIX-01/v1/test/summary.txt
+/tasks/FIX-01/v2/test/offline.sh
+/tasks/FIX-01/v3/test/offline.sh
+/tasks/FIX-01/v3/test/summary.txt
+/tasks/SS-07/v1/test/blood-incomplete-workspace.txt
+/tasks/SS-07/v1/test/blood.txt
+/tasks/SS-07/v1/test/offline.log
+/tasks/SS-07/v1/test/offline.sh
+/tasks/SS-07/v2/test/budgets.log
+/tasks/SS-07/v2/test/focus.log
+/tasks/SS-07/v2/test/offline.log
+/tasks/SS-07/v2/test/offline.sh
+/tasks/SS-07/v2/test/startup.log
+/tasks/SS-07/v3/test/offline.sh
+/tasks/SS-07/v3/test/summary.txt
+/tasks/SS-08/v1/test/offline.sh
+/tasks/SS-08/v1/test/summary.txt
+/tasks/SS-09/v1/test/build.txt

@@ -1,0 +1,54 @@
+typed dates, checks so far 120 bad 0
+click on the day part: focus date typed 25, field 2027-02-25
+cleared day part: field "" Enter -> field "" status No data for this date. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+cleared day part: field "" leave -> field "2027-02-15" status No data for this date. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+reason after leaving stays 7.7 s
+FAIL INFO reason stays after Next day: No data for 1 May 2028. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+same refusal again 5 s later: reason stays 8.0 s
+FAIL playback goes on from the new date 6308961 Play ×600
+FAIL field follows playback again 2027-03-12
+slow: Loading 21 Feb 2027… field 2026-12-29
+typed during loading: field 2027-12-29 then, loaded, 2027-12-29 clock day 54
+FAIL loading wrote into the field
+FAIL typed while loading: wanted 2027-03-25, clock day 54.000 (86), field 2027-12-29, status "No data for 29 Dec 2027. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB"
+refused while loading: No data for 29 Dec 2027. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB -> No data for 29 Dec 2028. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+  then No data for 29 Dec 2028. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB 2027-02-21 54.000
+digit 1 then ArrowUp: field 2027-02-14
+click in the field with digits waiting: field 2027-03-05
+cleared part, click in the field, leave: field "2027-02-15"
+GL errors [] | console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18701/favicon.ico"] | requests 356 refused or remote [[404,"http://127.0.0.1:18701/favicon.ico"]]
+checks 208 RESULT FAIL 5
+desktop exit 0
+typed dates, checks so far 120 bad 0
+click on the day part: focus date typed 25, field 2027-02-25
+cleared day part: field "" Enter -> field "" status No data for this date. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+cleared day part: field "" leave -> field "2027-02-15" status No data for this date. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+reason after leaving stays 7.7 s
+FAIL INFO reason stays after Next day: No data for 1 May 2028. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+same refusal again 5 s later: reason stays 7.9 s
+FAIL playback goes on from the new date 6308961 Play ×600
+FAIL field follows playback again 2027-03-12
+slow: Loading 21 Feb 2027… field 2026-12-29
+typed during loading: field 2027-12-29 then, loaded, 2027-12-29 clock day 54
+FAIL loading wrote into the field
+FAIL typed while loading: wanted 2027-03-25, clock day 54.000 (86), field 2027-12-29, status "No data for 29 Dec 2027. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB"
+refused while loading: No data for 29 Dec 2027. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB -> No data for 29 Dec 2028. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+  then No data for 29 Dec 2028. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB 2027-02-21 54.000
+digit 1 then ArrowUp: field 2027-02-14
+click in the field with digits waiting: field 2027-03-05
+cleared part, click in the field, leave: field "2027-02-15"
+GL errors [] | console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18701/favicon.ico"] | requests 356 refused or remote [[404,"http://127.0.0.1:18701/favicon.ico"]]
+checks 208 RESULT FAIL 5
+phone exit 0
+0-before controls: {"speed":"86400","play":"Play ×86400","scale":"true","note":"True scale, no marker rings","trails":false,"names":false,"gaia":false,"jupiter":true,"slider":"0","date":"2026-12-29 00:00:00","persisted":true,"type":"navigate"}
+0-before behaviour: {"rings":0,"labels":0,"trail":0,"stars":0,"starsAtOnce":0,"rate":86319,"playText":"Play ×86400"}
+1-reload controls: {"speed":"600","play":"Play ×600","scale":"enhanced","note":"Marker rings, not to scale","trails":true,"names":true,"gaia":true,"jupiter":true,"slider":"0","date":"2026-12-29 00:00:00","persisted":false,"type":"reload"}
+1-reload behaviour: {"rings":3,"labels":4,"trail":6960,"stars":100000,"starsAtOnce":100000,"rate":597,"playText":"Play ×600"}
+1-reload: choosing the shown speed again leaves Play ×1
+2-fresh navigation controls: {"speed":"600","play":"Play ×600","scale":"enhanced","note":"Marker rings, not to scale","trails":true,"names":true,"gaia":true,"jupiter":true,"slider":"0","date":"2026-12-29 00:00:00","persisted":false,"type":"navigate"}
+left to /coverage.html
+3-back controls: {"speed":"86400","play":"Play ×86400","scale":"true","note":"True scale, no marker rings","trails":false,"names":false,"gaia":false,"jupiter":true,"slider":"0","date":"2026-12-29 00:00:00","persisted":false,"type":"back_forward"}
+3-back behaviour: {"rings":0,"labels":0,"trail":0,"stars":0,"starsAtOnce":0,"rate":85359,"playText":"Play ×86400"}
+GL errors [] | console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18701/favicon.ico"] | requests 314 refused or remote [[404,"http://127.0.0.1:18701/favicon.ico"]]
+checks 87 RESULT PASS
+reload exit 0

@@ -1,0 +1,5 @@
+gap-arrival-late | clock 2x | FAIL Waiting, shorter frames: 2027-01-25 86394 23:59:54, expected 2419170
+gap-arrival-late | ephemeris 2x | FAIL Playback moved while waiting
+gap-trail-next | playback 2x | FAIL Error: Phobos ring/trail alignment on the second day 0
+gap-dark-side | weeks 2x | FAIL Moon at 3951000 s: brightness 26.7 toward the Sun, 415.9 away
+gap-mirrored | weeks 2x | FAIL Moon at 3951000 s is lit from 32.1 degrees beside the Sun

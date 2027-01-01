@@ -1,0 +1,18 @@
+baseline identity: 270606 vectors and matrices at 6443 times, positions 499,401,402,399,301,199,299,599,501,502,503,504,699,601,602,603,604,605,606,608,799,899, orientations 399,301,499,199,299,599,699,799,899,501,502,503,504,601,602,603,604,605,606,608; differing 0
+unrotated in candidate: 401:false 402:false 10:false ; new ids: 705,701,702,703,704,801,802
+negative cases 638 not refused []
+informational: Mimas single knot X off by 1 km accepted
+informational: Mimas single knot X off by 10 km refused
+informational: Mimas single knot X off by 100 km refused
+informational: Mimas states advanced 600 s, consistent accepted
+informational: Mimas reversed orbit, consistent accepted
+informational: Enceladus reversed orbit, consistent accepted
+informational: Tethys reversed orbit, consistent accepted
+informational: Dione reversed orbit, consistent accepted
+informational: Rhea reversed orbit, consistent accepted
+informational: Titan reversed orbit, consistent accepted
+informational: Iapetus reversed orbit, consistent accepted
+informational: all moons of this planet reversed accepted
+informational: Mimas mirrored in the ICRF equator accepted
+Nereid in orientation sampler: false model: false
+RESULT PASS

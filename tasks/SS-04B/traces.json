@@ -1,0 +1,203 @@
+{
+ "note": "Outlines read by eye in pixels of the 1000 x 1000 crops, final before any offset was computed or the published point drawn. Crop scale and neighborhood came from the published size and position; a random hidden offset of up to 35% of the half width moved each first crop. A web search result had shown published positions of Debussy and Hokusai as numbers before tracing; they were not related to crop pixels.",
+ "rejected": [
+  {
+   "name": "Kuiper",
+   "reason": "No rim or center can be identified: the map shows only an irregular two-lobed bright patch, about twice the published diameter"
+  }
+ ],
+ "features": [
+  {
+   "name": "Debussy",
+   "crop": "DebussyB",
+   "reading_deg": 0.06,
+   "traced": "rim: outer edge of the shadow on the east wall and of the bright west wall; the south is diffuse",
+   "outline": [
+    [
+     185,
+     450
+    ],
+    [
+     190,
+     540
+    ],
+    [
+     205,
+     340
+    ],
+    [
+     250,
+     255
+    ],
+    [
+     340,
+     200
+    ],
+    [
+     440,
+     190
+    ],
+    [
+     560,
+     200
+    ],
+    [
+     680,
+     215
+    ],
+    [
+     765,
+     255
+    ],
+    [
+     805,
+     340
+    ],
+    [
+     830,
+     440
+    ],
+    [
+     825,
+     540
+    ],
+    [
+     790,
+     630
+    ],
+    [
+     740,
+     720
+    ],
+    [
+     640,
+     800
+    ],
+    [
+     540,
+     830
+    ],
+    [
+     440,
+     805
+    ],
+    [
+     340,
+     745
+    ],
+    [
+     260,
+     650
+    ]
+   ]
+  },
+  {
+   "name": "Hokusai",
+   "crop": "HokusaiB",
+   "reading_deg": 0.13,
+   "traced": "rim: outer edge of the shadow on the east wall and of the gray band around the bright floor in the west; north and south are diffuse",
+   "outline": [
+    [
+     200,
+     560
+    ],
+    [
+     205,
+     470
+    ],
+    [
+     225,
+     390
+    ],
+    [
+     270,
+     310
+    ],
+    [
+     335,
+     250
+    ],
+    [
+     420,
+     225
+    ],
+    [
+     510,
+     225
+    ],
+    [
+     600,
+     245
+    ],
+    [
+     680,
+     300
+    ],
+    [
+     730,
+     370
+    ],
+    [
+     745,
+     460
+    ],
+    [
+     745,
+     550
+    ],
+    [
+     725,
+     630
+    ],
+    [
+     680,
+     700
+    ],
+    [
+     610,
+     750
+    ],
+    [
+     520,
+     775
+    ],
+    [
+     430,
+     770
+    ],
+    [
+     345,
+     740
+    ],
+    [
+     275,
+     690
+    ],
+    [
+     225,
+     630
+    ]
+   ]
+  }
+ ],
+ "crops": {
+  "DebussyB": {
+   "center_px": [
+    1096.3995510912798,
+    705.9181040986826
+   ],
+   "map_px_per_crop_px": 0.017066666666666667,
+   "cos_lat": 0.8295252446849841,
+   "half": 500.0
+  },
+  "HokusaiB": {
+   "center_px": [
+    1119.2103054055942,
+    182.69983794540468
+   ],
+   "map_px_per_crop_px": 0.02503111111111111,
+   "cos_lat": 0.5322853919857339,
+   "half": 500.0
+  }
+ }
+}

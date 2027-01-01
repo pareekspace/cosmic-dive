@@ -1,0 +1,20 @@
+typed dates, checks so far 120 bad 0
+click on the day part: focus date typed 25, field 2027-02-25
+cleared day part: field "" Enter -> field "" status No data for this date. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+cleared day part: field "" leave -> field "2027-02-15" status No data for this date. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+reason after leaving stays 7.7 s
+FAIL INFO reason stays after Next day: No data for 1 May 2028. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+same refusal again 5 s later: reason stays 8.0 s
+FAIL playback goes on from the new date 6308961 Play ×600
+FAIL field follows playback again 2027-03-12
+slow: Loading 21 Feb 2027… field 2026-12-29
+typed during loading: field 2027-12-29 then, loaded, 2027-12-29 clock day 54
+FAIL loading wrote into the field
+FAIL typed while loading: wanted 2027-03-25, clock day 54.000 (86), field 2027-12-29, status "No data for 29 Dec 2027. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB"
+refused while loading: No data for 29 Dec 2027. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB -> No data for 29 Dec 2028. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+  then No data for 29 Dec 2028. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB 2027-02-21 54.000
+digit 1 then ArrowUp: field 2027-02-14
+click in the field with digits waiting: field 2027-03-05
+cleared part, click in the field, leave: field "2027-02-15"
+GL errors [] | console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18701/favicon.ico"] | requests 356 refused or remote [[404,"http://127.0.0.1:18701/favicon.ico"]]
+checks 208 RESULT FAIL 5

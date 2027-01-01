@@ -1,0 +1,90 @@
+noaxes-599 | satellites 2x | FAIL Europa lacks axes, or has invented ones
+noaxes-599 | satellites-playback 2x | FAIL Europa lacks axes, or has invented ones
+noturn-both-599 | satellites 2x | FAIL Accepted Jupiter Io orientation noOrientation
+noturn-both-599 | satellites-playback 2x | FAIL Europa lacks axes, or has invented ones
+hidden-front-599 | satellites-playback 2x | PASS
+reversed-599 | satellites 2x | FAIL Europa knots are not the source values
+reversed-599 | satellites-playback 2x | PASS
+noaxes-699 | satellites 2x | FAIL Mimas lacks axes, or has invented ones
+noaxes-699 | satellites-playback 2x | FAIL Mimas lacks axes, or has invented ones
+noturn-both-699 | satellites 2x | FAIL Accepted Jupiter Io orientation noOrientation
+noturn-both-699 | satellites-playback 2x | FAIL Mimas lacks axes, or has invented ones
+hidden-front-699 | satellites-playback 2x | PASS
+reversed-699 | satellites 2x | FAIL Mimas knots are not the source values
+reversed-699 | satellites-playback 2x | PASS
+noaxes-799 | satellites 2x | FAIL Ariel lacks axes, or has invented ones
+noaxes-799 | satellites-playback 2x | FAIL Ariel lacks axes, or has invented ones
+noturn-both-799 | satellites 2x | FAIL Accepted Jupiter Io orientation noOrientation
+noturn-both-799 | satellites-playback 2x | FAIL Ariel lacks axes, or has invented ones
+hidden-front-799 | satellites-playback 2x | PASS
+reversed-799 | satellites 2x | FAIL Ariel knots are not the source values
+reversed-799 | satellites-playback 2x | PASS
+noaxes-899 | satellites 2x | FAIL Triton lacks axes, or has invented ones
+noaxes-899 | satellites-playback 2x | FAIL Triton lacks axes, or has invented ones
+noturn-both-899 | satellites 2x | FAIL Accepted Jupiter Io orientation noOrientation
+noturn-both-899 | satellites-playback 2x | FAIL Triton lacks axes, or has invented ones
+hidden-front-899 | satellites-playback 2x | PASS
+reversed-899 | satellites 2x | FAIL Triton knots are not the source values
+reversed-899 | satellites-playback 2x | PASS
+hidden-503 | satellites-playback 2x | FAIL Ganymede marker/trail 0
+hidden-606 | satellites-playback 2x | FAIL Titan marker/trail 0
+hidden-704 | satellites-playback 2x | FAIL Oberon marker/trail 0
+hidden-802 | satellites-playback 2x | FAIL Nereid marker/trail 0
+hidden-once-502 | satellites-playback 2x | FAIL Europa marker/trail 108
+hidden-once-601 | satellites-playback 2x | FAIL Mimas marker/trail 108
+hidden-once-701 | satellites-playback 2x | FAIL Ariel marker/trail 108
+hidden-once-801 | satellites-playback 2x | FAIL Triton marker/trail 108
+labelswap-502-503 | satellites-playback 2x | FAIL Europa,Ganymede has no label beside its marker at 0
+labelswap-601-606 | satellites-playback 2x | FAIL Mimas,Titan has no label beside its marker at 0
+labelswap-701-704 | satellites-playback 2x | FAIL Ariel has no label beside its marker at 0
+labelswap-801-802 | satellites-playback 2x | FAIL Triton,Nereid has no label beside its marker at 0
+label-60px-704 | satellites-playback 2x | FAIL Oberon has no label beside its marker at 108
+alwaysshown-801 | satellites-playback 2x | PASS
+ring-13.96px | satellites-playback 2x | FAIL Europa,Ganymede,Callisto marker/trail 0
+marker-frozen-501 | satellites-playback 2x | FAIL Io motion
+marker-frozen-705 | satellites-playback 2x | FAIL Miranda motion
+marker-frozen-802 | satellites-playback 2x | FAIL Nereid motion
+nolabel-704 | satellites-playback 2x | FAIL Oberon has no label beside its marker at 108
+nolabel-503 | satellites-playback 2x | FAIL Ganymede has no label beside its marker at 0
+nolabel-608 | satellites-playback 2x | FAIL Iapetus has no label beside its marker at 0
+nolabel-802 | satellites-playback 2x | FAIL Nereid has no label beside its marker at 0
+pickother-703 | satellites-playback 2x | FAIL Titania moving pick: Oberon
+nereid-notext | satellites-playback 2x | FAIL Nereid rotation text
+nereid-overview | satellites-playback 2x | FAIL Overview rotation text
+nereid-frozen | satellites-playback 2x | FAIL Nereid marker/trail 36
+nereid-drift | satellites-playback 2x | PASS
+nereid-invented-loose | satellites-playback 2x | FAIL Nereid lacks axes, or has invented ones
+nereid-invented | satellites-playback 2x | FAIL Startup: Incompatible orientation grid or reference frame
+nereid-check-removed | satellites-playback 2x | FAIL Viewer accepted invented Nereid rotation: Loading Gaia DR4…
+transposed-801 | satellites-playback 2x | FAIL Triton GPU axis 0
+transposed-705 | satellites-playback 2x | FAIL Miranda GPU axis 0
+nereid-invented | satellites 2x | FAIL Incompatible orientation grid or reference frame
+nereid-check-removed | satellites 2x | FAIL Accepted Neptune Nereid invented rotation borrowed
+nereid-invented-loose | satellites 2x | FAIL Triton orientation exchanged changed nothing
+nereid-frozen | satellites 2x | FAIL Nereid 214881223874.33 mm, limit 10
+nereid-drift | satellites 2x | FAIL Nereid 1000.4043596857952 mm, limit 10
+accidental-error | satellites 2x | FAIL Cannot read properties of undefined (reading 'x')
+typeerror-tracks | satellites 2x | FAIL Jupiter parentName stopped by oops
+knot-500m-705 | satellites 2x | FAIL Miranda knots are not the source values
+transposed-899 | planets-playback 2x | FAIL Neptune turned -15.940507028843207 degrees per hour
+transposed-799 | planets-playback 2x | FAIL Uranus turned -5.1350410739476455 degrees per hour
+transposed-899 | orientation-playback 2x | FAIL Error: Neptune GPU matrix at 0
+transposed-799 | orientation-playback 2x | FAIL Error: Uranus GPU matrix at 0
+page-old-zoom | planets-playback 2x | PASS
+alwaysshown-501 | satellites-playback 2x | FAIL Io marker/trail 0
+alwaysshown-602 | satellites-playback 2x | PASS
+alwaysshown-801 | satellites-playback 2x | PASS
+sense-triton-prograde | satellites 2x | FAIL Triton sense of motion 157.333544931233
+sense-ariel-retrograde | satellites 2x | FAIL Ariel sense of motion 0.01943632149099843
+sense-nereid | satellites 2x | FAIL Nereid sense of motion 28.901008807689045
+reversed-all-801 | satellites 2x | FAIL Triton 361440492555.83936 mm, limit 10
+reversed-all-701 | satellites 2x | FAIL Ariel 361900844984.88916 mm, limit 8
+reversed-all-502 | satellites 2x | FAIL Europa 1032360574269.3551 mm, limit 3
+hidden for no reason within 1.6 radii of planet 599 | satellites-playback 2x | PASS | hid HID Io 0, Ganymede 0, Ganymede 60, Io 360, Io 420, Io 480, Io 540, Io 600, Io 64800
+hidden for no reason within 4 radii of planet 599 | satellites-playback 2x | FAIL Ganymede marker/trail 0 | hid 
+hidden for no reason within 1.6 radii of planet 699 | satellites-playback 2x | PASS | hid HID Tethys 600, Tethys 660, Tethys 720, Tethys 0, Tethys 60, Mimas 10800, Rhea 64800, Mimas 14400, Mimas 50400, Mimas 54000, Mimas 57600, Mimas 18000, Mimas 21600, Mimas 61200, Enceladus 64800, Mimas 25200, Mimas 28800, Mimas 64800, Mimas 68400, Enceladus 82800, Enceladus 82860, Enceladus 21600
+hidden for no reason within 4 radii of planet 699 | satellites-playback 2x | FAIL Mimas,Enceladus,Tethys marker/trail 0 | hid 
+hidden for no reason within 1.6 radii of planet 799 | satellites-playback 2x | PASS | hid HID Umbriel 86400, Umbriel 86399, Ariel 82800, Miranda 50400, Miranda 57600, Miranda 10800, Miranda 64800, Miranda 68400, Miranda 7200, Miranda 14400, Miranda 72000, Miranda 25200, Miranda 28800, Umbriel 82800, Miranda 21600, Ariel 43200
+hidden for no reason within 4 radii of planet 799 | satellites-playback 2x | FAIL Miranda marker/trail 72 | hid 
+hidden for no reason within 1.6 radii of planet 899 | satellites-playback 2x | PASS | hid HID 
+hidden for no reason within 4 radii of planet 899 | satellites-playback 2x | PASS | hid HID 

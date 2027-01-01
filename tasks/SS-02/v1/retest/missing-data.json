@@ -1,0 +1,143 @@
+[
+ {
+  "case": "missing404",
+  "status": "Unavailable: earth.json",
+  "navButtons": 0,
+  "title": "Earth",
+  "facts": "",
+  "panel": false,
+  "clock": "",
+  "afterClicks": {
+   "title": "Earth",
+   "modal": false
+  }
+ },
+ {
+  "case": "networkError",
+  "status": "Failed to fetch",
+  "navButtons": 0,
+  "title": "Earth",
+  "facts": "",
+  "panel": false,
+  "clock": "",
+  "afterClicks": {
+   "title": "Earth",
+   "modal": false
+  }
+ },
+ {
+  "case": "emptyBody",
+  "status": "Unexpected end of JSON input",
+  "navButtons": 0,
+  "title": "Earth",
+  "facts": "",
+  "panel": false,
+  "clock": "",
+  "afterClicks": {
+   "title": "Earth",
+   "modal": false
+  }
+ },
+ {
+  "case": "truncatedJSON",
+  "status": "Expected ',' or ']' after array element in JSON at position 5000 (line 1 column 5001)",
+  "navButtons": 0,
+  "title": "Earth",
+  "facts": "",
+  "panel": false,
+  "clock": "",
+  "afterClicks": {
+   "title": "Earth",
+   "modal": false
+  }
+ },
+ {
+  "case": "shortGrid",
+  "status": "Incompatible ephemeris grid or reference frame",
+  "navButtons": 0,
+  "title": "Earth",
+  "facts": "",
+  "panel": false,
+  "clock": "",
+  "afterClicks": {
+   "title": "Earth",
+   "modal": false
+  }
+ },
+ {
+  "case": "nullValue",
+  "status": "Incompatible ephemeris grid or reference frame",
+  "navButtons": 0,
+  "title": "Earth",
+  "facts": "",
+  "panel": false,
+  "clock": "",
+  "afterClicks": {
+   "title": "Earth",
+   "modal": false
+  }
+ },
+ {
+  "case": "wrongSolution",
+  "status": "Incompatible ephemeris grid or reference frame",
+  "navButtons": 0,
+  "title": "Earth",
+  "facts": "",
+  "panel": false,
+  "clock": "",
+  "afterClicks": {
+   "title": "Earth",
+   "modal": false
+  }
+ },
+ {
+  "case": "barycentreId",
+  "status": "Incompatible ephemeris grid or reference frame",
+  "navButtons": 0,
+  "title": "Earth",
+  "facts": "",
+  "panel": false,
+  "clock": "",
+  "afterClicks": {
+   "title": "Earth",
+   "modal": false
+  }
+ },
+ {
+  "case": "moonMissing",
+  "status": "Incompatible ephemeris grid or reference frame",
+  "navButtons": 0,
+  "title": "Earth",
+  "facts": "",
+  "panel": false,
+  "clock": "",
+  "afterClicks": {
+   "title": "Earth",
+   "modal": false
+  }
+ },
+ {
+  "case": "finiteButWrong",
+  "status": "(hidden: app started)",
+  "navButtons": 12,
+  "title": "Earth",
+  "facts": "Mean radius6,371 km\nFrom Sun0.983 AU",
+  "panel": true,
+  "clock": "+00:00:00",
+  "moonFacts": "Mean radius1,737.5 km\nFrom Earth374,214.4 km",
+  "moonTitle": "Moon"
+ },
+ {
+  "case": "missing404 (mars.json)",
+  "status": "Unavailable: mars.json?v=4",
+  "navButtons": 0,
+  "title": "Earth",
+  "facts": "",
+  "panel": false,
+  "clock": "",
+  "afterClicks": {
+   "title": "Earth",
+   "modal": false
+  }
+ }
+]

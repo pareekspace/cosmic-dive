@@ -1,0 +1,3 @@
+Moon reversed orbit, consistent accepted
+Phobos reversed orbit, consistent accepted
+Deimos reversed orbit, consistent accepted

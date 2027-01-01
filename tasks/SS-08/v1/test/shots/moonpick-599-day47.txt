@@ -1,0 +1,2 @@
+Jupiter 2027-02-14 labels 32 (Io, Europa, Ganymede, Callisto), worst 0.005 px; markers worst 0.000 px; picks 7, 2 of them on the label (Io, Europa); picks while playing 6
+RESULT PASS

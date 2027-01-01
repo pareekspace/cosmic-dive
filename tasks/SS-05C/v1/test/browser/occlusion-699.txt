@@ -1,0 +1,4 @@
+camera turned 34 steps right, 4 down
+camera distance 1709592 km; trail residual px 0.067
+occlusion: 83 moon epochs behind Saturn {"Dione":23,"Enceladus":17,"Mimas":15,"Rhea":28}, 28 in front of the disk, 8 at an edge or behind another moon skipped, 14 picks through the disk gave Saturn unless listed; disagreements []
+RESULT PASS

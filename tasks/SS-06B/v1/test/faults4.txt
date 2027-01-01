@@ -1,0 +1,17 @@
+hermite | mars 2x | Mars FAIL max midpoint error 5013.516998352683 m; 96 former knots 5941.946055909759 m; 49 knots 0 km
+hermite | sun 2x | FAIL Error: Mars {"withheld":{"n":432,"max_m":5895.89605825485,"rms_m":4124.32227992108},"knots":{"n":49,"max_m":0,"rms_m":0}}
+hermite | planets 2x | FAIL Mercury midpoints mm 2949600.2710854835 2943784.3247051667
+hermite | earth 2x | FAIL Error: 399/10 at 600 s: 4037043.2857247954 mm, 0.00005489293230127765 mm/s
+hermite | satellites 2x | FAIL Io 1305746.6900822963 mm, limit 837
+moon-sum | sun 2x | FAIL Error: Phobos {"withheld":{"n":432,"max_m":9.631709793858409,"rms_m":5.783310768072259},"knots":{"n":49,"max_m":0.009543225294534132,"rms_m":0.009375537697712124}}
+moon-sum | earth 2x | FAIL Error: 301/399 at 0 s: 374.21474428761167 mm, 0 mm/s
+moon-sum | mars 2x | Phobos FAIL max midpoint error 9.637663487650457 m; 0 former knots 0 m; 145 knots 0.000009531384871326116 km
+moon-sum | satellites 2x | FAIL Io 422.71801494423886 mm, limit 3
+hermite | planets-playback 2x | PASS
+f5-trail-day0 | orientation-playback 2x | PASS
+f4-pole-fixed | orientation 2x | TIMEOUT {
+  "result": "PASS",
+  "limit_arcsec": 0.01,
+  "limit_matrix": 1e-12,
+  "refuse
+hash-js-skipped | clock 2x | PASS

@@ -1,0 +1,52 @@
+[
+ {
+  "to": "Moon",
+  "size": "375x667",
+  "title": "Moon",
+  "km": 26001,
+  "afterRefocusKm": 26001,
+  "r": 50.5,
+  "hid": 0,
+  "gl": 0
+ },
+ {
+  "to": "Earth",
+  "size": "1024x768",
+  "title": "Earth",
+  "km": 33328,
+  "afterRefocusKm": 33328,
+  "r": 169,
+  "hid": 0,
+  "gl": 0
+ },
+ {
+  "to": "Mars",
+  "size": "1440x900",
+  "title": "Mars",
+  "km": 85005,
+  "afterRefocusKm": 85005,
+  "r": 40.6,
+  "hid": 0,
+  "gl": 0
+ },
+ {
+  "to": "Earth",
+  "size": "667x375",
+  "title": "Earth",
+  "km": 45446,
+  "afterRefocusKm": 45446,
+  "r": 60,
+  "hid": 41.48,
+  "gl": 0
+ },
+ {
+  "to": "Moon",
+  "size": "375x600",
+  "title": "Moon",
+  "km": 12394,
+  "afterRefocusKm": 12394,
+  "r": 96,
+  "hid": 29.38,
+  "gl": 0
+ }
+]

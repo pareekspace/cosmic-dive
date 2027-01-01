@@ -1,0 +1,10 @@
+/// Spike #1: freestanding, zero-import wasm32 stars island built on `pkg/web`.
+Package {
+    name: "stars"
+    src: "."
+    entry: "stars.root"
+    deps: [Dep { name: "field" }, Dep { name: "web", caps: [] }]
+    caps: []
+    test_caps: []
+    ffi: Ffi { symbols: ["bw_*"] }
+}

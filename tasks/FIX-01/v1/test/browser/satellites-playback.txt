@@ -1,0 +1,32 @@
+http://127.0.0.1:8765/verify-satellites-playback.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 22.2 s
+PASS
+Jupiter: dock, 4 trails, markers and separate labels PASS; every removed or moved marker and label noticed
+Jupiter: 35 markers hidden behind the planet (Europa, Io) PASS; each noticed when shown
+Io: search, focus, pick, tracking, surface, details and playback PASS
+Europa: search, focus, pick, tracking, surface, details and playback PASS
+Ganymede: search, focus, pick, tracking, surface, details and playback PASS
+Callisto: search, focus, pick, tracking, surface, details and playback PASS
+Saturn: dock, 7 trails, markers and separate labels PASS; every removed or moved marker and label noticed
+Saturn: 55 markers hidden behind the planet (Dione, Enceladus, Mimas, Rhea) PASS; each noticed when shown
+Mimas: search, focus, pick, tracking, surface, details and playback PASS
+Enceladus: search, focus, pick, tracking, surface, details and playback PASS
+Tethys: search, focus, pick, tracking, surface, details and playback PASS
+Dione: search, focus, pick, tracking, surface, details and playback PASS
+Rhea: search, focus, pick, tracking, surface, details and playback PASS
+Titan: search, focus, pick, tracking, surface, details and playback PASS
+Iapetus: search, focus, pick, tracking, surface, details and playback PASS
+Uranus: dock, 5 trails, markers and separate labels PASS; every removed or moved marker and label noticed
+Uranus: 13 markers hidden behind the planet (Miranda) PASS; each noticed when shown
+Miranda: search, focus, pick, tracking, surface, details and playback PASS
+Ariel: search, focus, pick, tracking, surface, details and playback PASS
+Umbriel: search, focus, pick, tracking, surface, details and playback PASS
+Titania: search, focus, pick, tracking, surface, details and playback PASS
+Oberon: search, focus, pick, tracking, surface, details and playback PASS
+Neptune: dock, 2 trails, markers and separate labels PASS; every removed or moved marker and label noticed
+Neptune: 21 markers hidden behind the planet (Triton) PASS; each noticed when shown
+Triton: search, focus, pick, tracking, surface, details and playback PASS
+Nereid: search, focus, pick, tracking, surface, details and playback PASS
+18 radii and 18 light directions on the GPU agree with the data; 124 markers hidden behind planets PASS
+Overview PASS
+Viewer refuses missing, exchanged and wrong satellites, with the hashes and without them PASS
+--- console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18825/favicon.ico","error Error: Unavailable: ephemeris/manifest.json\n    at failure (http://127.0.0.1:18825/load.js?v=stall1:10:35)\n    at load (http://127.0.0.1:18825/load.js?v=stall1:52:9)\n    at async openEphemeris (http://127.0.0.1:18825/ephemeris.js?v=stall1:42:12)\n    at async start (http://127.0.0.1:18825/explorer.js?v=controls4:64:18)","error Error: Unavailable: ephemeris/manifest.json\n    at failure (http://127.0.0.1:18825/load.js?v=stall1:10:35)\n    at load (http://127.0.0.1:18825/load.js?v=stall1:52:9)\n    at async openEphemeris (http://127.0.0.1:18825/ephemeris.js?v=stall1:42:12)\n    at async start (http://127.0.0.1:18825/explorer.js?v=controls4:64:18)","error Error: Unavailable: ephemeris/week-00.bin\n    at failure (http://127.0.0.1:18825/load.js?v=stall1:10:35)\n    at load (http://127.0.0.1:18825/load.js?v=stall1:52:9)\n    at async fetchWeek (http://127.0.0.1:18825/ephemeris.js?v=stall1:50:62)","error Error: Unavailable: ephemeris/week-00.bin\n    at failure (http://127.0.0.1:18825/load.js?v=stall1:10:35)\n    at load (http://127.0.0.1:18825/load.js?v=stall1:52:9)\n    at async fetchWeek (http://127.0.0.1:18825/ephemeris.js?v=stall1:50:62)","error Error: The ephemeris manifest is damaged or from another version\n    at openEphemeris (http://127.0.0.1:18825/ephemeris.js?v=stall1:43:42)\n    at async start (http://127.0.0.1:18825/explorer.js?v=controls4:64:18)","error Error: Incompatible file length\n    at unpack (http://127.0.0.1:18825/ephemeris.js?v=stall1:30:27)\n    at fetchWeek (http://127.0.0.1:18825/ephemeris.js?v=stall1:52:27)","error Error: week-00.bin is damaged\n    at fetchWeek (http://127.0.0.1:18825/ephemeris.js?v=stall1:51:69)","error Error: Incompatible positions of Io\n    at positionSampler (http://127.0.0.1:18825/mars.js?v=week1:84:10)\n    at weekSampler (http://127.0.0.1:18825/ephemeris.js?v=stall1:36:18)\n    at fetchWeek (http://127.0.0.1:18825/ephemeris.js?v=stall1:52:10)","error Error: The ephemeris manifest is damaged or from another version\n    at openEphemeris (http://127.0.0.1:18825/ephemeris.js?v=stall1:43:42)\n    at async start (http://127.0.0.1:18825/explorer.js?v=controls4:64:18)","error Error: Incompatible positions of Io\n    at positionSampler (http://127.0.0.1:18825/mars.js?v=week1:84:10)\n    at weekSampler (http://127.0.0.1:18825/ephemeris.js?v=stall1:36:18)\n    at fetchWeek (http://127.0.0.1:18825/ephemeris.js?v=stall1:52:10)","error Error: The ephemeris manifest is damaged or from another version\n    at openEphemeris (http://127.0.0.1:18825/ephemeris.js?v=stall1:43:42)\n    at async start (http://127.0.0.1:18825/explorer.js?v=controls4:64:18)","error Error: Incompatible file length\n    at unpack (http://127.0.0.1:18825/ephemeris.js?v=stall1:30:27)\n    at fetchWeek (http://127.0.0.1:18825/ephemeris.js?v=stall1:52:27)","error Error: week-00.bin is damaged\n    at fetchWeek (http://127.0.0.1:18825/ephemeris.js?v=stall1:51:69)","error Error: Incompatible orientation of Io\n    at orientationSampler (http://127.0.0.1:18825/orientation.js?v=week1:50:10)\n    at weekSampler (http://127.0.0.1:18825/ephemeris.js?v=stall1:36:58)\n    at fetchWeek (http://127.0.0.1:18825/ephemeris.js?v=stall1:52:10)"] http>=400 [[404,"http://127.0.0.1:18825/favicon.ico"]]

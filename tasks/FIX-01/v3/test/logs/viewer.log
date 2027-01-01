@@ -1,0 +1,16 @@
+Now at 31 Dec 12:34:56 UTC: 2026-12-31 12:36:06 JPL HORIZONS  /  31 DEC 2026 12:34:56 UTC
+burst of three dates, files late and out of order: shown 2027-03-03 12:36:06
+week 5 '404' refused, then loaded on retry
+week 5 'offline' refused, then loaded on retry
+week 5 'short' refused, then loaded on retry
+week 5 {bit:0} refused, then loaded on retry
+week 5 {bit:1219887} refused, then loaded on retry
+missing next week: 2027-01-11 23:59:58 Play ×600 | No data for 12 Jan 2027 to 18 Jan 2027: Unavailable: ephemeris/week-02.bin. The clock stays at the last valid time. Try again with Play or by choosing the date.
+label in playback: 171 frames, 144 late, 0 wrong
+requests 104 all to own files; console []
+Now at 2026-12-28T23:58:50.815Z off: No data for the current time, 28 Dec 2026. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+Now at 2026-12-28T23:58:50.816Z 2026-12-29 00:00:00
+Now at 2027-03-29T23:58:50.816Z 2027-03-29 24:00:00
+Now at 2027-03-29T23:58:50.817Z off: No data for the current time, 29 Mar 2027. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+Now at 2028-01-01T00:00:00.000Z off: No data for the current time, 1 Jan 2028. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+checks 51 RESULT PASS

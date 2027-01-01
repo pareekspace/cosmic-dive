@@ -1,0 +1,60 @@
+Saturn 3m header: Saturn (699) {source: sat441l} | Sun (10) {source: DE441}
+
+Mimas: range 181933 to 189140 km. Raw consistency Sun-(planet+moon) mm 1.139 / 0.4376, mm/s 1.124e-08 / 4.306e-09
+  knots and endpoints exact; midpoints(144) mm 2591 / 2235, mm/s 0.04615 / 0.03568
+  withheld(432) planet mm 2591 / 1502 limit 5100; mm/s 13.27 / 8.661; seeded 60 2591 / 1532
+  withheld(432) Sun mm 2591 / 1502 limit 5105.0; mm/s 13.27 / 8.661; seeded 60 2591 / 1532; Sun knots(49) 0.9555 / 0.4025; endpoints 0.267, 0.477
+  motion: orbit normal to Saturn spin axis 1.58 deg (prograde; planet W rate 810.7939024), to Saturn orbit normal 28.30; production motion vs raw normal 0.0000; range day start 187272 end 188278 km; moved 21.483 deg
+  measured +Y equals Z x X to 6.7e-16
+  arcsec: Horizons withheld(432) 0.004241 / 0.003258, knots 3.003e-06 / 8.577e-07, endpoints 1.015e-09 / 7.181e-10; SPICE withheld(1296, 60 s) 0.004241 / 0.003258, seeded 2000 0.00424 / 0.003064
+  matrix error 2.0e-15 over 6441; spin +381.99563 deg/day (PCK 381.994555); +X to Saturn max 10.93 deg; spin axis (pole x sign of W rate) to orbit normal 0.315 deg
+
+Enceladus: range 236922 to 238873 km. Raw consistency Sun-(planet+moon) mm 1.142 / 0.4326, mm/s 1.247e-08 / 4.438e-09
+  knots and endpoints exact; midpoints(144) mm 661.7 / 645.5, mm/s 0.007286 / 0.006944
+  withheld(432) planet mm 661.7 / 433.7 limit 1320; mm/s 3.388 / 2.501; seeded 60 661.6 / 448.1
+  withheld(432) Sun mm 662.2 / 433.7 limit 1325.0; mm/s 3.388 / 2.501; seeded 60 661.2 / 448.1; Sun knots(49) 1.198 / 0.4331; endpoints 0.481, 0.0596
+  motion: orbit normal to Saturn spin axis 0.01 deg (prograde; planet W rate 810.7939024), to Saturn orbit normal 26.72; production motion vs raw normal 0.0000; range day start 238873 end 238657 km; moved 96.469 deg
+  arcsec: Horizons withheld(432) 3.602e-06 / 1.095e-06, knots 3.002e-06 / 1.134e-06, endpoints 1.501e-06 / 1.501e-06; SPICE withheld(1296, 60 s) 3.002e-06 / 9.139e-07, seeded 2000 2.933e-06 / 9.108e-07
+  matrix error 2.0e-15 over 6441; spin +262.73190 deg/day (PCK 262.7318996); +X to Saturn max 5.05 deg; spin axis (pole x sign of W rate) to orbit normal 0.028 deg
+
+Tethys: range 294653 to 294690 km. Raw consistency Sun-(planet+moon) mm 1.176 / 0.4321, mm/s 1.137e-08 / 3.86e-09
+  knots and endpoints exact; midpoints(144) mm 219.1 / 219, mm/s 0.001689 / 0.001687
+  withheld(432) planet mm 219.1 / 147.1 limit 439; mm/s 1.122 / 0.8486; seeded 60 219.1 / 152.3
+  withheld(432) Sun mm 219.8 / 147.2 limit 444.0; mm/s 1.123 / 0.8486; seeded 60 219.8 / 152.3; Sun knots(49) 0.9555 / 0.4633; endpoints 0.238, 0.477
+  motion: orbit normal to Saturn spin axis 1.09 deg (prograde; planet W rate 810.7939024), to Saturn orbit normal 27.21; production motion vs raw normal 0.0000; range day start 294688 end 294653 km; moved 169.306 deg
+  arcsec: Horizons withheld(432) 0.0002436 / 0.0001875, knots 1.501e-06 / 5.672e-07, endpoints 1.286e-10 / 1.198e-10; SPICE withheld(1296, 60 s) 0.0002436 / 0.0001875, seeded 2000 0.0002436 / 0.0001763
+  matrix error 2.0e-15 over 6441; spin +190.69792 deg/day (PCK 190.6979085); +X to Saturn max 1.11 deg; spin axis (pole x sign of W rate) to orbit normal 0.802 deg
+
+Dione: range 376575 to 377938 km. Raw consistency Sun-(planet+moon) mm 1.165 / 0.4365, mm/s 8.893e-09 / 3.801e-09
+  knots and endpoints exact; midpoints(144) mm 64.68 / 63.91, mm/s 0.00035 / 0.0003419
+  withheld(432) planet mm 64.67 / 42.94 limit 129; mm/s 0.3311 / 0.2477; seeded 60 64.61 / 44.52
+  withheld(432) Sun mm 64.86 / 42.95 limit 134.0; mm/s 0.3314 / 0.2477; seeded 60 64.86 / 44.51; Sun knots(49) 1.192 / 0.4531; endpoints 0.477, 0.238
+  motion: orbit normal to Saturn spin axis 0.03 deg (prograde; planet W rate 810.7939024), to Saturn orbit normal 26.70; production motion vs raw normal 0.0000; range day start 377938 end 376576 km; moved 131.748 deg
+  arcsec: Horizons withheld(432) 1.651e-06 / 6.265e-07, knots 1.501e-06 / 6.521e-07, endpoints 7.504e-07 / 5.306e-07; SPICE withheld(1296, 60 s) 1.426e-06 / 5.652e-07, seeded 2000 1.52e-06 / 4.836e-07
+  matrix error 2.0e-15 over 6441; spin +131.53493 deg/day (PCK 131.5349316); +X to Saturn max 0.98 deg; spin axis (pole x sign of W rate) to orbit normal 0.048 deg
+
+Rhea: range 526549 to 526786 km. Raw consistency Sun-(planet+moon) mm 1.145 / 0.4425, mm/s 7.182e-09 / 3.334e-09
+  knots and endpoints exact; midpoints(144) mm 12.04 / 12.03, mm/s 3.961e-05 / 3.903e-05
+  withheld(432) planet mm 12.04 / 8.081 limit 24.1; mm/s 0.06164 / 0.04661; seeded 60 12.04 / 8.366
+  withheld(432) Sun mm 13.17 / 8.092 limit 29.1; mm/s 0.06321 / 0.04661; seeded 60 12.87 / 8.38; Sun knots(49) 0.9557 / 0.4034; endpoints 0.119, 0.481
+  motion: orbit normal to Saturn spin axis 0.30 deg (prograde; planet W rate 810.7939024), to Saturn orbit normal 26.97; production motion vs raw normal 0.0000; range day start 526786 end 526581 km; moved 79.826 deg
+  arcsec: Horizons withheld(432) 5.2e-06 / 3.973e-06, knots 7.504e-07 / 2.57e-07, endpoints 3.752e-07 / 2.653e-07; SPICE withheld(1296, 60 s) 5.176e-06 / 3.972e-06, seeded 2000 5.182e-06 / 3.735e-06
+  matrix error 2.0e-15 over 6441; spin +79.69005 deg/day (PCK 79.6900478); +X to Saturn max 2.88 deg; spin axis (pole x sign of W rate) to orbit normal 0.049 deg
+
+Titan: range 1224608 to 1237739 km. Raw consistency Sun-(planet+moon) mm 1.119 / 0.4567, mm/s 3.267e-09 / 1.339e-09
+  knots and endpoints exact; midpoints(144) mm 0.1761 / 0.1688, mm/s 2.645e-06 / 1.051e-06
+  withheld(432) planet mm 0.1761 / 0.1134 limit 10; mm/s 0.0009001 / 0.000654; seeded 60 0.1746 / 0.1179
+  withheld(432) Sun mm 1.205 / 0.4679 limit 15.0; mm/s 0.002921 / 0.001069; seeded 60 1.198 / 0.4416; Sun knots(49) 0.9538 / 0.4273; endpoints 0.477, 0.246
+  motion: orbit normal to Saturn spin axis 0.40 deg (prograde; planet W rate 810.7939024), to Saturn orbit normal 26.37; production motion vs raw normal 0.0000; range day start 1237739 end 1224608 km; moved 22.223 deg
+  arcsec: Horizons withheld(432) 2.439e-07 / 8.598e-08, knots 1.876e-07 / 6.964e-08, endpoints 9.381e-08 / 6.634e-08; SPICE withheld(1296, 60 s) 2.439e-07 / 7.184e-08, seeded 2000 2.209e-07 / 5.891e-08
+  matrix error 8.9e-16 over 6441; spin +22.57698 deg/day (PCK 22.5769768); +X to Saturn max 1.26 deg; spin axis (pole x sign of W rate) to orbit normal 0.352 deg
+
+Iapetus: range 3499672 to 3506438 km. Raw consistency Sun-(planet+moon) mm 1.082 / 0.4201, mm/s 6.734e-09 / 3.182e-09
+  knots and endpoints exact; midpoints(144) mm 0.002095 / 0.001181, mm/s 4.331e-06 / 1.968e-06
+  withheld(432) planet mm 0.00234 / 0.000978 limit 10; mm/s 8.102e-06 / 3.976e-06; seeded 60 0.00234 / 0.001023
+  withheld(432) Sun mm 1.198 / 0.4298 limit 15.0; mm/s 0.002693 / 0.0008444; seeded 60 1.194 / 0.4417; Sun knots(49) 0.7253 / 0.3929; endpoints 0.238, 0.246
+  motion: orbit normal to Saturn spin axis 15.81 deg (prograde; planet W rate 810.7939024), to Saturn orbit normal 14.75; production motion vs raw normal 0.0000; range day start 3506438 end 3499672 km; moved 4.688 deg
+  arcsec: Horizons withheld(432) 8.085e-08 / 5.912e-08, knots 4.691e-08 / 1.608e-08, endpoints 2.35e-08 / 1.662e-08; SPICE withheld(1296, 60 s) 8.085e-08 / 5.841e-08, seeded 2000 7.91e-08 / 5.444e-08
+  matrix error 2.0e-15 over 6441; spin +4.53785 deg/day (PCK 4.5379572); +X to Saturn max 5.52 deg; spin axis (pole x sign of W rate) to orbit normal 0.069 deg
+
+RESULT PASS

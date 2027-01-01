@@ -1,0 +1,8 @@
+before
+manifest 424f174aec2b2cc9dcb5d9921ab5f753590280bfc3ce9c187d4fae8d39183c6f 705 mismatch []
+new 173 changed ['ARCHITECTURE.md', 'EXPLORER.md', 'acquisition/satellites.py', 'public/explorer.js', 'public/index.html', 'public/mars.js', 'public/orientation.js', 'public/verify-earth-playback.js', 'public/verify-earth.js', 'public/verify-mars.html', 'public/verify-orientation-playback.js', 'public/verify-orientation.js', 'public/verify-planets-playback.js', 'public/verify-planets.js', 'public/verify-playback.js', 'public/verify-satellites-playback.js', 'public/verify-satellites.js', 'public/verify-sun.html'] removed []
+baseline SS-05C v1 532 mismatch []
+after
+manifest 424f174aec2b2cc9dcb5d9921ab5f753590280bfc3ce9c187d4fae8d39183c6f 705 mismatch []
+new 173 changed ['ARCHITECTURE.md', 'EXPLORER.md', 'acquisition/satellites.py', 'public/explorer.js', 'public/index.html', 'public/mars.js', 'public/orientation.js', 'public/verify-earth-playback.js', 'public/verify-earth.js', 'public/verify-mars.html', 'public/verify-orientation-playback.js', 'public/verify-orientation.js', 'public/verify-planets-playback.js', 'public/verify-planets.js', 'public/verify-playback.js', 'public/verify-satellites-playback.js', 'public/verify-satellites.js', 'public/verify-sun.html'] removed []
+baseline SS-05C v1 532 mismatch []

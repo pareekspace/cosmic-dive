@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf-8><title>variants</title><style>iframe{width:1000px;height:800px;border:0}</style><script>
+// Loads each variant's own verify page in turn, in a fresh frame, and records how it ends.
+window.runv=async(list)=>{window.V??={};for(const v of list){const f=document.createElement('iframe');f.src='/'+v+'/verify-orientation-playback.html';document.body.append(f);let s='';const t=performance.now();
+ do{await new Promise(r=>setTimeout(r,200));s=f.contentDocument?.querySelector('pre')?.textContent||''}while(!/^PASS|\nFAIL /.test(s)&&performance.now()-t<30000);
+ const L=s.split('\n');V[v]={end:/^PASS/.test(s)?'PASS':/\nFAIL /.test(s)?'FAIL':'TIMEOUT',reason:(L.find(x=>x.startsWith('FAIL '))||'').slice(0,330),rows:L.filter(x=>/from published/.test(x)).map(x=>x.replace(/ from published.*limit [\d.]+° (PASS|FAIL).*/,' $1'))};f.remove()}
+ return V};
+</script><body></body>

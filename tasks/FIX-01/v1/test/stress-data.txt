@@ -1,0 +1,5 @@
+missing | 2027-01-04 23:59:42 | No data for 5 Jan 2027 to 11 Jan 2027: Unavailable: ephemeris/week-01.bin. The clock stays at the last valid time. Try again with Play or by choosing the date.
+truncated | 2027-01-04 23:59:34 | No data for 5 Jan 2027 to 11 Jan 2027: week-01.bin is damaged. The clock stays at the last valid time. Try again with Play or by choosing the date.
+altered | 2027-01-04 23:59:34 | No data for 5 Jan 2027 to 11 Jan 2027: week-01.bin is damaged. The clock stays at the last valid time. Try again with Play or by choosing the date.
+late | 2027-01-04 23:59:42 | Loading 5 Jan 2027…
+checks 18 RESULT PASS

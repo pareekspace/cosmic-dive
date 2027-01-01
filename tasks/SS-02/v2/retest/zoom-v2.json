@@ -1,0 +1,52 @@
+[
+ {
+  "body": "Earth",
+  "arrive": 33328,
+  "reframedAt375x667": 95331,
+  "back": 33328,
+  "chosen": 70075,
+  "kept375x667": 70072,
+  "kept1440x900": 70070,
+  "refocused": 33328
+ },
+ {
+  "body": "Moon",
+  "arrive": 9090,
+  "reframedAt375x667": 26001,
+  "back": 9090,
+  "chosen": 19109,
+  "kept375x667": 19110,
+  "kept1440x900": 19110,
+  "refocused": 9090
+ },
+ {
+  "body": "Mars",
+  "arrive": 85004,
+  "reframedAt375x667": 151191,
+  "back": 85004,
+  "chosen": 178720,
+  "kept375x667": 178723,
+  "kept1440x900": 178715,
+  "refocused": 85004
+ },
+ {
+  "body": "Venus",
+  "arrive": 23685,
+  "reframedAt375x667": 32576,
+  "back": 23685,
+  "chosen": 49795,
+  "kept375x667": 49796,
+  "kept1440x900": 49796,
+  "refocused": 23685
+ },
+ {
+  "body": "Jupiter",
+  "arrive": 273605,
+  "reframedAt375x667": 376326,
+  "back": 273605,
+  "chosen": 575264,
+  "kept375x667": 575283,
+  "kept1440x900": 575236,
+  "refocused": 273605
+ }
+]

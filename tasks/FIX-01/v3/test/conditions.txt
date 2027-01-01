@@ -1,0 +1,31 @@
+Fri Jan  1 11:23:27 IST 2027
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23527523)	17%; charging; 8:25 remaining present: true
+Google Chrome 159.0.8154.113 
+v26.15.1
+Python 3.9.6
+ProductName:		macOS
+ProductVersion:		27.3.1
+BuildVersion:		26C91
+Apple M5
+11:23  up  1:11, 1 user, load averages: 2.32 2.78 3.88
+Graphics/Displays:
+
+    Apple M5:
+
+      Chipset Model: Apple M5
+      Type: GPU
+      Bus: Built-In
+      Total Number of Cores: 10
+      Vendor: Apple (0x106b)
+      Metal Support: Metal 4
+      Displays:
+        Color LCD:
+          Display Type: Built-in Liquid Retina Display
+          Resolution: 2880 x 1864 Retina
+          Main Display: Yes
+          Mirror: Off
+          Online: Yes
+          Automatically Adjust Brightness: Yes
+          Connection Type: Internal
+

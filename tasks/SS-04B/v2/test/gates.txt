@@ -1,0 +1,76 @@
+
+Earth [Earth (399)                     {source: DE441} | EOP eop.261229.p270327 DATA-BASED 1962-JAN-20 TO 2026-DEC-29. PREDICTS-> 2027-MAR-26]
+  A withheld n=432 max=5.463e-04 rms=2.609e-04 | shared n=49 max=1.709e-10 rms=7.529e-11 | endpoints n=2 max=2.744e-11 rms=2.729e-11
+  B ITRF93 withheld n=432 max=1.793e-03 rms=1.532e-03 | shared n=49 max=1.733e-03 rms=1.532e-03 | endpoints n=2 max=1.515e-03 rms=1.514e-03 | Horizons vs SPICE n=481 max=1.815e-03 rms=1.534e-03
+  D n=5482 worst 1.78e-15
+  spin 360.985605 deg/day; tilt of +Z from ICRF north 0.151 deg, from ecliptic north 23.441
+  matrices bit-identical to SS-04A at 5482 times
+
+Moon [Moon (301)                      {source: DE441}]
+  A withheld n=432 max=1.073e-05 rms=7.449e-06 | shared n=49 max=6.891e-11 rms=3.671e-11 | endpoints n=2 max=2.958e-11 rms=2.767e-11
+  B MOON_ME_DE440_ME421 withheld n=432 max=1.073e-05 rms=7.449e-06 | shared n=49 max=7.242e-11 rms=4.113e-11 | endpoints n=2 max=5.741e-11 rms=5.664e-11 | Horizons vs SPICE n=481 max=6.944e-11 rms=3.628e-11
+  D n=5482 worst 4.44e-16
+  spin 13.176501 deg/day; tilt of +Z from ICRF north 22.254 deg, from ecliptic north 1.533
+  matrices bit-identical to SS-04A at 5482 times
+
+Mars [Mars (499)                      {source: mar099}]
+  A withheld n=432 max=4.208e-06 rms=1.290e-06 | shared n=49 max=1.562e-10 rms=7.089e-11 | endpoints n=2 max=4.580e-11 rms=4.138e-11
+  B IAU_MARS withheld n=432 max=4.209e-06 rms=1.296e-06 | shared n=49 max=3.002e-06 rms=8.304e-07 | endpoints n=2 max=5.007e-11 rms=4.068e-11 | Horizons vs SPICE n=481 max=3.002e-06 rms=6.419e-07
+  C own IAU withheld n=432 max=3.792e-06 rms=1.259e-06 | shared n=49 max=1.013e-06 rms=5.331e-07 | endpoints n=2 max=9.132e-07 rms=6.495e-07
+  pole RA/Dec at start 317.65192 52.86977; pole separation max 3.58e-07 arcsec
+  D n=5482 worst 2.00e-15
+  spin 350.891980 deg/day; tilt of +Z from ICRF north 37.130 deg, from ecliptic north 26.719
+  matrices bit-identical to SS-04A at 5482 times
+
+Mercury [Mercury (199)                   {source: DE441}]
+  A withheld n=432 max=7.739e-07 rms=5.349e-07 | shared n=49 max=8.242e-11 rms=4.803e-11 | endpoints n=2 max=6.584e-11 rms=5.032e-11
+  B IAU_MERCURY withheld n=432 max=7.739e-07 rms=5.336e-07 | shared n=49 max=1.149e-10 rms=4.934e-11 | endpoints n=2 max=9.724e-11 rms=7.023e-11 | Horizons vs SPICE n=481 max=4.692e-08 rms=7.711e-09
+  C own IAU withheld n=432 max=7.744e-07 rms=5.390e-07 | shared n=49 max=2.828e-08 rms=1.568e-08 | endpoints n=2 max=2.739e-08 rms=2.312e-08
+  pole RA/Dec at start 281.00145 61.41418; pole separation max 1.12e-09 arcsec
+  D n=5482 worst 4.44e-16
+  spin 6.137690 deg/day; tilt of +Z from ICRF north 28.586 deg, from ecliptic north 7.035
+
+Venus [Venus (299)                     {source: DE441}]
+  A withheld n=432 max=1.231e-08 rms=4.673e-09 | shared n=49 max=8.300e-11 rms=4.617e-11 | endpoints n=2 max=3.974e-11 rms=3.489e-11
+  B IAU_VENUS withheld n=432 max=1.292e-08 rms=5.255e-09 | shared n=49 max=1.171e-08 rms=5.413e-09 | endpoints n=2 max=5.877e-09 rms=5.856e-09 | Horizons vs SPICE n=481 max=1.174e-08 rms=4.390e-09
+  C own IAU withheld n=432 max=1.146e-08 rms=4.471e-09 | shared n=49 max=3.528e-09 rms=1.867e-09 | endpoints n=2 max=2.396e-09 rms=1.735e-09
+  pole RA/Dec at start 272.76000 67.16000; pole separation max 4.66e-11 arcsec
+  D n=5482 worst 4.44e-16
+  spin -1.481369 deg/day; tilt of +Z from ICRF north 22.840 deg, from ecliptic north 1.239
+
+Jupiter [Jupiter (599)                   {source: jup365_merged}]
+  A withheld n=432 max=1.201e-05 rms=3.489e-06 | shared n=49 max=2.032e-10 rms=7.506e-11 | endpoints n=2 max=9.442e-11 rms=7.088e-11
+  B IAU_JUPITER withheld n=432 max=1.441e-05 rms=4.429e-06 | shared n=49 max=1.201e-05 rms=4.456e-06 | endpoints n=2 max=9.435e-11 rms=7.123e-11 | Horizons vs SPICE n=481 max=1.201e-05 rms=4.464e-06
+  C own IAU withheld n=432 max=9.279e-06 rms=3.517e-06 | shared n=49 max=3.664e-06 rms=1.922e-06 | endpoints n=2 max=3.149e-06 rms=2.284e-06
+  pole RA/Dec at start 268.05764 64.49666; pole separation max 3.42e-08 arcsec
+  D n=5482 worst 2.00e-15
+  spin 870.536000 deg/day; tilt of +Z from ICRF north 25.503 deg, from ecliptic north 2.215
+
+Saturn [Saturn (699)                    {source: sat441l}]
+  A withheld n=432 max=7.204e-06 rms=3.060e-06 | shared n=49 max=1.715e-10 rms=6.523e-11 | endpoints n=2 max=5.228e-11 rms=4.653e-11
+  B IAU_SATURN withheld n=432 max=9.605e-06 rms=3.464e-06 | shared n=49 max=6.003e-06 rms=3.092e-06 | endpoints n=2 max=5.155e-11 rms=4.551e-11 | Horizons vs SPICE n=481 max=6.003e-06 rms=2.805e-06
+  C own IAU withheld n=432 max=6.796e-06 rms=2.572e-06 | shared n=49 max=3.617e-06 rms=1.912e-06 | endpoints n=2 max=1.748e-06 rms=1.236e-06
+  pole RA/Dec at start 40.57928 83.53592; pole separation max 4.79e-08 arcsec
+  D n=5482 worst 2.00e-15
+  spin 810.793901 deg/day; tilt of +Z from ICRF north 6.464 deg, from ecliptic north 28.052
+
+Uranus [Uranus (799)                    {source: ura184_merged}]
+  A withheld n=432 max=6.603e-06 rms=2.057e-06 | shared n=49 max=2.416e-10 rms=1.021e-10 | endpoints n=2 max=1.496e-10 rms=1.424e-10
+  B IAU_URANUS withheld n=432 max=6.603e-06 rms=2.411e-06 | shared n=49 max=6.003e-06 rms=2.426e-06 | endpoints n=2 max=1.350e-10 rms=1.276e-10 | Horizons vs SPICE n=481 max=6.003e-06 rms=2.343e-06
+  C own IAU withheld n=432 max=5.194e-06 rms=1.844e-06 | shared n=49 max=1.889e-06 rms=9.774e-07 | endpoints n=2 max=1.749e-06 rms=1.577e-06
+  pole RA/Dec at start 257.31100 -15.17500; pole separation max 2.61e-10 arcsec
+  D n=5482 worst 2.44e-15
+  spin -501.160093 deg/day; tilt of +Z from ICRF north 105.175 deg, from ecliptic north 82.278
+
+Neptune [Neptune (899)                   {source: nep098_merged}]
+  A withheld n=432 max=6.395e-06 rms=3.158e-06 | shared n=49 max=1.515e-10 rms=7.542e-11 | endpoints n=2 max=8.129e-11 rms=6.493e-11
+  B IAU_NEPTUNE withheld n=432 max=6.552e-06 rms=3.176e-06 | shared n=49 max=3.002e-06 rms=1.050e-06 | endpoints n=2 max=7.737e-11 rms=6.267e-11 | Horizons vs SPICE n=481 max=6.003e-06 rms=1.169e-06
+  C own IAU withheld n=432 max=6.981e-06 rms=3.075e-06 | shared n=49 max=1.917e-06 rms=9.406e-07 | endpoints n=2 max=1.311e-06 rms=9.347e-07
+  pole RA/Dec at start 299.50519 42.96109; pole separation max 2.62e-06 arcsec
+  D n=5482 worst 2.44e-15
+  spin 541.139776 deg/day; tilt of +Z from ICRF north 47.039 deg, from ecliptic north 28.525
+
+Saturn ring shader pole vs map pole max 0.0019707428597386277 deg
+Earth, Moon, Mars tracks (states, sources, model) equal SS-04A: True
+
+RESULT PASS

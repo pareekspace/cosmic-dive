@@ -1,0 +1,98 @@
+namespace atlas
+
+@derive(Copy)
+pub struct Backend { ready: bool = false }
+
+priv fn vertex() -> str {
+    """
+    #version 300 es
+    layout(location=0) in vec3 xyz;
+    layout(location=1) in vec2 phot;
+    uniform vec2 rotation;
+    uniform float zoom;
+    uniform int selected;
+    out vec3 ink;
+    void main() {
+        float x = dot(xyz.xy,rotation);
+        float depth = 250.0 + dot(xyz.xy,vec2(-rotation.y,rotation.x));
+        gl_Position = vec4(vec2(x*0.5625,xyz.z)*zoom,0.0,depth);
+        float t = clamp((phot.y+0.25)/3.5,0.0,1.0);
+        vec3 white = vec3(1.0,0.97,0.90);
+        vec3 rgb = t<0.35 ? mix(vec3(0.42,0.66,1.0),white,t/0.35)
+                          : mix(white,vec3(1.0,0.32,0.12),(t-0.35)/0.65);
+        float light = clamp(pow(10.0,0.08*(11.0-phot.x)),0.08,1.0);
+        ink = rgb*light;
+        gl_PointSize = 1.0+2.0*light;
+        if(gl_VertexID==selected){ink=vec3(0.1,1.0,0.8); gl_PointSize=11.0;}
+    }
+    """
+}
+
+priv fn fragment() -> str {
+    """
+    #version 300 es
+    precision mediump float;
+    in vec3 ink;
+    out vec4 color;
+    void main() {
+        if (length(gl_PointCoord-0.5)>0.5) discard;
+        color=vec4(ink,1.0);
+    }
+    """
+}
+
+pub fn render(mut s: State, mut cmds: web.Cmds<Msg>) {
+    let b = web.GpuBuf.new()
+    if !s.backend.ready {
+        b.resize(1280.0,720.0,1.0)
+        b.create_program(1u32,vertex(),fragment())
+        let data = std.bytes.Bytes.with_capacity(s.stars.len()*20)
+        for i in 0u64..s.stars.len() {
+            let star = s.stars[i]
+            data.push_u32_le(std.f32.to_bits(star.pos.x.to_f32()))
+            data.push_u32_le(std.f32.to_bits(star.pos.y.to_f32()))
+            data.push_u32_le(std.f32.to_bits(star.pos.z.to_f32()))
+            data.push_u32_le(std.f32.to_bits(star.g))
+            data.push_u32_le(std.f32.to_bits(star.colour))
+        }
+        let packed = std.bytes.Bytes.into_vec(move data)
+        b.create_buffer(1u32,packed.view_of(),false)
+        s.backend.ready = true
+    }
+    b.clear_color(0.012,0.023,0.052,1.0)
+    b.use_program(1u32)
+    b.set_blend(web.GPU_BLEND_ADD)
+    b.bind_attrib(1u32,0u32,3u32,20u32,0u32)
+    b.bind_attrib(1u32,1u32,2u32,20u32,12u32)
+    b.uniform_2f("rotation",std.f32.cos(s.cam.angle),std.f32.sin(s.cam.angle))
+    b.uniform_1f("zoom",2.6*s.cam.zoom)
+    b.uniform_1i("selected",s.pick.to_i32()-1)
+    b.draw_arrays(web.GPU_POINTS,0u32,s.stars.len().to_u32())
+    let bytes = b.to_vec()
+    cmds.gpu_owned("#sky",move bytes)
+}
+
+/// Same projection as the vertex shader. Pick nearest center within 9 buffer pixels.
+pub fn select_star(mut s: State, e: web.PointerEvent, mut cmds: web.Cmds<Msg>) {
+    if e.width <= 0.0 || e.height <= 0.0 || s.stars.len() != 100000 { return }
+    let co = std.f32.cos(s.cam.angle)
+    let si = std.f32.sin(s.cam.angle)
+    let x = (1280.0*e.x/e.width-640.0).to_f32()
+    let y = (360.0-720.0*e.y/e.height).to_f32()
+    let best: f32 = 81.0
+    s.pick = 0
+    for i in 0u64..s.stars.len() {
+        let p = s.stars[i].pos
+        let k = 936.0*s.cam.zoom/(250.0-p.x.to_f32()*si+p.y.to_f32()*co)
+        let dx = (p.x.to_f32()*co+p.y.to_f32()*si)*k-x
+        let dy = p.z.to_f32()*k-y
+        let d = dx*dx+dy*dy
+        if d < best { best = d; s.pick = i+1 }
+    }
+    if s.pick == 0 { s.details = "No source near this position."; return }
+    s.paused = true
+    s.request += 1
+    s.details = "Loading measurements…"
+    let part = (s.pick-1)/500
+    cmds.fetch_get(s.request,"dr4/info${part}.txt")
+}

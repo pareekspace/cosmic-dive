@@ -1,0 +1,19 @@
+Neptune 3m header: Neptune (899) {source: nep098_merged} | Sun (10) {source: nep098_merged}
+
+Triton: range 354795 to 354804 km. Raw consistency Sun-(planet+moon) mm 2.048 / 0.4872, mm/s 2.674e-09 / 1.073e-09
+  knots and endpoints exact; midpoints(144) mm 2.808 / 2.803, mm/s 4.699e-05 / 1.111e-05
+  withheld(432) planet mm 2.807 / 1.883 limit 10; mm/s 0.01437 / 0.01086; seeded 60 2.805 / 1.949
+  withheld(432) Sun mm 3.849 / 2.048 limit 20.0; mm/s 0.01563 / 0.01096; seeded 60 3.359 / 2.148; Sun knots(49) 0.9703 / 0.513; endpoints 0.0596, 0
+  motion: orbit normal to Neptune spin axis 157.33 deg (RETROGRADE; planet W rate 541.1397757), to Neptune orbit normal 129.13; production motion vs raw normal 0.0000; range day start 354800 end 354795 km; moved 61.243 deg
+  measured +Y equals Z x X to 4.4e-16
+  arcsec: Horizons withheld(432) 1.308e-05 / 1.007e-05, knots 7.504e-07 / 2.076e-07, endpoints 7.061e-11 / 5.896e-11; SPICE withheld(1296, 60 s) 1.309e-05 / 1.007e-05, seeded 2000 1.309e-05 / 9.47e-06
+  matrix error 2.2e-15 over 6441; spin -61.25738 deg/day (PCK -61.2572637); +X to Neptune max 2.77 deg; spin axis (pole x sign of W rate) to orbit normal 0.010 deg
+
+Nereid: range 1793124 to 1889705 km. Raw consistency Sun-(planet+moon) mm 1.72 / 0.51, mm/s 2.256e-09 / 9.572e-10
+  knots and endpoints exact; midpoints(144) mm 0.005593 / 0.002991, mm/s 2.679e-06 / 1.006e-06
+  withheld(432) planet mm 0.005332 / 0.002027 limit 10; mm/s 2.882e-05 / 1.144e-05; seeded 60 0.005046 / 0.002274
+  withheld(432) Sun mm 2.862 / 0.7791 limit 20.0; mm/s 0.005289 / 0.001477; seeded 60 1.911 / 0.9156; Sun knots(49) 1.907 / 0.5987; endpoints 0.000116, 0
+  motion: orbit normal to Neptune spin axis 28.90 deg (prograde; planet W rate 541.1397757), to Neptune orbit normal 6.80; production motion vs raw normal 0.0001; range day start 1889705 end 1793124 km; moved 5.977 deg
+  no orientation in data or sampler; PCK keys: no BODY802_PM ; radii [170.0, 170.0, 170.0]
+
+RESULT PASS

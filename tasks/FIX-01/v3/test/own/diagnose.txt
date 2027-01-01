@@ -1,0 +1,9 @@
+A. start date set           {"modal":false,"content":"","focus":"BODY","field":"2027-01-10","credit":"JPL HORIZONS  /  9 JAN 2027 23:58:50 UTC"}
+   shown UTC + 69.184 = 1036799.184 ; exact TDB = 1036800 ; the page shows whole UTC seconds, rounded down, so the script is up to 1 s low
+B. typed, nothing clicked   {"modal":false,"content":"","focus":"date","field":"2027-03-29","credit":"JPL HORIZONS  /  9 JAN 2027 23:58:50 UTC"}
+C. clicked at 700,330       {"modal":true,"content":"Earth\nJPL Horizons · 399 · Target: DE441","focus":"close","field":"2027-03-29","credit":"JPL HORIZONS  /  28 MAR 2027 23:58:50 UTC"}
+D. typing behind the dialog {"modal":true,"content":"Earth\nJPL Horizons · 399 · Target: DE441","focus":"BODY","field":"2027-03-20","credit":"JPL HORIZONS  /  19 MAR 2027 23:58:50 UTC"}
+E. dialog closed, same keys {"modal":false,"content":"EarthJPL Horizons · 399 · Target: DE441 ","focus":"date","field":"2027-03-29","credit":"JPL HORIZONS  /  19 MAR 2027 23:58:50 UTC"}
+F. Enter                    {"modal":false,"content":"EarthJPL Horizons · 399 · Target: DE441 ","focus":"date","field":"2027-03-29","credit":"JPL HORIZONS  /  28 MAR 2027 23:58:50 UTC"}
+GL errors [] | console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18700/favicon.ico"] | requests 82 refused or remote [[404,"http://127.0.0.1:18700/favicon.ico"]]
+checks 9 RESULT PASS

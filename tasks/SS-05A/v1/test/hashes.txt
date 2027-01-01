@@ -1,0 +1,3 @@
+before: tasks/SS-05A/v1/candidate.txt 453 bad []
+tasks/SS-04B/v2/candidate.txt 408 bad ['ROADMAP.md']
+after: manifest 1eaf23ed67ae136a2773dea19729904728296919b833ce7930470bc0314a1906 453 files, mismatches []

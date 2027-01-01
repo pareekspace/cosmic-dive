@@ -1,0 +1,733 @@
+[
+ {
+  "mode": "fresh",
+  "size": "375x667",
+  "body": "Earth",
+  "r": null,
+  "top": null,
+  "bottom": null,
+  "panelTop": 428,
+  "gap": null,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": null,
+  "trail": false,
+  "gl": 0,
+  "toolsTop": 219,
+  "headerBottom": 66,
+  "blocked": {
+   "minus": {
+    "centre": "marsPanel",
+    "edges": "0/4",
+    "top": 439,
+    "bottom": 474
+   }
+  },
+  "overlaps": [
+   "tool-plus x panel",
+   "tool-minus x panel"
+  ]
+ },
+ {
+  "mode": "fresh",
+  "size": "375x667",
+  "body": "Moon",
+  "r": null,
+  "top": null,
+  "bottom": null,
+  "panelTop": 428,
+  "gap": null,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": null,
+  "trail": false,
+  "gl": 0,
+  "toolsTop": 219,
+  "headerBottom": 66,
+  "blocked": {
+   "minus": {
+    "centre": "marsPanel",
+    "edges": "0/4",
+    "top": 439,
+    "bottom": 474
+   }
+  },
+  "overlaps": [
+   "tool-plus x panel",
+   "tool-minus x panel"
+  ]
+ },
+ {
+  "mode": "fresh",
+  "size": "375x667",
+  "body": "Mars",
+  "r": null,
+  "top": null,
+  "bottom": null,
+  "panelTop": 428,
+  "gap": null,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": null,
+  "trail": false,
+  "gl": 0,
+  "toolsTop": 219,
+  "headerBottom": 66,
+  "blocked": {
+   "minus": {
+    "centre": "marsPanel",
+    "edges": "0/4",
+    "top": 439,
+    "bottom": 474
+   }
+  },
+  "overlaps": [
+   "tool-plus x panel",
+   "tool-minus x panel"
+  ]
+ },
+ {
+  "mode": "fresh",
+  "size": "390x664",
+  "body": "Earth",
+  "r": null,
+  "top": null,
+  "bottom": null,
+  "panelTop": 425,
+  "gap": null,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": null,
+  "trail": false,
+  "gl": 0,
+  "toolsTop": 218,
+  "headerBottom": 66,
+  "blocked": {
+   "plus": {
+    "centre": "ok",
+    "edges": "3/4",
+    "top": 394,
+    "bottom": 429
+   },
+   "minus": {
+    "centre": "marsPanel",
+    "edges": "0/4",
+    "top": 438,
+    "bottom": 473
+   }
+  },
+  "overlaps": [
+   "tool-plus x panel",
+   "tool-minus x panel"
+  ]
+ },
+ {
+  "mode": "fresh",
+  "size": "390x664",
+  "body": "Moon",
+  "r": null,
+  "top": null,
+  "bottom": null,
+  "panelTop": 425,
+  "gap": null,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": null,
+  "trail": false,
+  "gl": 0,
+  "toolsTop": 218,
+  "headerBottom": 66,
+  "blocked": {
+   "plus": {
+    "centre": "ok",
+    "edges": "3/4",
+    "top": 394,
+    "bottom": 429
+   },
+   "minus": {
+    "centre": "marsPanel",
+    "edges": "0/4",
+    "top": 438,
+    "bottom": 473
+   }
+  },
+  "overlaps": [
+   "tool-plus x panel",
+   "tool-minus x panel"
+  ]
+ },
+ {
+  "mode": "fresh",
+  "size": "390x664",
+  "body": "Mars",
+  "r": null,
+  "top": null,
+  "bottom": null,
+  "panelTop": 425,
+  "gap": null,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": null,
+  "trail": false,
+  "gl": 0,
+  "toolsTop": 218,
+  "headerBottom": 66,
+  "blocked": {
+   "plus": {
+    "centre": "ok",
+    "edges": "3/4",
+    "top": 394,
+    "bottom": 429
+   },
+   "minus": {
+    "centre": "marsPanel",
+    "edges": "0/4",
+    "top": 438,
+    "bottom": 473
+   }
+  },
+  "overlaps": [
+   "tool-plus x panel",
+   "tool-minus x panel"
+  ]
+ },
+ {
+  "mode": "fresh",
+  "size": "360x640",
+  "body": "Earth",
+  "r": null,
+  "top": null,
+  "bottom": null,
+  "panelTop": 401,
+  "gap": null,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": null,
+  "trail": false,
+  "gl": 0,
+  "toolsTop": 205,
+  "headerBottom": 66,
+  "blocked": {
+   "plus": {
+    "centre": "ok",
+    "edges": "3/4",
+    "top": 381,
+    "bottom": 416
+   },
+   "minus": {
+    "centre": "marsPanel",
+    "edges": "0/4",
+    "top": 425,
+    "bottom": 460
+   }
+  },
+  "overlaps": [
+   "tool-plus x panel",
+   "tool-minus x panel"
+  ]
+ },
+ {
+  "mode": "fresh",
+  "size": "360x640",
+  "body": "Moon",
+  "r": 102.4,
+  "top": 248,
+  "bottom": 453.1,
+  "panelTop": 401,
+  "gap": -52.1,
+  "panelPct": 20.11,
+  "textOrToolsPct": 0,
+  "distanceKm": 12394,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 205,
+  "headerBottom": 66,
+  "blocked": {
+   "plus": {
+    "centre": "ok",
+    "edges": "3/4",
+    "top": 381,
+    "bottom": 416
+   },
+   "minus": {
+    "centre": "marsPanel",
+    "edges": "0/4",
+    "top": 425,
+    "bottom": 460
+   }
+  },
+  "overlaps": [
+   "tool-plus x panel",
+   "tool-minus x panel",
+   "trip-local x ruler"
+  ]
+ },
+ {
+  "mode": "fresh",
+  "size": "360x640",
+  "body": "Mars",
+  "r": 16.2,
+  "top": 334,
+  "bottom": 366.9,
+  "panelTop": 401,
+  "gap": 34.1,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": 151122,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 205,
+  "headerBottom": 66,
+  "blocked": {
+   "plus": {
+    "centre": "ok",
+    "edges": "3/4",
+    "top": 381,
+    "bottom": 416
+   },
+   "minus": {
+    "centre": "marsPanel",
+    "edges": "0/4",
+    "top": 425,
+    "bottom": 460
+   }
+  },
+  "overlaps": [
+   "tool-plus x panel",
+   "tool-minus x panel",
+   "trip-local x ruler"
+  ]
+ },
+ {
+  "mode": "fresh",
+  "size": "452x607",
+  "body": "Earth",
+  "r": 97.1,
+  "top": 236,
+  "bottom": 429.7,
+  "panelTop": 382,
+  "gap": -47.7,
+  "panelPct": 19.01,
+  "textOrToolsPct": 11,
+  "distanceKm": 45448,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 254,
+  "headerBottom": 66,
+  "blocked": {},
+  "overlaps": []
+ },
+ {
+  "mode": "fresh",
+  "size": "452x607",
+  "body": "Moon",
+  "r": 97.1,
+  "top": 236,
+  "bottom": 429.7,
+  "panelTop": 382,
+  "gap": -47.7,
+  "panelPct": 19.01,
+  "textOrToolsPct": 9,
+  "distanceKm": 12395,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 254,
+  "headerBottom": 66,
+  "blocked": {},
+  "overlaps": []
+ },
+ {
+  "mode": "fresh",
+  "size": "452x607",
+  "body": "Mars",
+  "r": 20.4,
+  "top": 312,
+  "bottom": 353,
+  "panelTop": 382,
+  "gap": 29,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": 114155,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 254,
+  "headerBottom": 66,
+  "blocked": {},
+  "overlaps": []
+ },
+ {
+  "mode": "fresh",
+  "size": "452x650",
+  "body": "Earth",
+  "r": 104,
+  "top": 252,
+  "bottom": 460.2,
+  "panelTop": 425,
+  "gap": -35.2,
+  "panelPct": 10.77,
+  "textOrToolsPct": 0,
+  "distanceKm": 45445,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 211,
+  "headerBottom": 66,
+  "blocked": {
+   "minus": {
+    "centre": "marsPanel",
+    "edges": "0/4",
+    "top": 431,
+    "bottom": 466
+   }
+  },
+  "overlaps": [
+   "tool-minus x panel"
+  ]
+ },
+ {
+  "mode": "fresh",
+  "size": "452x650",
+  "body": "Moon",
+  "r": 104,
+  "top": 252,
+  "bottom": 460.2,
+  "panelTop": 425,
+  "gap": -35.2,
+  "panelPct": 10.77,
+  "textOrToolsPct": 0,
+  "distanceKm": 12395,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 211,
+  "headerBottom": 66,
+  "blocked": {
+   "minus": {
+    "centre": "marsPanel",
+    "edges": "0/4",
+    "top": 431,
+    "bottom": 466
+   }
+  },
+  "overlaps": [
+   "tool-minus x panel"
+  ]
+ },
+ {
+  "mode": "fresh",
+  "size": "452x650",
+  "body": "Mars",
+  "r": 20.4,
+  "top": 336,
+  "bottom": 376.6,
+  "panelTop": 425,
+  "gap": 48.4,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": 122242,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 211,
+  "headerBottom": 66,
+  "blocked": {
+   "minus": {
+    "centre": "marsPanel",
+    "edges": "0/4",
+    "top": 431,
+    "bottom": 466
+   }
+  },
+  "overlaps": [
+   "tool-minus x panel"
+  ]
+ },
+ {
+  "mode": "fresh",
+  "size": "375x812",
+  "body": "Earth",
+  "r": null,
+  "top": null,
+  "bottom": null,
+  "panelTop": 573,
+  "gap": null,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": null,
+  "trail": false,
+  "gl": 0,
+  "toolsTop": 295,
+  "headerBottom": 66,
+  "blocked": {},
+  "overlaps": []
+ },
+ {
+  "mode": "fresh",
+  "size": "375x812",
+  "body": "Moon",
+  "r": 129.9,
+  "top": 315,
+  "bottom": 574.9,
+  "panelTop": 573,
+  "gap": -1.9,
+  "panelPct": 0.01,
+  "textOrToolsPct": 0,
+  "distanceKm": 12394,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 295,
+  "headerBottom": 66,
+  "blocked": {},
+  "overlaps": [
+   "trip-local x ruler"
+  ]
+ },
+ {
+  "mode": "fresh",
+  "size": "375x812",
+  "body": "Mars",
+  "r": 16.9,
+  "top": 428,
+  "bottom": 461.9,
+  "panelTop": 573,
+  "gap": 111.1,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": 184058,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 295,
+  "headerBottom": 66,
+  "blocked": {},
+  "overlaps": [
+   "trip-local x ruler"
+  ]
+ },
+ {
+  "mode": "fresh",
+  "size": "320x568",
+  "body": "Earth",
+  "r": 90.9,
+  "top": 220,
+  "bottom": 402.1,
+  "panelTop": 391,
+  "gap": -11.1,
+  "panelPct": 2.72,
+  "textOrToolsPct": 18.3,
+  "distanceKm": 45445,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 240,
+  "headerBottom": 54,
+  "blocked": {},
+  "overlaps": []
+ },
+ {
+  "mode": "fresh",
+  "size": "320x568",
+  "body": "Moon",
+  "r": 90.9,
+  "top": 220,
+  "bottom": 402.1,
+  "panelTop": 391,
+  "gap": -11.1,
+  "panelPct": 2.72,
+  "textOrToolsPct": 17.3,
+  "distanceKm": 12394,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 240,
+  "headerBottom": 54,
+  "blocked": {},
+  "overlaps": []
+ },
+ {
+  "mode": "fresh",
+  "size": "320x568",
+  "body": "Mars",
+  "r": 14.4,
+  "top": 297,
+  "bottom": 325.7,
+  "panelTop": 391,
+  "gap": 65.3,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": 150882,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 240,
+  "headerBottom": 54,
+  "blocked": {},
+  "overlaps": []
+ },
+ {
+  "mode": "fresh",
+  "size": "430x932",
+  "body": "Earth",
+  "r": 163.4,
+  "top": 347,
+  "bottom": 674.1,
+  "panelTop": 693,
+  "gap": 18.9,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": 41555,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 357,
+  "headerBottom": 66,
+  "blocked": {},
+  "overlaps": []
+ },
+ {
+  "mode": "fresh",
+  "size": "430x932",
+  "body": "Moon",
+  "r": 163.4,
+  "top": 347,
+  "bottom": 674.1,
+  "panelTop": 693,
+  "gap": 18.9,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": 11334,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 357,
+  "headerBottom": 66,
+  "blocked": {},
+  "overlaps": [
+   "trip-local x ruler"
+  ]
+ },
+ {
+  "mode": "fresh",
+  "size": "430x932",
+  "body": "Mars",
+  "r": 19.4,
+  "top": 491,
+  "bottom": 530.1,
+  "panelTop": 693,
+  "gap": 162.9,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": 184235,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 357,
+  "headerBottom": 66,
+  "blocked": {},
+  "overlaps": []
+ },
+ {
+  "mode": "fresh",
+  "size": "768x1024",
+  "body": "Earth",
+  "r": 172,
+  "top": 296,
+  "bottom": 640,
+  "panelTop": 764,
+  "gap": 124,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": 43326,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 330,
+  "headerBottom": 95,
+  "blocked": {},
+  "overlaps": []
+ },
+ {
+  "mode": "fresh",
+  "size": "768x1024",
+  "body": "Moon",
+  "r": 172,
+  "top": 296,
+  "bottom": 640,
+  "panelTop": 764,
+  "gap": 124,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": 11816,
+  "trail": true,
+  "gl": 0,
+  "toolsTop": 330,
+  "headerBottom": 95,
+  "blocked": {},
+  "overlaps": []
+ },
+ {
+  "mode": "fresh",
+  "size": "768x1024",
+  "body": "Mars",
+  "r": 0,
+  "top": 468,
+  "bottom": 468,
+  "panelTop": 764,
+  "gap": 296,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": 220666707,
+  "trail": false,
+  "gl": 0,
+  "toolsTop": 330,
+  "headerBottom": 95,
+  "blocked": {},
+  "overlaps": []
+ },
+ {
+  "mode": "fresh",
+  "size": "1024x768",
+  "body": "Earth",
+  "r": null,
+  "top": null,
+  "bottom": null,
+  "panelTop": 532,
+  "gap": null,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": null,
+  "trail": false,
+  "gl": 0,
+  "toolsTop": 209,
+  "headerBottom": 95,
+  "blocked": {},
+  "overlaps": []
+ },
+ {
+  "mode": "fresh",
+  "size": "1024x768",
+  "body": "Moon",
+  "r": null,
+  "top": null,
+  "bottom": null,
+  "panelTop": 532,
+  "gap": null,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": null,
+  "trail": false,
+  "gl": 0,
+  "toolsTop": 209,
+  "headerBottom": 95,
+  "blocked": {},
+  "overlaps": []
+ },
+ {
+  "mode": "fresh",
+  "size": "1024x768",
+  "body": "Mars",
+  "r": null,
+  "top": null,
+  "bottom": null,
+  "panelTop": 532,
+  "gap": null,
+  "panelPct": 0,
+  "textOrToolsPct": 0,
+  "distanceKm": null,
+  "trail": false,
+  "gl": 0,
+  "toolsTop": 209,
+  "headerBottom": 95,
+  "blocked": {},
+  "overlaps": []
+ }
+]

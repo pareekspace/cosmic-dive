@@ -1,0 +1,87 @@
+{
+ "criterion": "status hidden, 12 destination buttons, ruler text drawn; 30 s timeout; a timeout is a failure, never retried",
+ "freshLoadsForeground": {
+  "ok": 10,
+  "of": 10,
+  "ms": [
+   7646,
+   478,
+   514,
+   384,
+   397,
+   453,
+   520,
+   475,
+   485,
+   500
+  ],
+  "note": "load 1 was opened as a background tab and measured on being fronted; its 7646 ms includes that wait"
+ },
+ "reloadsForegroundOneTab": {
+  "ok": 10,
+  "of": 10,
+  "ms": [
+   956,
+   956,
+   958,
+   948,
+   958,
+   970,
+   958,
+   960,
+   955,
+   963
+  ],
+  "note": "each reading starts 1 s after the reload, so about 950 ms is an upper bound, not a startup time"
+ },
+ "reloadsBackgroundOneTab": {
+  "ok": 5,
+  "of": 10,
+  "ms": [
+   4768,
+   959,
+   957,
+   958,
+   957,
+   "timeout 30109",
+   "timeout 30016",
+   "timeout 30036",
+   "timeout 30061",
+   "timeout 30063"
+  ],
+  "note": "tab-16 was never fronted. In all five timeouts the status message was hidden, resources were loaded by 0.5-0.7 s, getError was 0 and the context was not lost. Ruler and button count were not recorded separately in this series."
+ },
+ "harness": "verify-earth-playback.js:29 and verify-playback.js:29 print 'Startup: ' + status.textContent when no requestAnimationFrame callback is pending. explorer.js hides the status element without clearing its text, so the leftover 'Loading Gaia DR4\u2026' appears even after loading finished.",
+ "backgroundComparison": [
+  {
+   "build": "v1",
+   "ok": true,
+   "ms": 5064,
+   "note": "read after a 5 s wait"
+  },
+  {
+   "build": "v1",
+   "ok": false,
+   "ms": 30053,
+   "framesSeen": 0,
+   "ruler": "",
+   "statusHidden": true,
+   "buttons": 12
+  },
+  {
+   "build": "v3",
+   "ok": true,
+   "ms": 22384,
+   "framesSeen": 14,
+   "documentFocused": true,
+   "note": "finished once the tab gained focus; not fronted by the script"
+  },
+  {
+   "build": "v3",
+   "ok": true,
+   "ms": 456,
+   "framesSeen": 9,
+   "documentFocused": true
+  }
+ ]
+}

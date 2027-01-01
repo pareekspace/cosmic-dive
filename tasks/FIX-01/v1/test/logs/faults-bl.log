@@ -1,0 +1,5 @@
+gap-unlit | weeks 2x | FAIL Moon at 3951000 s: brightness 431.2 toward the Sun, 441.0 away
+gap-one-pixel | weeks 2x | FAIL Moon at 3951000 s: brightness 11.4 toward the Sun, 10.7 away
+gap-speed-fixed | clock 2x | FAIL Restored choices: Play ×600, True scale, no marker rings
+gap-note-start | clock 2x | FAIL Restored choices: Play ×3600, Marker rings, not to scale
+gap-digits-at-once | clock 2x | FAIL Typing moved the clock or the field: 2027-03-29 JPL HORIZONS  /  29 MAR 2027 00:58:50 UTC

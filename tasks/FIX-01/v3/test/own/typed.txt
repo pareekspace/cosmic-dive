@@ -1,0 +1,17 @@
+field order dmy
+1. start and target pairs 29 | checks 183 bad 0
+2. time of day kept at 52525 s
+3. refused dates | checks 246 bad 0
+   Tab during playback leaves button Play ×600
+4. playback | checks 325 bad 0
+   back chosen 1 true -> shown {"fresh":true,"speed":"1","play":"Play ×1","scale":"true","note":"True scale, no marker rings"}
+   measured rate 1.00
+   back chosen 3600 enhanced -> shown {"fresh":true,"speed":"3600","play":"Play ×3600","scale":"enhanced","note":"Marker rings, not to scale"}
+   measured rate 3598.86
+   back chosen 86400 true -> shown {"fresh":true,"speed":"86400","play":"Play ×86400","scale":"true","note":"True scale, no marker rings"}
+   measured rate 86360.26
+   reload chosen 60 true -> shown {"fresh":true,"speed":"600","play":"Play ×600","scale":"enhanced","note":"Marker rings, not to scale"}
+   measured rate 599.89
+title Cosmic Dive · Universe explorer | About: About Cosmic Dive
+coverage.html link: ← Cosmic Dive | title: Gaia DR4 · Sampling audit
+checks 377 RESULT PASS

@@ -1,0 +1,1 @@
+DONE [["Uranus","clean",0,0,-30,-0.24,41],["Uranus","auto gradient, placement 0,0",11.89,0,-30,-0.24,41],["Uranus","auto gradient, placement 1,0",12.07,0,-30,-0.24,41],["Uranus","auto gradient, placement 0,1",12.49,0,-30,-0.24,41],["Uranus","auto gradient, placement 1,1",12.51,0,-30,-0.24,41]]

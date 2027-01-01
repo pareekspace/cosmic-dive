@@ -1,0 +1,21 @@
+CSPICE_N0067 spiceypy 8.4.0
+Earth endpoints  n=   2 max=0.0015151" rms=0.0015139" limit 0.1" PASS
+Earth knots      n= 145 max=0.0017999" rms=0.0015335" limit 0.1" PASS
+Earth grid180    n= 481 max=0.0017932" rms=0.0015316" limit 0.1" PASS
+Earth random     n=1000 max=0.0017986" rms=0.0015415" limit 0.1" PASS
+Earth edges      n=   6 max=0.0015158" rms=0.0014918" limit 0.1" PASS
+Moon  endpoints  n=   2 max=0.0000000" rms=0.0000000" limit 1" PASS
+Moon  knots      n= 145 max=0.0000000" rms=0.0000000" limit 1" PASS
+Moon  grid180    n= 481 max=0.0000107" rms=0.0000071" limit 1" PASS
+Moon  random     n=1000 max=0.0000107" rms=0.0000072" limit 1" PASS
+Moon  edges      n=   6 max=0.0000002" rms=0.0000001" limit 1" PASS
+Mars  endpoints  n=   2 max=0.0000000" rms=0.0000000" limit 0.01" PASS
+Mars  knots      n= 145 max=0.0000030" rms=0.0000006" limit 0.01" PASS
+Mars  grid180    n= 481 max=0.0000042" rms=0.0000013" limit 0.01" PASS
+Mars  random     n=1000 max=0.0000034" rms=0.0000012" limit 0.01" PASS
+Mars  edges      n=   6 max=0.0000019" rms=0.0000010" limit 0.01" PASS
+self 0.0 1 s later 15.041066874438805
+Moon residual rotation vector body axes mean [-4.22939878e-07  5.14279305e-06 -3.99319906e-06] std [1.97296148e-07 2.37569366e-06 1.78762435e-06]
+Moon vs MOON_PA 103.90798150104696 103.90798443610812
+Moon vs MOON_ME_DE440_ME421 2.0585353211652744e-08 1.073291937779768e-05
+Moon vs IAU_MOON 9.866002900018216 9.908503189514782

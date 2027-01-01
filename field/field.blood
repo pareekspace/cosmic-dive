@@ -1,0 +1,77 @@
+namespace field
+
+@derive(Copy)
+pub struct Camera {
+    pub count: u64 = 1000
+    pub angle: f32 = 0.0
+    pub zoom: f32 = 1.0
+    pub selected: u64 = 0
+    pub fps: u64 = 0
+    pub start: u64 = 0
+    pub frames: u64 = 0
+}
+
+pub fn Camera.tick(mut s: Camera, ms: u64) -> bool {
+    if s.start == 0 { s.start = ms; return false }
+    s.frames += 1
+    let elapsed = ms - s.start
+    if elapsed < 1000 { return false }
+    s.fps = s.frames * 1000 / elapsed
+    s.frames = 0
+    s.start = ms
+    true
+}
+
+pub fn Camera.control(mut s: Camera, action: u64) {
+    if action <= 3 {
+        s.count = if action == 1 { 1000 } else if action == 2 { 10000 } else { 100000 }
+        s.start = 0
+        s.frames = 0
+        s.fps = 0
+        s.selected = 0
+    } else if action == 4 { s.angle -= 0.1 }
+    else if action == 5 { s.angle += 0.1 }
+    else if action == 6 { s.zoom = 1.5 }
+    else if action == 7 { s.zoom = 1.0 }
+    else { s.selected = project(s).nearest }
+}
+
+pub struct Frame {
+    pub rects: Vec<f32>
+    pub nearest: u64
+    pub sx: f32
+    pub sy: f32
+}
+
+priv fn coord(mut seed: u64) -> f32 {
+    seed = seed * 48271u64 % 2147483647u64
+    seed.to_f32() / 1073741824.0 - 1.0
+}
+
+pub fn project(s: Camera) -> Frame {
+    let f = Frame { rects: [], nearest: 0, sx: -10.0, sy: -10.0 }
+    let seed = 73u64
+    let best: f32 = 999999.0
+    let co = std.f32.cos(s.angle)
+    let si = std.f32.sin(s.angle)
+    for i in 0u64..s.count {
+        let x = coord(mut seed)
+        let y = coord(mut seed)
+        let z = coord(mut seed)
+        let k = 420.0 * s.zoom / (3.5 + z * co - x * si)
+        let dx = (x * co + z * si) * k
+        let dy = y * k
+        let px = 320.0 + dx
+        let py = 210.0 + dy
+        if px >= 0.0 && px < 639.0 && py >= 0.0 && py < 419.0 {
+            let d = dx * dx + dy * dy
+            if d < best { best = d; f.nearest = i + 1 }
+            if i + 1 == s.selected { f.sx = px; f.sy = py }
+            f.rects.push(px)
+            f.rects.push(py)
+            f.rects.push(1.0)
+            f.rects.push(1.0)
+        }
+    }
+    move f
+}

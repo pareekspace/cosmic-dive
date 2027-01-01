@@ -1,0 +1,9 @@
+http://127.0.0.1:8765/verify-earth-playback.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 12.4 s
+PASS
+Earth tracking and XYZ PASS
+Lunar trail, marker, motion and selection PASS
+Moon tracking, XYZ, shared clock, endpoints and replay PASS
+Earth heliocentric arc beyond 2 million km PASS
+Reachable controls, clear disks, resize framing and arrival trail PASS
+Short windows: tools on screen, disk size and v1 limits PASS
+--- console ["error Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8765/favicon.ico"] http>=400 [[404,"http://127.0.0.1:8765/favicon.ico"]]

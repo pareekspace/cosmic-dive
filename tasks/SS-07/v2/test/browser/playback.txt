@@ -1,0 +1,7 @@
+http://127.0.0.1:8765/verify-playback.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 1.8 s
+Running…
+Mars PASS
+FAIL Error: Marker disclosure
+    at check (http://127.0.0.1:18809/verify-tools.js?v=week1:7:48)
+    at run (http://127.0.0.1:18809/verify-playback.js?v=6:90:3)
+--- console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18809/favicon.ico","error Error: Marker disclosure\n    at check (http://127.0.0.1:18809/verify-tools.js?v=week1:7:48)\n    at run (http://127.0.0.1:18809/verify-playback.js?v=6:90:3)"] http>=400 [[404,"http://127.0.0.1:18809/favicon.ico"]]

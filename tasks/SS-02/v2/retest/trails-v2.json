@@ -1,0 +1,194 @@
+[
+ {
+  "size": "1920x1080",
+  "body": "Moon",
+  "distanceKm": 6964.4,
+  "pathChars": 601,
+  "subpaths": 1,
+  "rings": [
+   "401:none",
+   "402:none",
+   "301:none"
+  ]
+ },
+ {
+  "size": "1920x1080",
+  "body": "Phobos",
+  "distanceKm": 40.8,
+  "pathChars": 0,
+  "subpaths": 0,
+  "rings": [
+   "401:none",
+   "402:none",
+   "301:none"
+  ]
+ },
+ {
+  "size": "1920x1080",
+  "body": "Deimos",
+  "distanceKm": 22.9,
+  "pathChars": 0,
+  "subpaths": 0,
+  "rings": [
+   "401:none",
+   "402:none",
+   "301:none"
+  ]
+ },
+ {
+  "size": "1920x1080",
+  "body": "Mars",
+  "distanceKm": 85008.3,
+  "pathChars": 3741,
+  "subpaths": 2,
+  "rings": [
+   "401:shown",
+   "402:shown",
+   "301:none"
+  ]
+ },
+ {
+  "size": "2560x1440",
+  "body": "Moon",
+  "distanceKm": 6414.6,
+  "pathChars": 567,
+  "subpaths": 1,
+  "rings": [
+   "401:none",
+   "402:none",
+   "301:none"
+  ]
+ },
+ {
+  "size": "2560x1440",
+  "body": "Phobos",
+  "distanceKm": 40.8,
+  "pathChars": 0,
+  "subpaths": 0,
+  "rings": [
+   "401:none",
+   "402:none",
+   "301:none"
+  ]
+ },
+ {
+  "size": "2560x1440",
+  "body": "Deimos",
+  "distanceKm": 22.9,
+  "pathChars": 0,
+  "subpaths": 0,
+  "rings": [
+   "401:none",
+   "402:none",
+   "301:none"
+  ]
+ },
+ {
+  "size": "2560x1440",
+  "body": "Mars",
+  "distanceKm": 85006,
+  "pathChars": 3777,
+  "subpaths": 2,
+  "rings": [
+   "401:shown",
+   "402:shown",
+   "301:none"
+  ]
+ },
+ {
+  "size": "1440x900",
+  "body": "Moon",
+  "distanceKm": 8338.2,
+  "pathChars": 694,
+  "subpaths": 1,
+  "rings": [
+   "401:none",
+   "402:none",
+   "301:none"
+  ]
+ },
+ {
+  "size": "1440x900",
+  "body": "Phobos",
+  "distanceKm": 40.8,
+  "pathChars": 0,
+  "subpaths": 0,
+  "rings": [
+   "401:none",
+   "402:none",
+   "301:none"
+  ]
+ },
+ {
+  "size": "1440x900",
+  "body": "Deimos",
+  "distanceKm": 22.9,
+  "pathChars": 0,
+  "subpaths": 0,
+  "rings": [
+   "401:none",
+   "402:none",
+   "301:none"
+  ]
+ },
+ {
+  "size": "1440x900",
+  "body": "Mars",
+  "distanceKm": 85004.6,
+  "pathChars": 3542,
+  "subpaths": 2,
+  "rings": [
+   "401:shown",
+   "402:shown",
+   "301:none"
+  ]
+ },
+ {
+  "size": "1024x768",
+  "body": "Moon",
+  "distanceKm": 9089.6,
+  "pathChars": 747,
+  "subpaths": 1,
+  "rings": [
+   "401:none",
+   "402:none",
+   "301:none"
+  ]
+ },
+ {
+  "size": "1024x768",
+  "body": "Phobos",
+  "distanceKm": 43.3,
+  "pathChars": 0,
+  "subpaths": 0,
+  "rings": [
+   "401:none",
+   "402:none",
+   "301:none"
+  ]
+ },
+ {
+  "size": "1024x768",
+  "body": "Deimos",
+  "distanceKm": 24.3,
+  "pathChars": 0,
+  "subpaths": 0,
+  "rings": [
+   "401:none",
+   "402:none",
+   "301:none"
+  ]
+ },
+ {
+  "size": "1024x768",
+  "body": "Mars",
+  "distanceKm": 85004.2,
+  "pathChars": 3480,
+  "subpaths": 2,
+  "rings": [
+   "401:shown",
+   "402:shown",
+   "301:none"
+  ]
+ }
+]

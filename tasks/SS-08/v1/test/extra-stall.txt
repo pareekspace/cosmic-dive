@@ -1,0 +1,4 @@
+slow file alone: 16.2 s, started 0.0 s after the slow file ended
+stuck file beside a slow one: 26.2 s, Timed out loading maps/2k_moon.jpg: nothing arrived for 10 seconds. Reload the page to try again. 10.0 s after the slow file ended
+stuck file alone: 10.7 s, Timed out loading maps/2k_moon.jpg: nothing arrived for 10 seconds. Reload the page to try again. 
+checks 5 RESULT PASS

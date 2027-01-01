@@ -1,0 +1,16 @@
+
+375x812 Earth {"count":12,"scroll":[50,765,351],"visible":["Mercury","Venus","Earth","Moon","Mars"],"min":60,"nav":[11.3,683,363.8,763],"panel":[14.3,587,360.6,635]}
+  Jupiter {"count":16,"scroll":[239,1017,351],"visible":["Moon","Mars","Jupiter","Io","Europa"],"min":60,"nav":[11.3,683,363.8,763],"panel":[14.3,587,360.6,635]}
+  Callisto {"title":[18.8,113.9,185.9,160.6],"facts":[18.8,169.6,185.9,201.6],"details":[18.8,205.6,128.2,233.6],"ruler":[18.8,636,125.6,662],"tools":[328.8,294.7,363.8,549.7],"marsPanel":[14.3,587,360.6,635],"hint":null}
+  labels zoomed out [["Europa",17.1,501.4,76.8,524.9],["Ganymede",127,435.4,204.3,458.9]] markers 502@26,514 503@136,448 504@-251,736
+  Saturn {"count":19,"scroll":[302,1206,351],"visible":["Mars","Jupiter","Saturn","Mimas","Enceladus"],"min":60,"nav":[11.3,683,363.8,763],"panel":[14.3,587,360.6,635]}
+  Iapetus {"title":[18.8,113.9,185.9,160.6],"facts":[18.8,169.6,185.9,201.6],"details":[18.8,205.6,128.2,233.6],"ruler":[18.8,636,106.4,662],"tools":[328.8,294.7,363.8,549.7],"marsPanel":[14.3,587,360.6,635],"hint":null}
+  labels zoomed out [["Mimas",114.4,449.1,171.6,472.6],["Enceladus",209.3,471.5,284.7,495],["Tethys",207.8,392.6,265.4,416.1],["Dione",322.9,436.2,376.7,459.7],["Rhea",361.2,493.6,411.4,517.1]] markers 601@123,462 602@218,485 603@217,406 604@332,449 605@370,507 606@110,820 608@1543,900
+  Uranus {"count":17,"scroll":[365,1080,351],"visible":["Jupiter","Saturn","Uranus","Miranda","Ariel"],"min":60,"nav":[11.3,683,363.8,763],"panel":[14.3,587,360.6,635]}
+  Oberon {"title":[18.8,113.9,185.9,160.6],"facts":[18.8,169.6,185.9,201.6],"details":[18.8,205.6,128.2,233.6],"ruler":[18.8,636,103.3,662],"tools":[328.8,294.7,363.8,549.7],"marsPanel":[14.3,587,360.6,635],"hint":null}
+  labels zoomed out [] markers 705@388,528 701@-67,300 702@603,685 703@-214,-254 704@-117,-878
+  Neptune {"count":14,"scroll":[428,891,351],"visible":["Saturn","Uranus","Neptune","Triton","Nereid"],"min":60,"nav":[11.3,683,363.8,763],"panel":[14.3,587,360.6,635]}
+  Nereid {"title":[18.8,113.9,185.9,160.6],"facts":[18.8,169.6,185.9,201.6],"details":[18.8,205.6,128.2,233.6],"ruler":[18.8,636,94.5,662],"tools":[328.8,294.7,363.8,549.7],"marsPanel":[14.3,587,360.6,635],"hint":null}
+  labels zoomed out [["Triton",225.2,539,279.1,562.5]] markers 801@234,552 802@-959,855
+  console ["error Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8765/favicon.ico"]
+RESULT PASS

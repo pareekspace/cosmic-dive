@@ -1,0 +1,12 @@
+start {"title":"Earth","facts":"Mean radius6,371 km\nFrom Sun0.983 AU","ruler":"2,000 km","clock":"00:00:00","credit":"JPL HORIZONS  /  28 DEC 2026 23:58:50 UTC","gl":0,"calls":26,"lost":false}
+ruler start/wheel out/plus/refocus 2,000 km 5,000 km 5,000 km 2,000 km OK
+Solar system {"title":"Solar system","facts":"Planets8\nLoopsIllustrative","ruler":"10 AU","clock":"00:00:00","credit":"JPL HORIZONS  /  28 DEC 2026 23:58:50 UTC","gl":0,"calls":2106,"lost":false}
+Nearby stars {"title":"Nearby stars","facts":"Sources100,000\nEpochJ2017.5","ruler":"2 ly","clock":"00:00:00","credit":"GAIA DR4  /  J2017.5 · ESA / GAIA / DPAC","gl":0,"calls":2562,"lost":false}
+Proxima {"title":"Proxima Centauri","facts":"From origin4.2 ly · 1.30 pc\nG magnitude9.022176","ruler":"500 AU","clock":"00:00:00","credit":"GAIA DR4  /  J2017.5 · ESA / GAIA / DPAC","gl":0,"calls":2904,"lost":false}
+catalog Gaia DR4 | Gaia DR4 5853498713190525696 · ICRS · epoch J2017.5 | RA 217.38888872823364° ± 0.004898208 mas / Dec -62.67575450923386° ± 0.0068012658 mas | Parallax 768.0238494578335 ± 0.010181011 mas / RUWE 1.0071503 | G 9.022176 BP 11.397657 RP 7.5878515 BP−RP 3.8098059 mag | μα* -3781.8649428218278 ± 0.0034494952 μδ 769.617705503196 ± 0.0045862617 mas/yr | Radial velocity (km/s): -20.89489 ± 0.17456084 | Open 3D atlas ↗
+ID search Wolf 359 {"title":"Wolf 359","facts":"From origin7.9 ly · 2.41 pc\nG magnitude11.0467","ruler":"500 AU","clock":"00:00:00","credit":"GAIA DR4  /  J2017.5 · ESA / GAIA / DPAC","gl":0,"calls":3207,"lost":false}
+canvas pick near centre {"title":"Source 6066685427831484928","facts":"From origin183.2 ly · 56.16 pc\nG magnitude10.506514","ruler":"500 AU","clock":"00:00:00","credit":"GAIA DR4  /  J2017.5 · ESA / GAIA / DPAC","gl":0,"calls":3936,"lost":false}
+picked record Gaia DR4 | Gaia DR4 6066685427831484928 · ICRS · epoch J2017.5 | RA 196.9135811184954° ± 0.003517001 mas / Dec -55.936186348
+home {"title":"Earth","facts":"Mean radius6,371 km\nFrom Sun0.983 AU","ruler":"2,000 km","clock":"00:00:00","credit":"JPL HORIZONS  /  28 DEC 2026 23:58:50 UTC","gl":0,"calls":4840,"lost":false}
+play 3 s, pause 00:29:59 00:29:59 00:29:59 paused
+console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18839/favicon.ico"] GL errors []

@@ -1,0 +1,25 @@
+{
+ "blocked": {},
+ "overlap": {
+  "Earth trip-local x ruler @320": "632-1000 n=93",
+  "Earth trip-local x ruler @360": "632-1000 n=93",
+  "Earth trip-local x ruler @375": "632-1000 n=93",
+  "Earth trip-local x ruler @390": "632-1000 n=93",
+  "Earth trip-local x ruler @430": "632-1000 n=93",
+  "Earth trip-local x ruler @452": "632-1000 n=93",
+  "Earth ruler x type @761": "584-588 n=2",
+  "Moon trip-local x ruler @320": "632-1000 n=93",
+  "Moon trip-local x ruler @360": "632-1000 n=93",
+  "Moon trip-local x ruler @375": "632-1000 n=93",
+  "Moon trip-local x ruler @390": "632-1000 n=93",
+  "Moon ruler x type @761": "584-588 n=2",
+  "Mars trip-local x ruler @320": "632-1000 n=93",
+  "Mars trip-local x ruler @360": "632-1000 n=93",
+  "Mars trip-local x ruler @375": "632-1000 n=93",
+  "Mars trip-local x ruler @390": "632-1000 n=93",
+  "Mars trip-local x ruler @430": "632-1000 n=93",
+  "Mars trip-local x ruler @452": "632-1000 n=93",
+  "Mars ruler x type @761": "584-588 n=2"
+ },
+ "n": 4329
+}

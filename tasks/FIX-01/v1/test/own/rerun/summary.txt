@@ -1,0 +1,7 @@
+budget exit 0
+page-budget exit 0
+perf-1 exit 0
+perf-2 exit 0
+perf-3 exit 0
+	Battery Warning: Early
+finished

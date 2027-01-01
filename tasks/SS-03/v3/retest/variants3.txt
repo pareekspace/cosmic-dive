@@ -1,0 +1,14 @@
+regen1 Tycho         center [961.49, 758.13]  offset 0.27  uncertainty 0.09
+Copernicus    center [910.84, 457.11]  offset 0.19  uncertainty 0.19
+Tsiolkovskiy  center [1759.61, 628.94]  offset 0.36  uncertainty 0.32
+Olympus Mons  center [261.83, 406.54]  offset 0.20  uncertainty 0.10
+Lyot          center [1190.37, 224.77]  offset 0.06  uncertainty 0.16
+Lowell        center [560.31, 805.39]  offset 0.39  uncertainty 0.21
+
+e2cons Tycho         center [971.49, 758.13]  offset 1.55  uncertainty 0.09
+Copernicus    center [921.84, 457.11]  offset 2.09  uncertainty 0.19
+Tsiolkovskiy  center [1770.61, 628.94]  offset 2.14  uncertainty 0.32
+Olympus Mons  center [272.83, 406.54]  offset 1.67  uncertainty 0.10
+Lyot          center [1201.37, 224.77]  offset 1.17  uncertainty 0.16
+Lowell        center [571.31, 805.39]  offset 1.25  uncertainty 0.21
+

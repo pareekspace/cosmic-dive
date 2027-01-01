@@ -1,0 +1,10 @@
+/// Spike #1: freestanding, zero-import wasm32 orbit island built on `pkg/web`.
+Package {
+    name: "orbit"
+    src: "."
+    entry: "orbit.root"
+    deps: [Dep { name: "field" }, Dep { name: "web", caps: [] }]
+    caps: []
+    test_caps: []
+    ffi: Ffi { symbols: ["bw_*"] }
+}

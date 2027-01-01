@@ -1,0 +1,46 @@
+namespace atlas
+
+@derive(Copy)
+pub struct Star {
+    id: u64
+    pos: science.Position
+    g: f32
+    colour: f32
+}
+
+priv fn parse_star(line: str) -> Option<Star> {
+    let p = line.split(" ")
+    if p.len() != 6 { return .None }
+    let id = try { std.num.parse_u64(p[0])? } catch { _ => { return .None } }
+    let ra = try { std.num.parse_f64(p[1])? } catch { _ => { return .None } }
+    let dec = try { std.num.parse_f64(p[2])? } catch { _ => { return .None } }
+    let plx = try { std.num.parse_f64(p[3])? } catch { _ => { return .None } }
+    let g = try { std.num.parse_f64(p[4])? } catch { _ => { return .None } }
+    let colour = try { std.num.parse_f64(p[5])? } catch { _ => { return .None } }
+    let .Some(pos) = science.cartesian(ra,dec,plx) else { return .None }
+    .Some(Star { id, pos, g: g.to_f32(), colour: colour.to_f32() })
+}
+
+pub fn receive(mut s: State, req: u32, reply: web.FetchReply, mut cmds: web.Cmds<Msg>) {
+    if reply.status != 200 { s.error = "Catalog request failed. Reload to retry."; return }
+    let rows = reply.body.split("\n")
+    if req >= 100 {
+        if req != s.request || s.pick == 0 { return }
+        let index = (s.pick-1) % 500
+        if index >= rows.len() { s.error = "Missing record"; return }
+        let values = rows[index].split("\t")
+        let star = s.stars[s.pick-1]
+        if values.len() != 7 || values[0] != "${star.id}" { s.error = "Record ID mismatch"; return }
+        s.details = "${values[1]}\n${values[2]}\n${values[3]}\n${values[4]}\n${values[5]}\n${values[6]}"
+        return
+    }
+    if rows.len() != 5000 || s.stars.len() != req.to_u64()*5000 { s.error = "Incomplete catalog"; return }
+    for i in 0u64..rows.len() {
+        let .Some(star) = parse_star(rows[i]) else { s.error = "Invalid catalog measurement"; return }
+        s.stars.push(star)
+    }
+    if req < 19 {
+        let next = req + 1
+        cmds.fetch_get(next, "dr4/points${next}.txt")
+    } else { cmds.raf(1u32) }
+}

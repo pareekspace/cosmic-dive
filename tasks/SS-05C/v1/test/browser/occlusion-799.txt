@@ -1,0 +1,4 @@
+camera turned 17 steps right, 12 down
+camera distance 537985 km; trail residual px 0.060
+occlusion: 123 moon epochs behind Uranus {"Oberon":51,"Ariel":21,"Titania":41,"Miranda":10}, 17 in front of the disk, 10 at an edge or behind another moon skipped, 21 picks through the disk gave Uranus unless listed; disagreements []
+RESULT PASS

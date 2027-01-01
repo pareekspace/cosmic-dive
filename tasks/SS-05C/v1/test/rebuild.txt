@@ -1,0 +1,10 @@
+exit 0
+satellites-599 identical
+check-satellites-599 identical
+satellites-699 identical
+check-satellites-699 identical
+satellites-799 identical
+check-satellites-799 identical
+satellites-899 identical
+check-satellites-899 identical
+neutral.png identical

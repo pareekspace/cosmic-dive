@@ -1,0 +1,25 @@
+namespace field
+
+test "default frustum includes every star in all three tiers" {
+    let s = Camera {}
+    for a in 1u64..4u64 {
+        s.control(a)
+        let f = project(s)
+        assert f.rects.len() == 4u64 * s.count
+        assert f.nearest > 0 && f.nearest <= s.count
+    }
+}
+
+test "center pick tracks the same star through rotation" {
+    let s = Camera {}
+    s.control(3)
+    s.control(8)
+    let before = project(s)
+    s.control(5)
+    let after = project(s)
+    assert s.selected == before.nearest
+    assert before.sx != after.sx
+    assert after.sx >= 0.0
+    s.control(1)
+    assert s.selected == 0
+}

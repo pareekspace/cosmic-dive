@@ -1,0 +1,25 @@
+namespace science
+
+priv fn near(a: f64, b: f64) -> bool { a - b < 0.000000001 && b - a < 0.000000001 }
+
+test "ICRS equator, RA in degrees and parallax in mas" {
+    let .Some(p) = cartesian(0.0, 0.0, 100.0) else { assert false; return }
+    assert near(p.x,10.0) && near(p.y,0.0) && near(p.z,0.0)
+    let .Some(q) = cartesian(90.0, 0.0, 2.0) else { assert false; return }
+    assert near(q.x,0.0) && near(q.y,500.0) && near(q.z,0.0)
+}
+
+test "poles and southern hemisphere" {
+    let .Some(p) = cartesian(31.0, 90.0, 10.0) else { assert false; return }
+    assert near(p.z,100.0) && near(p.x,0.0) && near(p.y,0.0)
+    let .Some(q) = cartesian(270.0, -30.0, 50.0) else { assert false; return }
+    assert near(q.x,0.0) && near(q.y,-17.32050807568877) && near(q.z,-10.0)
+    assert near(q.x*q.x + q.y*q.y + q.z*q.z,400.0)
+}
+
+test "invalid measurements never produce a position" {
+    assert cartesian(0.0,0.0,0.0) is .None
+    assert cartesian(0.0,0.0,-1.0) is .None
+    assert cartesian(360.0,0.0,1.0) is .None
+    assert cartesian(0.0,-91.0,1.0) is .None
+}

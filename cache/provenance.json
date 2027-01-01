@@ -1,0 +1,8 @@
+{
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/c3b9219d-03ad-11f2-97d3-bc97e148b76b-O",
+  "query": "SELECT TOP 100000 source_id, designation, solution_id, random_index, ref_epoch,\n ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,\n pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,\n phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,\n phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,\n unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,\n colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,\n ra_dec_corr, ra_parallax_corr, dec_parallax_corr\nFROM gaiadr4.gaia_source\nWHERE parallax >= 2 AND parallax_over_error >= 20 AND parallax_error > 0\n AND ruwe < 1.4 AND visibility_periods_used >= 12\n AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'\n AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10\n AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL\n AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL\n",
+  "table": "gaiadr4.gaia_source",
+  "utc": "2026-12-29T17:33:51.951015+00:00",
+  "rows": 100000,
+  "sha256": "e5c8cb67969b7500aca5184b98594718a422856ce878bc21520d32dd5bbb84a1"
+}

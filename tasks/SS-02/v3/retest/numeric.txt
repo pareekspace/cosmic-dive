@@ -1,0 +1,72 @@
+ok   399/10 3m all n=481 pos mm max 0.0913266 rms 0.0397571 (<=1) | vel mm/s max 0.0002811 rms 0.00008887 (<=0.01)
+ok   399/10 3m endpoints n=2 pos mm max 0.00000 rms 0.00000 (<=1) | vel mm/s max 0.00003521 rms 0.00002988 (<=0.01)
+ok   399/10 3m knots n=49 pos mm max 0.00000 rms 0.00000 (<=1) | vel mm/s max 0.0001593 rms 0.00008524 (<=0.01)
+ok   399/10 3m withheld n=432 pos mm max 0.0913266 rms 0.0419513 (<=1) | vel mm/s max 0.0002811 rms 0.00008927 (<=0.01)
+ok   399/10 3m seeded40 n=40 pos mm max 0.0913266 rms 0.0436988 (<=1) | vel mm/s max 0.0002096 rms 0.00008596 (<=0.01)
+ok   301/399 3m all n=481 pos mm max 0.0126132 rms 0.00688919 (<=10) | vel mm/s max 0.00004174 rms 0.00002809 (<=0.01)
+ok   301/399 3m endpoints n=2 pos mm max 0.00542701 rms 0.00389402 (<=1) | vel mm/s max 1.453e-7 rms 1.246e-7 (<=0.01)
+ok   301/399 3m knots n=49 pos mm max 0.00782041 rms 0.00502136 (<=1) | vel mm/s max 5.059e-7 rms 2.487e-7 (<=0.01)
+ok   301/399 3m withheld n=432 pos mm max 0.0126132 rms 0.00706996 (<=10) | vel mm/s max 0.00004174 rms 0.00002964 (<=0.01)
+ok   301/399 3m seeded40 n=40 pos mm max 0.0109563 rms 0.00760170 (<=10) | vel mm/s max 0.00004072 rms 0.00002625 (<=0.01)
+ok   301/10 3m all n=481 pos mm max 0.119732 rms 0.0438232 (<=10) | vel mm/s max 0.0002811 rms 0.00009289 (<=0.01)
+ok   301/10 3m endpoints n=2 pos mm max 0.0307195 rms 0.0307195 (<=1) | vel mm/s max 0.00003523 rms 0.00002991 (<=0.01)
+ok   301/10 3m knots n=49 pos mm max 0.104308 rms 0.0432611 (<=1) | vel mm/s max 0.0001592 rms 0.00008524 (<=0.01)
+ok   301/10 3m withheld n=432 pos mm max 0.119732 rms 0.0438865 (<=10) | vel mm/s max 0.0002811 rms 0.00009372 (<=0.01)
+ok   301/10 3m seeded40 n=40 pos mm max 0.0894070 rms 0.0403898 (<=10) | vel mm/s max 0.0002276 rms 0.00008432 (<=0.01)
+ok   399/10 5m all n=289 pos mm max 0.0907167 rms 0.0271727 (<=1) | vel mm/s max 0.0002811 rms 0.0001016 (<=0.01)
+ok   399/10 5m endpoints n=2 pos mm max 0.00000 rms 0.00000 (<=1) | vel mm/s max 0.00003521 rms 0.00002988 (<=0.01)
+ok   399/10 5m knots n=145 pos mm max 0.00000 rms 0.00000 (<=1) | vel mm/s max 0.0001593 rms 0.00008594 (<=0.01)
+ok   399/10 5m withheld n=144 pos mm max 0.0907167 rms 0.0384947 (<=1) | vel mm/s max 0.0002811 rms 0.0001152 (<=0.01)
+ok   399/10 5m seeded40 n=40 pos mm max 0.0907167 rms 0.0399536 (<=1) | vel mm/s max 0.0002811 rms 0.0001188 (<=0.01)
+ok   301/399 5m all n=289 pos mm max 0.0126132 rms 0.00717892 (<=10) | vel mm/s max 6.526e-7 rms 2.549e-7 (<=0.01)
+ok   301/399 5m endpoints n=2 pos mm max 0.00542701 rms 0.00389402 (<=1) | vel mm/s max 1.453e-7 rms 1.246e-7 (<=0.01)
+ok   301/399 5m knots n=145 pos mm max 0.00832522 rms 0.00500816 (<=1) | vel mm/s max 6.391e-7 rms 2.908e-7 (<=0.01)
+ok   301/399 5m withheld n=144 pos mm max 0.0126132 rms 0.00884171 (<=10) | vel mm/s max 6.526e-7 rms 2.127e-7 (<=0.01)
+ok   301/399 5m seeded40 n=40 pos mm max 0.0126132 rms 0.00887497 (<=10) | vel mm/s max 5.988e-7 rms 1.796e-7 (<=0.01)
+ok   399/10 145 published knots equal raw rows
+ok   cache/jpl/399-10-5m.json hash
+ok   301/399 145 published knots equal raw rows
+ok   cache/jpl/301-399-5m.json hash
+Earth at start [-17643370.3117411,134003549.7916876,58087965.70186495]
+a barycentre (ID 3) mix-up would shift Earth by 4546.9 km; observed max is 0.0913266142616515 mm
+separation km 374214.3921226619 380291.1374260625
+ok   no jump at 143 interior knots, max excess 8.406302889896189e-9 km
+ok   rejects time -1 (number)
+ok   rejects time -1e-9 (number)
+ok   rejects time 86400.000001 (number)
+ok   rejects time 86401 (number)
+ok   rejects time 1000000000000 (number)
+ok   rejects time NaN (number)
+ok   rejects time Infinity (number)
+ok   rejects time -Infinity (number)
+ok   rejects time undefined (undefined)
+ok   rejects time null (object)
+ok   rejects time x (string)
+ok   rejects time 60 (string)
+ok   accepts 0 and 86400
+ok   rejects corrupt grid: planetNull
+ok   rejects corrupt grid: barycentre
+ok   rejects corrupt grid: noTracks
+ok   rejects corrupt grid: emptyTracks
+ok   rejects corrupt grid: dup
+ok   rejects corrupt grid: moonCentre
+ok   rejects corrupt grid: moonId
+ok   rejects corrupt grid: moonName
+ok   rejects corrupt grid: earthCentre
+ok   rejects corrupt grid: shortP
+ok   rejects corrupt grid: shortM
+ok   rejects corrupt grid: longM
+ok   rejects corrupt grid: nullNum
+ok   rejects corrupt grid: strNum
+ok   rejects corrupt grid: nan
+ok   rejects corrupt grid: row5
+ok   rejects corrupt grid: rowNull
+ok   rejects corrupt grid: frame
+ok   rejects corrupt grid: units
+ok   rejects corrupt grid: epoch
+ok   rejects corrupt grid: step
+ok   rejects corrupt grid: solution
+ok   rejects corrupt grid: corr
+ok   rejects corrupt grid: noStates
+info finite sign flip rejected at runtime: false
+RESULT PASS

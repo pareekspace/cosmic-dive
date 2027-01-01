@@ -1,0 +1,125 @@
+1x Mercury: clean 2.48 lat -45 sun -0.19
+    auto gradient + weakest detected 0.25 | 0.12:5.57 0.25:28.96 0.5:45.69 1:79.49
+    band half-width 0.05 + weakest detected 20.0 | 10:3.18 20:20.73 40:43.25 80:83.51
+    band half-width 0.05 - weakest detected 20.0 | 10:7.46 20:16.33 40:46.87 80:73.69
+    band half-width 0.1 + weakest detected 10.0 | 10:10.65 20:21.05 40:43.77 80:84.43
+    band half-width 0.1 - weakest detected 20.0 | 10:7.48 20:16.42 40:47.24 80:74.38
+    band half-width 0.25 + weakest detected 10.0 | 10:13.72 20:27.58 40:46.11 80:88.81
+    band half-width 0.25 - weakest detected 10.0 | 10:14.39 20:33.1 40:47.24 80:90.72
+    one-sided step + weakest detected 20.0 | 10:6.8 20:11.07 40:34.93
+    one-sided step - weakest detected 10.0 | 10:14.57 20:38.78 40:47.25
+1x Venus: clean 1.2 lat 45 sun -0.74
+    auto gradient + weakest detected 0.12 | 0.12:8.58 0.25:21.56 0.5:26.46 1:57.92
+    band half-width 0.05 + weakest detected 10.0 | 10:21.4 20:22.64 40:32.75 80:79.7
+    band half-width 0.05 - weakest detected 10.0 | 10:15.35 20:21.47 40:32.13 80:80.72
+    band half-width 0.1 + weakest detected 10.0 | 10:21.79 20:23 40:32.99 80:80.21
+    band half-width 0.1 - weakest detected 10.0 | 10:15.42 20:21.56 40:32.29 80:81.17
+    band half-width 0.25 + weakest detected 10.0 | 10:23.88 20:25.13 40:35.84 80:83.78
+    band half-width 0.25 - weakest detected 10.0 | 10:15.42 20:22.75 40:32.29 80:81.39
+    one-sided step + weakest detected 10.0 | 10:15.26 20:20.1 40:25.72
+    one-sided step - weakest detected 10.0 | 10:11.79 20:21.8 40:32.56
+1x Uranus: clean 0.01 lat 45 sun 0.87
+1x Uranus: clean 0.01 lat 45 sun 0.87
+    auto gradient + weakest detected 0.5 | 0.12:2.68 0.12:2.68 0.25:5.56 0.25:5.56 0.5:12.06 0.5:12.06 1:43.85 1:43.85
+    band half-width 0.05 + weakest detected 40.0 | 10:3.32 10:3.32 20:6.64 20:6.64 40:13.3 40:13.3 80:26.66 80:26.66
+    band half-width 0.05 - weakest detected 40.0 | 10:3.31 10:3.31 20:6.63 20:6.63 40:13.8 40:13.8 80:47.21 80:47.21
+    band half-width 0.1 + weakest detected 40.0 | 10:3.32 10:3.32 20:6.64 20:6.64 40:13.31 40:13.31 80:26.66 80:26.66
+    band half-width 0.1 - weakest detected 40.0 | 10:3.31 10:3.31 20:6.63 20:6.63 40:13.81 40:13.81 80:47.22 80:47.22
+    band half-width 0.25 + weakest detected 40.0 | 10:3.33 10:3.33 20:6.67 20:6.67 40:13.32 40:13.32 80:26.68 80:26.68
+    band half-width 0.25 - weakest detected 40.0 | 10:3.33 10:3.33 20:6.64 20:6.64 40:13.81 40:13.81 80:47.23 80:47.23
+    one-sided step + weakest detected 40.0 | 10:3.31 10:3.31 20:6.64 20:6.64 40:13.3 40:13.3
+    one-sided step - weakest detected 40.0 | 10:3.32 10:3.32 20:6.63 20:6.63 40:13.81 40:13.81
+1x Jupiter: clean 0.06 lat 0 sun 1
+    auto gradient + weakest detected 0.25 | 0.12:4.06 0.25:15.05 0.5:51.46 1:126.78
+    band half-width 0.05 + weakest detected NONE | 10:0.98 20:0.99 40:0.99 80:0.99
+    band half-width 0.05 - weakest detected 40.0 | 10:1.83 20:4.65 40:16.76 80:56.07
+    band half-width 0.1 + weakest detected NONE | 10:1.12 20:1.28 40:1.28 80:1.28
+    band half-width 0.1 - weakest detected 40.0 | 10:1.91 20:4.99 40:16.81 80:56.12
+    band half-width 0.25 + weakest detected NONE | 10:1.24 20:1.81 40:1.86 80:1.86
+    band half-width 0.25 - weakest detected 40.0 | 10:1.99 20:5.65 40:17.7 80:57.04
+    one-sided step + weakest detected NONE | 10:0.76 20:0.87 40:0.87
+    one-sided step - weakest detected 40.0 | 10:1.68 20:4.88 40:18.09
+1x Saturn: clean 0 lat 0 sun 0.99
+    auto gradient + weakest detected 0.25 | 0.12:2.97 0.25:8.46 0.5:19.16 1:50.61
+    band half-width 0.05 + weakest detected NONE | 10:0 20:0 40:0 80:0
+    band half-width 0.05 - weakest detected 40.0 | 10:1.24 20:4.57 40:11.25 80:24.59
+    band half-width 0.1 + weakest detected NONE | 10:0 20:0 40:0 80:0
+    band half-width 0.1 - weakest detected 40.0 | 10:1.34 20:4.67 40:11.37 80:24.71
+    band half-width 0.25 + weakest detected NONE | 10:0 20:0 40:0 80:0
+    band half-width 0.25 - weakest detected 40.0 | 10:1.46 20:4.82 40:11.48 80:24.84
+    one-sided step + weakest detected NONE | 10:0 20:0 40:0
+    one-sided step - weakest detected 40.0 | 10:1.48 20:4.85 40:11.51
+1x Neptune: clean 0.04 lat -15 sun 1
+    auto gradient + weakest detected 0.25 | 0.12:5.5 0.25:13.73 0.5:35.79 1:81.07
+    band half-width 0.05 + weakest detected 20.0 | 10:6.7 20:13.38 40:26.68 80:53.37
+    band half-width 0.05 - weakest detected 20.0 | 10:6.69 20:13.29 40:31.48 80:71.49
+    band half-width 0.1 + weakest detected 20.0 | 10:6.7 20:13.41 40:26.73 80:53.4
+    band half-width 0.1 - weakest detected 20.0 | 10:6.69 20:13.29 40:31.66 80:71.68
+    band half-width 0.25 + weakest detected 20.0 | 10:6.7 20:13.41 40:26.73 80:53.4
+    band half-width 0.25 - weakest detected 20.0 | 10:6.69 20:13.37 40:31.93 80:71.97
+    one-sided step + weakest detected 20.0 | 10:6.51 20:13.19 40:26.67
+    one-sided step - weakest detected 20.0 | 10:6.58 20:13.36 40:31.93
+2x Mercury: clean 3.71 lat -45 sun -0.19
+    auto gradient + weakest detected 0.12 | 0.12:11.01 0.25:27.68 0.5:45.51 1:79.33
+    band half-width 0.05 + weakest detected 20.0 | 10:4.53 20:13.42 40:35.06 80:68.29
+    band half-width 0.05 - weakest detected 20.0 | 10:6.17 20:13.24 40:38.07 80:61.73
+    band half-width 0.1 + weakest detected 20.0 | 10:6.39 20:17.45 40:43.02 80:82.65
+    band half-width 0.1 - weakest detected 20.0 | 10:7.44 20:15.82 40:46.12 80:75.5
+    band half-width 0.25 + weakest detected 10.0 | 10:14.39 20:26.49 40:45.74 80:88.22
+    band half-width 0.25 - weakest detected 10.0 | 10:13.1 20:28.08 40:46.21 80:83.53
+    one-sided step + weakest detected 20.0 | 10:7.4 20:12.67 40:34.42
+    one-sided step - weakest detected 10.0 | 10:14.92 20:36.63 40:47.2
+2x Venus: clean 1.01 lat 45 sun -0.74
+    auto gradient + weakest detected 0.12 | 0.12:9.17 0.25:21.46 0.5:26.52 1:57.83
+    band half-width 0.05 + weakest detected 10.0 | 10:17.2 20:18.37 40:26.35 80:64.96
+    band half-width 0.05 - weakest detected 10.0 | 10:12.8 20:17.91 40:26.25 80:66.27
+    band half-width 0.1 + weakest detected 10.0 | 10:21.55 20:22.99 40:32.96 80:80.19
+    band half-width 0.1 - weakest detected 10.0 | 10:14.89 20:21.45 40:31.98 80:80.84
+    band half-width 0.25 + weakest detected 10.0 | 10:24.06 20:25.57 40:35.86 80:83.87
+    band half-width 0.25 - weakest detected 10.0 | 10:14.93 20:22.82 40:32.06 80:81.23
+    one-sided step + weakest detected 10.0 | 10:15.26 20:19.9 40:25.81
+    one-sided step - weakest detected 10.0 | 10:11.02 20:20.81 40:31.72
+2x Jupiter: clean 0.1 lat 0 sun 1
+    auto gradient + weakest detected 0.25 | 0.12:4.04 0.25:15.02 0.5:51.44 1:126.78
+    band half-width 0.05 + weakest detected NONE | 10:0.91 20:0.92 40:0.92 80:0.92
+    band half-width 0.05 - weakest detected 40.0 | 10:1.72 20:4.32 40:15.66 80:52.65
+    band half-width 0.1 + weakest detected NONE | 10:1.08 20:1.25 40:1.25 80:1.25
+    band half-width 0.1 - weakest detected 40.0 | 10:1.87 20:4.79 40:16.77 80:56.08
+    band half-width 0.25 + weakest detected NONE | 10:1.23 20:1.75 40:1.82 80:1.82
+    band half-width 0.25 - weakest detected 40.0 | 10:1.99 20:5.48 40:17.43 80:56.72
+    one-sided step + weakest detected NONE | 10:0.78 20:0.87 40:0.87
+    one-sided step - weakest detected 40.0 | 10:1.69 20:4.87 40:17.97
+2x Saturn: clean 0.07 lat -15 sun 0.99
+    auto gradient + weakest detected 1.0 | 0.12:1.8 0.25:3.69 0.5:7.28 1:23.92
+    band half-width 0.05 + weakest detected 40.0 | 10:3.09 20:6.32 40:12.68 80:23.11
+    band half-width 0.05 - weakest detected 40.0 | 10:3.19 20:6.38 40:12.76 80:33.5
+    band half-width 0.1 + weakest detected 40.0 | 10:3.24 20:6.63 40:13.31 80:24.24
+    band half-width 0.1 - weakest detected 40.0 | 10:3.35 20:6.7 40:13.39 80:35.14
+    band half-width 0.25 + weakest detected 40.0 | 10:3.39 20:6.74 40:13.42 80:24.4
+    band half-width 0.25 - weakest detected 40.0 | 10:3.43 20:6.8 40:13.41 80:35.24
+    one-sided step + weakest detected 40.0 | 10:3.25 20:6.58 40:13.3
+    one-sided step - weakest detected 40.0 | 10:3.39 20:6.76 40:13.37
+2x Uranus: clean 0.04 lat 45 sun 0.87
+    auto gradient + weakest detected 0.5 | 0.12:2.68 0.25:5.57 0.5:12.07 1:43.86
+    band half-width 0.05 + weakest detected 40.0 | 10:2.63 20:5.26 40:10.5 80:21.02
+    band half-width 0.05 - weakest detected 40.0 | 10:2.61 20:5.22 40:10.88 80:37.25
+    band half-width 0.1 + weakest detected 40.0 | 10:3.32 20:6.66 40:13.32 80:26.66
+    band half-width 0.1 - weakest detected 40.0 | 10:3.32 20:6.63 40:13.82 80:47.23
+    band half-width 0.25 + weakest detected 40.0 | 10:3.33 20:6.67 40:13.32 80:26.68
+    band half-width 0.25 - weakest detected 40.0 | 10:3.32 20:6.64 40:13.83 80:47.24
+    one-sided step + weakest detected 40.0 | 10:3.32 20:6.65 40:13.31
+    one-sided step - weakest detected 40.0 | 10:3.33 20:6.62 40:13.8
+2x Neptune: clean 0.08 lat -15 sun 1
+    auto gradient + weakest detected 0.25 | 0.12:5.49 0.25:13.76 0.5:35.84 1:81.07
+    band half-width 0.05 + weakest detected 20.0 | 10:6.18 20:12.33 40:24.7 80:49.41
+    band half-width 0.05 - weakest detected 20.0 | 10:6.14 20:12.38 40:29.15 80:66.17
+    band half-width 0.1 + weakest detected 20.0 | 10:6.66 20:13.32 40:26.68 80:53.36
+    band half-width 0.1 - weakest detected 20.0 | 10:6.63 20:13.36 40:31.52 80:71.5
+    band half-width 0.25 + weakest detected 20.0 | 10:6.66 20:13.45 40:26.75 80:53.43
+    band half-width 0.25 - weakest detected 20.0 | 10:6.65 20:13.37 40:31.85 80:71.88
+    one-sided step + weakest detected 20.0 | 10:6.46 20:13.15 40:26.63
+    one-sided step - weakest detected 20.0 | 10:6.56 20:13.37 40:31.96
+2x ring {'lat': 0, 'i': 0, 'predicted': True, 'changed': 2706}
+2x ring {'lat': 0, 'i': 120, 'predicted': True, 'changed': 3099}
+2x ring {'lat': 0, 'i': 256, 'predicted': True, 'changed': 2757}
+ring crops drawn but not predicted: 0

@@ -1,0 +1,28 @@
+<!doctype html><meta charset="utf-8"><title>Mars interpolation checks</title><pre>Running…</pre>
+<script type="module">
+// The first weekly file against the day audited in SS-02 (mars.json, now a fixture).
+import {position} from './mars.js?v=week1';
+import {openWeek,mathOf,json} from './verify-tools.js?v=week1';
+const report=document.querySelector('pre');
+try{
+ const math=await mathOf(),{sample,track}=await openWeek(math);
+ const {tracks,planet,step}=await json('mars.json');
+ let text='';
+ for(const {id,name,states,checks} of [planet,...tracks]){
+  const own=track(id);
+  const error=(row,t)=>{
+   const {positions}=sample(t),parent=positions.get(planet.id);
+   return Math.hypot(...positions.get(id).map((x,k)=>x-(id===planet.id?0:parent[k])-row[k]));
+  };
+  const max=Math.max(...checks.map((row,i)=>error(row,(i+.5)*step)));
+  // Kept knots are the source values. A longer step leaves rows between them, within the limit.
+  const kept=states.map((row,i)=>[row,i*step]).filter(([,t])=>t%own.step===0),left=states.map((row,i)=>[row,i*step]).filter(([,t])=>t%own.step);
+  const knots=Math.max(...kept.map(([row,t])=>error(row,t)));
+  const direct=kept.every(([row,t])=>position(math,own.states,own.step,t).every((x,k)=>x===row[k])&&row.every((x,k)=>x===own.states[6*t/own.step+k]));
+  const between=Math.max(0,...left.map(([row,t])=>error(row,t)));
+  const ok=direct&&checks.length===144&&states.length===145&&kept.length===86400/own.step+1&&kept.length+left.length===145&&max<.02&&between<.02&&knots<5e-8;
+  text+=name+' '+(ok?'PASS':'FAIL')+' max midpoint error '+max*1000+' m; '+left.length+' former knots '+between*1000+' m; '+kept.length+' knots '+knots+' km\n';
+ }
+ report.textContent=text;
+}catch(e){report.textContent='FAIL '+e.stack}
+</script>

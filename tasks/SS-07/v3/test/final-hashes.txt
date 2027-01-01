@@ -1,0 +1,5 @@
+manifest f07a6cbe8d407b822a4dc233ed924892e96c6fb8ef223fa510afcf1bef79669c 709
+changed ['EXPLORER.md', 'public/explorer.css', 'public/explorer.js', 'public/index.html', 'public/load.js', 'public/verify-planets-playback.js', 'public/verify-weeks.js', 'tasks/SS-07/candidate.rb']
+candidate 709 mismatch []
+SS-06B public 326 mismatch []
+SS-05C public 296 mismatch []

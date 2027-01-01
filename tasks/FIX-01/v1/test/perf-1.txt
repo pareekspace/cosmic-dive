@@ -1,0 +1,22 @@
+run 1 Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 1280x800 at 2x, GPU timer true
+flights: 1129 frames, 704 drawn | interval ms p50 33.30 p95 33.40 p99 33.40 max 33.50 | script ms p50 1.20 p95 1.50 max 4.20 | GPU ms n 704 p50 2.86 p95 3.49 max 4.18
+FAIL flights interval p95 over 20 ms
+FAIL drag and zoom, Earth: only 325 frames, 325 drawn
+drag and zoom, Earth: 325 frames, 325 drawn | interval ms p50 33.30 p95 33.40 p99 33.40 max 33.50 | script ms p50 1.50 p95 1.90 max 2.30 | GPU ms n 324 p50 3.24 p95 5.50 max 6.27
+FAIL drag and zoom, Earth interval p95 over 20 ms
+FAIL drag and zoom, Saturn: only 325 frames, 325 drawn
+drag and zoom, Saturn: 325 frames, 325 drawn | interval ms p50 33.30 p95 33.40 p99 33.40 max 33.50 | script ms p50 1.90 p95 2.70 max 3.30 | GPU ms n 325 p50 3.22 p95 5.60 max 7.17
+FAIL drag and zoom, Saturn interval p95 over 20 ms
+FAIL drag and zoom, stars: only 325 frames, 325 drawn
+drag and zoom, stars: 325 frames, 325 drawn | interval ms p50 33.30 p95 33.40 p99 33.50 max 33.50 | script ms p50 1.30 p95 1.60 max 2.20 | GPU ms n 325 p50 3.22 p95 5.60 max 6.23
+FAIL drag and zoom, stars interval p95 over 20 ms
+FAIL playback x600, Saturn, with drag: only 325 frames, 325 drawn
+playback x600, Saturn, with drag: 325 frames, 325 drawn | interval ms p50 33.30 p95 33.40 p99 33.40 max 33.50 | script ms p50 2.60 p95 3.30 max 4.90 | GPU ms n 325 p50 3.07 p95 5.59 max 7.34
+FAIL playback x600, Saturn, with drag interval p95 over 20 ms
+FAIL playback x86400 across seams, Saturn: only 495 frames, 495 drawn
+playback x86400 across seams, Saturn: 495 frames, 495 drawn | interval ms p50 33.30 p95 33.40 p99 33.40 max 33.50 | script ms p50 2.20 p95 3.40 max 6.50 | GPU ms n 495 p50 2.89 p95 4.23 max 6.22
+FAIL playback x86400 across seams, Saturn interval p95 over 20 ms
+played 2026-12-29 01:48:19 to 2027-01-14 13:47:27
+JS heap bytes 44504004
+process memory, MiB (recorded, no limit) {"browser":222,"gpu-process":185,"utility":100,"renderer":718}
+checks 21 RESULT FAIL 11

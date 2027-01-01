@@ -1,0 +1,76 @@
+http://127.0.0.1:8765/verify-sun.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 2.5 s
+[
+  {
+    "name": "Mars",
+    "pass": true,
+    "withheld": {
+      "n": 432,
+      "max_m": 0.0001497548166084422,
+      "rms_m": 0.00006312263522117751
+    },
+    "knots": {
+      "n": 49,
+      "max_m": 0,
+      "rms_m": 0
+    },
+    "endpoints": {
+      "n": 2,
+      "max_m": 0,
+      "rms_m": 0
+    },
+    "all": {
+      "n": 481,
+      "max_m": 0.0001497548166084422,
+      "rms_m": 0.000059821108529812784
+    }
+  },
+  {
+    "name": "Phobos",
+    "pass": true,
+    "withheld": {
+      "n": 432,
+      "max_m": 9.640984268467717,
+      "rms_m": 5.791525212124725
+    },
+    "knots": {
+      "n": 49,
+      "max_m": 0.00010848209096909342,
+      "rms_m": 0.00005849187571676325
+    },
+    "endpoints": {
+      "n": 2,
+      "max_m": 0.00004214684851089403,
+      "rms_m": 0.00003650024149988857
+    },
+    "all": {
+      "n": 481,
+      "max_m": 9.640984268467717,
+      "rms_m": 5.488608912725324
+    }
+  },
+  {
+    "name": "Deimos",
+    "pass": true,
+    "withheld": {
+      "n": 432,
+      "max_m": 0.08745616928435501,
+      "rms_m": 0.05861721822536171
+    },
+    "knots": {
+      "n": 49,
+      "max_m": 0.00014901161193847656,
+      "rms_m": 0.00007085849973599075
+    },
+    "endpoints": {
+      "n": 2,
+      "max_m": 0.00006143906154658885,
+      "rms_m": 0.0000605288029062447
+    },
+    "all": {
+      "n": 481,
+      "max_m": 0.08745616928435501,
+      "rms_m": 0.05555134464029085
+    }
+  }
+]
+--- console ["error Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8765/favicon.ico"] http>=400 [[404,"http://127.0.0.1:8765/favicon.ico"]]

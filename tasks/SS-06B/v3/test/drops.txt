@@ -1,0 +1,26 @@
+map lost four times: Could not load maps/2k_mars.jpg: the connection failed. Reload the page to try again.
+ring lost four times: Could not load maps/rings.png: the connection failed. Reload the page to try again.
+Gaia lost four times: Could not load dr4/points3.txt: the connection failed. Reload the page to try again.
+WASM lost four times: Could not load sky.wasm?v=orient1: the connection failed. Reload the page to try again.
+horizons lost four times: Could not load horizons.json: the connection failed. Reload the page to try again.
+manifest lost four times: Could not load ephemeris/manifest.json: the connection failed. Reload the page to try again.
+manifest damaged: The ephemeris manifest is damaged or from another version. Reload the page to try again.
+week lost four times: Could not load ephemeris/week-00.bin: the connection failed. Reload the page to try again.
+week damaged: week-00.bin is damaged. Reload the page to try again.
+FAIL explorer.js cut 3: pages 2, asked 4 {"on":false,"text":"","ruler":"5,000 km","date":"2026-12-29"}
+explorer.js always lost: Could not load explorer.js: the connection failed. Reload the page to try again.
+load.js always lost: Could not load load.js: the connection failed. Reload the page to try again.
+renderer.js always lost: Could not load renderer.js: the connection failed. Reload the page to try again.
+sha256.js always lost: Could not load sha256.js: the connection failed. Reload the page to try again.
+FAIL explorer.css cut 1: pages 1, asked 2 {"on":false,"text":"","ruler":"5,000 km","date":"2026-12-29"}
+FAIL explorer.css cut 3: pages 2, asked 4 {"on":false,"text":"","ruler":"5,000 km","date":"2026-12-29"}
+explorer.css always lost: Could not load explorer.css: the connection failed. Reload the page to try again.
+storage blocked: pages 1 Could not load explorer.js: the connection failed. Reload the page to try again.
+storage full (5120 K characters): 56 pages in 15 s, 75 in 20 s; Loading Earth…
+FAIL storage full: the page reloads without end
+stalled maps/2k_mars.jpg after 12 s: {"on":true,"text":"Loading Earth…","ruler":"","date":"2026-12-29"}
+stalled ephemeris/week-00.bin after 12 s: {"on":true,"text":"Loading Earth…","ruler":"","date":"2026-12-29"}
+stalled dr4/points3.txt after 12 s: {"on":false,"text":"","ruler":"5,000 km","date":"2026-12-29"}
+stalled explorer.js after 12 s: {"on":true,"text":"Loading Earth…","ruler":"","date":"2026-12-29"}
+textures: v2 34 uploads, 15 different; v3 15 uploads, 15 different; same pixels 15
+checks 99 RESULT FAIL 4

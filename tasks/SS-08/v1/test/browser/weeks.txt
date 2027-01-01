@@ -1,0 +1,12 @@
+http://127.0.0.1:8765/verify-weeks.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 38.3 s
+PASS, 915 cases
+First week, by a seek PASS
+Week 6, by a seek PASS
+Week 6, by playback across its seam PASS
+Last week, by a seek PASS
+Last week, by playback across its seam PASS
+position from the Sun 145, position from the planet 105, light 145, rotation 130, no rotation 15, distance shown 45, trail 105, marker 105, arc 40, overview arc 40, overview label 40
+Largest error as a part of its limit, and least distance from older values: light 0.0377, position from the Sun, GPU 0.0774, position from the Sun, text 0.676, position from the planet, GPU 0.00764, position from the planet, text 0.619, rotation 0.0545, light clear 20.5, position from the Sun, GPU clear 25.5, position from the Sun, text clear 6.18e+5, position from the planet, GPU clear 150, position from the planet, text clear 3.74e+3, arc clear, px 54.5, trail clear, px 2.78, rotation clear 8.21e+3
+Live distances 18, moving moon labels and picks 36, occlusions 36 PASS
+Moons lit from the side of the Sun 12, within 0.00 degrees on plain surfaces PASS
+--- console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18819/favicon.ico"] http>=400 [[404,"http://127.0.0.1:18819/favicon.ico"]]

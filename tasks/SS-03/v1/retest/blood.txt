@@ -1,0 +1,25 @@
+ok listed=0 picked=9 executed=9 passed=9 failed=0 skipped=0 refused=0
+ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0
+ok: built explorer -> public/sky.wasm
+sky.wasm byte-identical
+[
+  'memory',
+  '__wasm_call_ctors',
+  'blood_alloc',
+  'blood_free',
+  '__blood_last_trap_ptr',
+  'sky_relative',
+  'sky_root',
+  'sky_xyz'
+] [
+  'memory',
+  '__wasm_call_ctors',
+  'blood_alloc',
+  'blood_free',
+  '__blood_last_trap_ptr',
+  'sky_orientation',
+  'sky_relative',
+  'sky_root',
+  'sky_xyz'
+]
+2,000,000 calls, bit differences 0

@@ -1,0 +1,14 @@
+Tycho         fixture offset 0.150 E+0.14 N+0.04 u 0.09 r 1.38 points 15 published -43.31,-11.36
+     tester Tycho rim: 0.18+-0.07; centres differ 0.04
+Copernicus    fixture offset 0.188 E+0.19 N+0.03 u 0.19 r 1.57 points 15 published 9.62,-20.08
+     tester Copernicus outer terrace: 0.16+-0.19; centres differ 0.10
+     tester Copernicus inner terrace: 0.17+-0.15; centres differ 0.14
+     tester Copernicus rim: 0.15+-0.10; centres differ 0.04
+Tsiolkovskiy  fixture offset 0.361 E+0.32 N-0.18 u 0.32 r 3.16 points 20 published -20.38,128.97
+     tester Tsiolkovskiy rim: 0.25+-0.12; centres differ 0.13
+Olympus Mons  fixture offset 0.200 E-0.17 N-0.11 u 0.1 r 4.73 points 29 published 18.65,-133.8
+Lyot          fixture offset 0.064 E-0.06 N+0.02 u 0.16 r 1.82 points 14 published 50.47,29.34
+     tester Lyot outer rim: 0.17+-0.12; centres differ 0.21
+     tester Lyot inner ring: 0.18+-0.17; centres differ 0.16
+Lowell        fixture offset 0.388 E-0.00 N+0.39 u 0.21 r 1.93 points 19 published -51.96,-81.5
+     tester Lowell rim: 0.18+-0.13; centres differ 0.21

@@ -1,0 +1,406 @@
+[
+ {
+  "n": "Moon arrival",
+  "size": "1024x768",
+  "title": "Moon",
+  "cameraDistanceKm": 9090,
+  "ruler": "1,000 km",
+  "pathChars": 747,
+  "onScreenPts": 11,
+  "subs": [
+   {
+    "n": 52,
+    "lenPx": 541003.05,
+    "chordPx": 541002.92,
+    "start": [
+     618.5,
+     351
+    ]
+   }
+  ],
+  "nsubs": 1,
+  "moonRing": "none"
+ },
+ {
+  "n": "Moon after one zoom-out",
+  "size": "1024x768",
+  "title": "Moon",
+  "cameraDistanceKm": 13180,
+  "ruler": "1,000 km",
+  "pathChars": 1014,
+  "onScreenPts": 15,
+  "subs": [
+   {
+    "n": 71,
+    "lenPx": 196715.99,
+    "chordPx": 196715.77,
+    "start": [
+     618.5,
+     351
+    ]
+   }
+  ],
+  "nsubs": 1,
+  "moonRing": "none"
+ },
+ {
+  "n": "Moon arrival",
+  "size": "1920x1080",
+  "title": "Moon",
+  "cameraDistanceKm": 6964,
+  "ruler": "500 km",
+  "pathChars": 0,
+  "onScreenPts": 0,
+  "subs": [],
+  "nsubs": 0,
+  "moonRing": "none"
+ },
+ {
+  "n": "Moon after one zoom-out",
+  "size": "1920x1080",
+  "title": "Moon",
+  "cameraDistanceKm": 10098,
+  "ruler": "500 km",
+  "pathChars": 833,
+  "onScreenPts": 13,
+  "subs": [
+   {
+    "n": 57,
+    "lenPx": 860349.36,
+    "chordPx": 860349.15,
+    "start": [
+     1159.7,
+     493.6
+    ]
+   }
+  ],
+  "nsubs": 1,
+  "moonRing": "none"
+ },
+ {
+  "n": "Moon arrival",
+  "size": "1440x900",
+  "title": "Moon",
+  "cameraDistanceKm": 8338,
+  "ruler": "500 km",
+  "pathChars": 694,
+  "onScreenPts": 11,
+  "subs": [
+   {
+    "n": 48,
+    "lenPx": 318168.11,
+    "chordPx": 318167.98,
+    "start": [
+     869.8,
+     411.3
+    ]
+   }
+  ],
+  "nsubs": 1,
+  "moonRing": "none"
+ },
+ {
+  "n": "Moon after one zoom-out",
+  "size": "1440x900",
+  "title": "Moon",
+  "cameraDistanceKm": 12090,
+  "ruler": "1,000 km",
+  "pathChars": 949,
+  "onScreenPts": 16,
+  "subs": [
+   {
+    "n": 66,
+    "lenPx": 238233.91,
+    "chordPx": 238233.68,
+    "start": [
+     869.8,
+     411.3
+    ]
+   }
+  ],
+  "nsubs": 1,
+  "moonRing": "none"
+ },
+ {
+  "n": "Moon arrival",
+  "size": "1280x800",
+  "title": "Moon",
+  "cameraDistanceKm": 8604,
+  "ruler": "1,000 km",
+  "pathChars": 700,
+  "onScreenPts": 11,
+  "subs": [
+   {
+    "n": 49,
+    "lenPx": 163119.88,
+    "chordPx": 163119.76,
+    "start": [
+     773.1,
+     365.6
+    ]
+   }
+  ],
+  "nsubs": 1,
+  "moonRing": "none"
+ },
+ {
+  "n": "Moon after one zoom-out",
+  "size": "1280x800",
+  "title": "Moon",
+  "cameraDistanceKm": 12476,
+  "ruler": "1,000 km",
+  "pathChars": 970,
+  "onScreenPts": 16,
+  "subs": [
+   {
+    "n": 68,
+    "lenPx": 286277.64,
+    "chordPx": 286277.43,
+    "start": [
+     773.1,
+     365.6
+    ]
+   }
+  ],
+  "nsubs": 1,
+  "moonRing": "none"
+ },
+ {
+  "n": "Earth start",
+  "size": "1440x900",
+  "title": "Earth",
+  "cameraDistanceKm": 30572,
+  "ruler": "2,000 km",
+  "pathChars": 1740,
+  "onScreenPts": 145,
+  "subs": [
+   {
+    "n": 145,
+    "lenPx": 293.69,
+    "chordPx": 293.62,
+    "start": [
+     473.5,
+     525.8
+    ]
+   }
+  ],
+  "nsubs": 1,
+  "moonRing": ""
+ },
+ {
+  "n": "Earth zoom-out",
+  "size": "1440x900",
+  "title": "Earth",
+  "cameraDistanceKm": 135150,
+  "ruler": "10,000 km",
+  "pathChars": 1740,
+  "onScreenPts": 145,
+  "subs": [
+   {
+    "n": 145,
+    "lenPx": 215.37,
+    "chordPx": 215.29,
+    "start": [
+     560.3,
+     500.7
+    ]
+   }
+  ],
+  "nsubs": 1,
+  "moonRing": ""
+ },
+ {
+  "n": "Earth zoom-out",
+  "size": "1440x900",
+  "title": "Earth",
+  "cameraDistanceKm": 597412,
+  "ruler": "50,000 km",
+  "pathChars": 1740,
+  "onScreenPts": 145,
+  "subs": [
+   {
+    "n": 145,
+    "lenPx": 97.85,
+    "chordPx": 97.69,
+    "start": [
+     712.5,
+     456.7
+    ]
+   }
+  ],
+  "nsubs": 1,
+  "moonRing": ""
+ },
+ {
+  "n": "Earth zoom-out",
+  "size": "1440x900",
+  "title": "Earth",
+  "cameraDistanceKm": 2640755,
+  "ruler": "200,000 km",
+  "pathChars": 1740,
+  "onScreenPts": 145,
+  "subs": [
+   {
+    "n": 145,
+    "lenPx": 436.75,
+    "chordPx": 436.71,
+    "start": [
+     869.8,
+     411.3
+    ]
+   }
+  ],
+  "nsubs": 1,
+  "moonRing": "none"
+ },
+ {
+  "n": "Earth zoom-out",
+  "size": "1440x900",
+  "title": "Earth",
+  "cameraDistanceKm": 11673931,
+  "ruler": "1,000,000 km",
+  "pathChars": 1740,
+  "onScreenPts": 145,
+  "subs": [
+   {
+    "n": 145,
+    "lenPx": 144.03,
+    "chordPx": 143.88,
+    "start": [
+     869.8,
+     411.3
+    ]
+   }
+  ],
+  "nsubs": 1,
+  "moonRing": "none"
+ },
+ {
+  "n": "Earth zoom-out",
+  "size": "1440x900",
+  "title": "Earth",
+  "cameraDistanceKm": 51603901,
+  "ruler": "5,000,000 km",
+  "pathChars": 1740,
+  "onScreenPts": 145,
+  "subs": [
+   {
+    "n": 145,
+    "lenPx": 36.93,
+    "chordPx": 36.29,
+    "start": [
+     869.8,
+     411.3
+    ]
+   }
+  ],
+  "nsubs": 1,
+  "moonRing": "none"
+ },
+ {
+  "n": "Earth zoom-out",
+  "size": "1440x900",
+  "title": "Earth",
+  "cameraDistanceKm": 228113534,
+  "ruler": "0.1 AU",
+  "pathChars": 1740,
+  "onScreenPts": 145,
+  "subs": [
+   {
+    "n": 145,
+    "lenPx": 9.52,
+    "chordPx": 8.49,
+    "start": [
+     869.8,
+     411.3
+    ]
+   }
+  ],
+  "nsubs": 1,
+  "moonRing": "none"
+ },
+ {
+  "n": "Earth zoom-out",
+  "size": "1440x900",
+  "title": "Earth",
+  "cameraDistanceKm": 1008391281,
+  "ruler": "0.5 AU",
+  "pathChars": 1740,
+  "onScreenPts": 145,
+  "subs": [
+   {
+    "n": 145,
+    "lenPx": 2.34,
+    "chordPx": 1.96,
+    "start": [
+     869.8,
+     411.3
+    ]
+   }
+  ],
+  "nsubs": 1,
+  "moonRing": "none"
+ },
+ {
+  "n": "overview",
+  "size": "1440x900",
+  "title": "Solar system",
+  "cameraDistanceKm": 14000037682,
+  "ruler": "10 AU",
+  "pathChars": 20974,
+  "onScreenPts": 1736,
+  "subs": [
+   {
+    "n": 145,
+    "lenPx": 0.3,
+    "chordPx": 0.22,
+    "start": [
+     863.6,
+     394.5
+    ]
+   },
+   {
+    "n": 145,
+    "lenPx": 0.3,
+    "chordPx": 0.22,
+    "start": [
+     871.6,
+     400.8
+    ]
+   }
+  ],
+  "nsubs": 8,
+  "moonRing": "none"
+ },
+ {
+  "n": "overview +8 zoom-in",
+  "size": "1440x900",
+  "title": "Solar system",
+  "cameraDistanceKm": 716484636,
+  "ruler": "0.5 AU",
+  "pathChars": 22759,
+  "onScreenPts": 772,
+  "subs": [
+   {
+    "n": 145,
+    "lenPx": 3.22,
+    "chordPx": 2.66,
+    "start": [
+     749.7,
+     86.2
+    ]
+   },
+   {
+    "n": 145,
+    "lenPx": 4.3,
+    "chordPx": 3.75,
+    "start": [
+     906.1,
+     205.2
+    ]
+   }
+  ],
+  "nsubs": 8,
+  "moonRing": "none"
+ }
+]

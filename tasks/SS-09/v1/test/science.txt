@@ -1,0 +1,147 @@
+TDB-UTC 94 days 69.183803 to 69.185637 app 69.184
+seed 20261231 | checks 10626 | failures 0
+
+withheld off-knot rows 39388 drawn 3720 | edges and seams 406
+body      from      rows      max mm      RMS mm drawn         max         RMS    limit      v max  limit from
+Mercury   Sun        845      0.0500      0.0116    75      0.0417      0.0145        1    0.00025  SS-04A research.md
+Venus     Sun        961      0.1192      0.0286    75      0.0895      0.0279        1    0.00008  SS-04A research.md
+Earth     Sun        961      0.1044      0.0419    75      0.0906      0.0441        1    0.00010  SS-02 research.md
+Moon      Earth      961      0.8998      0.4077    75      0.8985      0.4013       10    0.00157  SS-02 research.md
+Moon      Sun        721      0.9497      0.3975    75      0.7967      0.3660       11          -  SS-02 research.md
+Mars      Sun        721      0.1686      0.0624    75      0.1201      0.0620        1    0.00011  EXPLORER.md / SS-01
+Phobos    Mars       269   9584.4818   5812.7079    60   9070.4042   5221.9582    20000   49.22998  EXPLORER.md / SS-01
+Phobos    Sun        701   9640.9419   5788.1506    75   9633.6361   5948.4110    20001          -  EXPLORER.md / SS-01
+Deimos    Mars       269     87.3953     58.6773    60     87.3797     57.5831      200    0.44753  EXPLORER.md / SS-01
+Deimos    Sun        701     87.4357     58.6411    75     87.4108     62.1463      201          -  EXPLORER.md / SS-01
+Jupiter   Sun        845      0.2980      0.1220    75      0.2458      0.1110        3    0.00065  SS-04A research.md
+Io        Jupiter    845    420.2252    304.0595    75    419.7155    299.5798      837    2.15152  SS-05A README.md
+Io        Sun        701    420.2087    276.2449    75    419.7991    259.1929      840          -  SS-05A README.md
+Europa    Jupiter    845     42.8695     28.1210    75     42.0832     26.6557     85.1    0.21956  SS-05A README.md
+Europa    Sun        701     42.9811     25.8059    75     42.9811     26.7787     88.1          -  SS-05A README.md
+Ganymede  Jupiter    845      3.9481      2.8348    75      3.9274      2.6619       10    0.02024  SS-05A README.md
+Ganymede  Sun        701      4.0693      2.5846    75      4.0047      2.6576       13          -  SS-05A README.md
+Callisto  Jupiter    956      4.2136      2.6446    75      4.1709      2.5198       10    0.01079  SS-05A README.md
+Callisto  Sun        740      4.3259      2.5442    75      4.1301      2.4467       13          -  SS-05A README.md
+Saturn    Sun        961      1.1940      0.4611    75      1.1936      0.4722        5    0.00083  SS-04A research.md
+Mimas     Saturn     845   2594.2299   1652.9418    75   2590.9105   1561.5081     5100   13.29974  SS-05A README.md
+Mimas     Sun        701   2593.4412   1505.6534    75   2577.1094   1425.0570     5105          -  SS-05A README.md
+Enceladus Saturn     845    661.6918    475.2434    75    660.1920    443.7294     1320    3.38786  SS-05A README.md
+Enceladus Sun        701    661.8309    432.0456    75    661.5980    424.2423     1325          -  SS-05A README.md
+Tethys    Saturn     845    219.2300    161.7372    75    219.2300    154.7182      439    1.12268  SS-05A README.md
+Tethys    Sun        701    219.9440    147.2718    75    219.6901    142.1098      444          -  SS-05A README.md
+Dione     Saturn     845     64.6812     47.1283    75     64.5963     42.4111      129    0.33114  SS-05A README.md
+Dione     Sun        701     64.8012     42.8338    75     64.7369     41.8642      134          -  SS-05A README.md
+Rhea      Saturn     845     12.0484      8.8668    75     12.0380      8.2610     24.1    0.06171  SS-05A README.md
+Rhea      Sun        701     12.4594      8.0462    75     12.4333      8.3552     29.1          -  SS-05A README.md
+Titan     Saturn     956      3.5847      1.8702    75      3.5070      2.0723       10    0.00918  SS-05A README.md
+Titan     Sun        740      4.5460      1.9142    75      3.6913      1.9881       15          -  SS-05A README.md
+Iapetus   Saturn     961      0.1128      0.0517    75      0.0999      0.0499       10    0.00020  SS-05A README.md
+Iapetus   Sun        721      1.1984      0.4405    75      0.7257      0.4093       15          -  SS-05A README.md
+Uranus    Sun        961      1.9222      0.8135    75      1.4745      0.7234        8    0.00250  SS-04A research.md
+Miranda   Uranus     845    310.7266    226.5744    75    310.6828    208.9501      620    1.59092  SS-05A README.md
+Miranda   Sun        701    311.2893    206.2704    75    311.2893    224.1086      628          -  SS-05A README.md
+Ariel     Uranus     845     44.8444     32.9169    75     44.7990     29.8342     89.7    0.22980  SS-05A README.md
+Ariel     Sun        701     45.6277     29.9625    75     45.4298     30.9537     97.7          -  SS-05A README.md
+Umbriel   Uranus     845      8.7835      6.1738    75      8.7360      5.6759     17.5    0.04507  SS-05A README.md
+Umbriel   Sun        701      9.5047      5.7203    75      9.3448      6.0108     25.5          -  SS-05A README.md
+Titania   Uranus     845      0.7308      0.5265    75      0.7254      0.5241       10    0.00374  SS-05A README.md
+Titania   Sun        701      1.8621      0.9435    75      1.8197      1.0218       18          -  SS-05A README.md
+Oberon    Uranus     956      2.7285      1.7996    75      2.7260      1.8766       10    0.00736  SS-05A README.md
+Oberon    Sun        740      3.7546      1.9559    75      3.6704      1.9288       18          -  SS-05A README.md
+Neptune   Sun        961      2.8635      0.7823    75      2.8635      0.9312       10    0.00202  SS-04A research.md
+Triton    Neptune    845      2.8123      2.0705    75      2.8097      1.8467       10    0.01439  SS-05A README.md
+Triton    Sun        701      4.1020      2.0550    75      3.4207      1.9422       20          -  SS-05A README.md
+Nereid    Neptune    961      0.8175      0.1611    75      0.5650      0.1289       10    0.00130  SS-05A README.md
+Nereid    Sun        721      2.8635      0.8121    75      2.8635      0.8765       20          -  SS-05A README.md
+orientation, arcsec: Horizons axes off-knot max/RMS (n), SPICE max/RMS (n), pole, IAU
+Mercury   IAU_MERCURY    0.000052 0.000024 (141)  0.000051 0.000026 (200) (281.001, 61.414) off 0.004 deg, spin 6.1377 / 6.1385108
+Venus     IAU_VENUS      0.000000 0.000000 (141)  0.000000 0.000000 (200) (272.76, 67.16) off 0.0 deg, spin -1.4814 / -1.4813688
+Earth     ITRF93         0.000485 0.000221 (294)  0.019272 0.002518 (200) (0.536, 89.849) off 0.151 deg, spin 360.9856 / 360.9856
+Moon      MOON_ME        0.000581 0.000291 (141)  0.000601 0.000283 (200) (272.506, 67.746) off 1.552 deg, spin 13.1765 / 13.17635815
+Mars      IAU_MARS       0.000018 0.000012 (141)  0.000018 0.000012 (200) (317.652, 52.87) off 1.579 deg, spin 350.892 / 350.891982
+Jupiter   IAU_JUPITER    0.000010 0.000004 (141)  0.000012 0.000004 (200) (268.058, 64.497) off 0.001 deg, spin 870.536 / 870.536
+Io        IAU_IO         0.000246 0.000180 (141)  0.000246 0.000177 (200) (268.074, 64.473) off 0.029 deg, spin 203.489 / 203.4889538
+Europa    IAU_EUROPA     0.000366 0.000269 (141)  0.000366 0.000268 (200) (267.308, 64.827) off None deg, spin None / None
+Ganymede  IAU_GANYMEDE   0.000021 0.000015 (141)  0.000021 0.000015 (200) (268.059, 64.361) off None deg, spin None / None
+Callisto  IAU_CALLISTO   0.000003 0.000002 (141)  0.000003 0.000002 (200) (268.179, 64.758) off None deg, spin None / None
+Saturn    IAU_SATURN     0.000009 0.000004 (141)  0.000010 0.000004 (200) (40.579, 83.536) off 0.002 deg, spin 810.7939 / 810.7939024
+Mimas     IAU_MIMAS      0.004779 0.003504 (129)  0.004780 0.003366 (200) (50.098, 82.421) off None deg, spin None / None
+Enceladus IAU_ENCELADUS  0.000003 0.000001 (141)  0.000003 0.000001 (200) (40.65, 83.519) off None deg, spin None / None
+Tethys    IAU_TETHYS     0.002325 0.001682 (139)  0.002317 0.001708 (200) (45.531, 84.46) off None deg, spin None / None
+Dione     IAU_DIONE      0.000001 0.000001 (141)  0.000001 0.000001 (200) (40.65, 83.519) off None deg, spin None / None
+Rhea      IAU_RHEA       0.000185 0.000136 (141)  0.000185 0.000138 (200) (43.299, 83.434) off None deg, spin None / None
+Titan     IAU_TITAN      0.000000 0.000000 (141)  0.000000 0.000000 (200) (39.483, 83.428) off 0.0 deg, spin 22.577 / 22.5769768
+Iapetus   IAU_IAPETUS    0.000003 0.000002 (141)  0.000003 0.000002 (200) (317.094, 74.721) off None deg, spin None / None
+Uranus    IAU_URANUS     0.000006 0.000003 (141)  0.000005 0.000002 (200) (257.311, -15.175) off 0.0 deg, spin -501.1601 / -501.1600928
+Miranda   IAU_MIRANDA    0.003571 0.002652 (139)  0.003571 0.002574 (200) (253.051, -14.626) off None deg, spin None / None
+Ariel     IAU_ARIEL      0.000014 0.000010 (141)  0.000014 0.000010 (200) (257.157, -15.004) off None deg, spin None / None
+Umbriel   IAU_UMBRIEL    0.000011 0.000008 (141)  0.000011 0.000008 (200) (257.226, -15.053) off None deg, spin None / None
+Titania   IAU_TITANIA    0.000006 0.000004 (141)  0.000006 0.000004 (200) (257.245, -14.884) off 0.28 deg, spin -41.3514 / -41.3514316
+Oberon    IAU_OBERON     0.000014 0.000010 (141)  0.000014 0.000010 (200) (257.564, -15.187) off None deg, spin None / None
+Neptune   IAU_NEPTUNE    0.000095 0.000070 (141)  0.000095 0.000068 (200) (299.505, 42.961) off 0.51 deg, spin 541.1398 / 541.1397757
+Triton    IAU_TRITON     0.000471 0.000346 (141)  0.000471 0.000354 (200) (304.389, 20.672) off 0.185 deg, spin -61.2574 / -61.2572637
+headers {('ICRF', 'KM-S', 'GEOMETRIC cartesian states', 'TDB'): 153}
+{
+ "sample": {
+  "-0.000001 number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "-1 number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "-86400 number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "7862400.000001 number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "7862401 number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "7948800 number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "NaN number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "Infinity number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "-Infinity number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "0 string": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "null object": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "undefined undefined": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB"
+ },
+ "load": {
+  "-0.000001 number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "-1 number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "-86400 number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "7862400.000001 number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "7862401 number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "7948800 number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "NaN number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "Infinity number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "-Infinity number": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "0 string": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "null object": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "undefined undefined": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB"
+ },
+ "week": {
+  "7862401": "RangeError: Time outside ephemeris",
+  "7948800": "RangeError: Time outside ephemeris",
+  "-0.000001": "RangeError: Time outside ephemeris",
+  "-1": "RangeError: Time outside ephemeris",
+  "-86400": "RangeError: Time outside ephemeris",
+  "7862400.000001": "RangeError: Time outside ephemeris",
+  "NaN": "RangeError: Time outside ephemeris",
+  "Infinity": "RangeError: Time outside ephemeris",
+  "-Infinity": "RangeError: Time outside ephemeris"
+ },
+ "clock": {
+  "before": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "after": "RangeError: No data at this time. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "moved": 0,
+  "end": [
+   true,
+   false
+  ]
+ },
+ "text": {
+  "COVERAGE": "29 Dec 2026 to 30 Mar 2027 00:00 TDB",
+  "start": "28 Dec 2026 23:58:50",
+  "end": "29 Mar 2027 23:58:50",
+  "offset": 69.184
+ },
+ "bodies at 0": [
+  29,
+  26
+ ],
+ "bodies at 7862400": [
+  29,
+  26
+ ]
+}

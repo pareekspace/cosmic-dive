@@ -1,0 +1,9 @@
+== blood test science/
+ok listed=0 picked=3 executed=3 passed=3 failed=0 skipped=0 refused=0
+exit 0
+== blood test explorer/
+ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0
+exit 0
+== blood test atlas/
+ok listed=0 picked=2 executed=2 passed=2 failed=0 skipped=0 refused=0
+exit 0

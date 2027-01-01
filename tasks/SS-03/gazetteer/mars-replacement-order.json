@@ -1,0 +1,295 @@
+{
+ "source": "https://planetarynames.wr.usgs.gov/SearchResults?Target=20_Mars&Feature%20Type=9_Crater,%20craters",
+ "retrieved": "2026-12-30",
+ "rule": "Approved Mars craters, 150-250 km, |lat|<=60, not already measured, ordered by longitude distance from Arsia Mons (239.91 E)",
+ "candidates": [
+  {
+   "id": 4861,
+   "name": "Ptolemaeus",
+   "lat": -45.88,
+   "lonE": 202.4,
+   "diam_km": 165.18,
+   "sep_from_239_91": 37.51
+  },
+  {
+   "id": 3494,
+   "name": "Lowell",
+   "lat": -51.96,
+   "lonE": 278.5,
+   "diam_km": 202.22,
+   "sep_from_239_91": 38.59
+  },
+  {
+   "id": 3711,
+   "name": "Mariner",
+   "lat": -34.68,
+   "lonE": 195.76,
+   "diam_km": 156.58,
+   "sep_from_239_91": 44.15
+  },
+  {
+   "id": 1463,
+   "name": "Dejnev",
+   "lat": -25.14,
+   "lonE": 195.36,
+   "diam_km": 152.09,
+   "sep_from_239_91": 44.55
+  },
+  {
+   "id": 2289,
+   "name": "Gusev",
+   "lat": -14.53,
+   "lonE": 175.52,
+   "diam_km": 158.12,
+   "sep_from_239_91": 64.39
+  },
+  {
+   "id": 4082,
+   "name": "Mutch",
+   "lat": 0.6,
+   "lonE": 304.79,
+   "diam_km": 198.81,
+   "sep_from_239_91": 64.88
+  },
+  {
+   "id": 6394,
+   "name": "Vinogradov",
+   "lat": -19.83,
+   "lonE": 322.26,
+   "diam_km": 209.66,
+   "sep_from_239_91": 82.35
+  },
+  {
+   "id": 2540,
+   "name": "Holden",
+   "lat": -26.04,
+   "lonE": 325.98,
+   "diam_km": 152.66,
+   "sep_from_239_91": 86.07
+  },
+  {
+   "id": 2234,
+   "name": "Graff",
+   "lat": -21.18,
+   "lonE": 153.81,
+   "diam_km": 154.49,
+   "sep_from_239_91": 86.1
+  },
+  {
+   "id": 2080,
+   "name": "Galle",
+   "lat": -50.63,
+   "lonE": 329.0,
+   "diam_km": 223.53,
+   "sep_from_239_91": 89.09
+  },
+  {
+   "id": 3953,
+   "name": "Molesworth",
+   "lat": -27.5,
+   "lonE": 149.27,
+   "diam_km": 168.87,
+   "sep_from_239_91": 90.64
+  },
+  {
+   "id": 2991,
+   "name": "Kepler",
+   "lat": -46.69,
+   "lonE": 140.98,
+   "diam_km": 228.24,
+   "sep_from_239_91": 98.93
+  },
+  {
+   "id": 1418,
+   "name": "Darwin",
+   "lat": -56.97,
+   "lonE": 340.85,
+   "diam_km": 176.38,
+   "sep_from_239_91": 100.94
+  },
+  {
+   "id": 2071,
+   "name": "Gale",
+   "lat": -5.37,
+   "lonE": 137.81,
+   "diam_km": 154.08,
+   "sep_from_239_91": 102.1
+  },
+  {
+   "id": 3454,
+   "name": "Lohse",
+   "lat": -43.24,
+   "lonE": 343.31,
+   "diam_km": 151.01,
+   "sep_from_239_91": 103.4
+  },
+  {
+   "id": 15002,
+   "name": "Robert Sharp",
+   "lat": -4.17,
+   "lonE": 133.42,
+   "diam_km": 152.08,
+   "sep_from_239_91": 106.49
+  },
+  {
+   "id": 2244,
+   "name": "Green",
+   "lat": -52.3,
+   "lonE": 351.46,
+   "diam_km": 182.07,
+   "sep_from_239_91": 111.55
+  },
+  {
+   "id": 655,
+   "name": "Becquerel",
+   "lat": 21.89,
+   "lonE": 352.06,
+   "diam_km": 165.23,
+   "sep_from_239_91": 112.15
+  },
+  {
+   "id": 15983,
+   "name": "Margulis",
+   "lat": -23.16,
+   "lonE": 8.49,
+   "diam_km": 180.0,
+   "sep_from_239_91": 128.58
+  },
+  {
+   "id": 6478,
+   "name": "Wallace",
+   "lat": -52.48,
+   "lonE": 110.9,
+   "diam_km": 170.78,
+   "sep_from_239_91": 129.01
+  },
+  {
+   "id": 566,
+   "name": "Bakhuysen",
+   "lat": -22.97,
+   "lonE": 15.73,
+   "diam_km": 152.9,
+   "sep_from_239_91": 135.82
+  },
+  {
+   "id": 5402,
+   "name": "Secchi",
+   "lat": -57.84,
+   "lonE": 102.15,
+   "diam_km": 223.41,
+   "sep_from_239_91": 137.76
+  },
+  {
+   "id": 2890,
+   "name": "Kaiser",
+   "lat": -46.19,
+   "lonE": 19.11,
+   "diam_km": 201.67,
+   "sep_from_239_91": 139.2
+  },
+  {
+   "id": 1978,
+   "name": "Flaugergues",
+   "lat": -16.8,
+   "lonE": 19.22,
+   "diam_km": 236.06,
+   "sep_from_239_91": 139.31
+  },
+  {
+   "id": 2452,
+   "name": "Henry",
+   "lat": 10.79,
+   "lonE": 23.45,
+   "diam_km": 167.57,
+   "sep_from_239_91": 143.54
+  },
+  {
+   "id": 5345,
+   "name": "Savich",
+   "lat": -27.49,
+   "lonE": 96.12,
+   "diam_km": 179.06,
+   "sep_from_239_91": 143.79
+  },
+  {
+   "id": 4829,
+   "name": "Proctor",
+   "lat": -47.63,
+   "lonE": 29.72,
+   "diam_km": 172.56,
+   "sep_from_239_91": 149.81
+  },
+  {
+   "id": 338,
+   "name": "Arago",
+   "lat": 10.22,
+   "lonE": 29.93,
+   "diam_km": 152.35,
+   "sep_from_239_91": 150.02
+  },
+  {
+   "id": 1490,
+   "name": "Denning",
+   "lat": -17.43,
+   "lonE": 33.52,
+   "diam_km": 159.72,
+   "sep_from_239_91": 153.61
+  },
+  {
+   "id": 2801,
+   "name": "Janssen",
+   "lat": 2.69,
+   "lonE": 37.61,
+   "diam_km": 153.63,
+   "sep_from_239_91": 157.7
+  },
+  {
+   "id": 1431,
+   "name": "Dawes",
+   "lat": -9.11,
+   "lonE": 38.06,
+   "diam_km": 185.32,
+   "sep_from_239_91": 158.15
+  },
+  {
+   "id": 5924,
+   "name": "Terby",
+   "lat": -27.96,
+   "lonE": 74.14,
+   "diam_km": 171.5,
+   "sep_from_239_91": 165.77
+  },
+  {
+   "id": 1973,
+   "name": "Flammarion",
+   "lat": 25.22,
+   "lonE": 48.28,
+   "diam_km": 173.7,
+   "sep_from_239_91": 168.37
+  },
+  {
+   "id": 5362,
+   "name": "Schaeberle",
+   "lat": -24.37,
+   "lonE": 50.23,
+   "diam_km": 158.67,
+   "sep_from_239_91": 170.32
+  },
+  {
+   "id": 5390,
+   "name": "Sch\u00f6ner",
+   "lat": 19.93,
+   "lonE": 50.7,
+   "diam_km": 198.97,
+   "sep_from_239_91": 170.79
+  },
+  {
+   "id": 575,
+   "name": "Baldet",
+   "lat": 22.76,
+   "lonE": 65.48,
+   "diam_km": 181.31,
+   "sep_from_239_91": 174.43
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+### baseline
+92
+FAIL 2026-12-29 to 2026-12-31: clock moved while typing, 2 states
+FAIL 2026-12-29 to 2027-01-01: clock moved while typing, 2 states
+FAIL 2026-12-29 to 2027-01-31: clock moved while typing, 3 states
+FAIL start 2026-12-29: wanted 28 DEC 2026 23:58:50 UTC, got {"field":"2026-12-09","tdb":"00:00:00","utc":"8 JAN 2027 23:58:50 UTC","slider":0,"play":"Play ×600","speed":"600","status":"No data for 9 Dec 2026. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB"}
+checks 348 RESULT FAIL 92
+### gap-pause-toggles
+8
+FAIL x600, valid date, then Pause: 22 MAR 2027 14:51:55 UTC then 22 MAR 2027 15:06:55 UTC, button Pause
+FAIL x600, refused date, then Pause: 11 JAN 2027 15:29:38 UTC then 11 JAN 2027 15:44:38 UTC, button Pause
+FAIL x3600, valid date, then Pause: 22 MAR 2027 18:02:10 UTC then 22 MAR 2027 19:32:10 UTC, button Pause
+FAIL x3600, refused date, then Pause: 11 JAN 2027 21:48:42 UTC then 11 JAN 2027 23:18:42 UTC, button Pause
+checks 377 RESULT FAIL 8
+### gap-note-start
+2
+FAIL note Marker rings, not to scale
+FAIL note Marker rings, not to scale
+checks 377 RESULT FAIL 2
+### gap-field-overwritten
+9
+FAIL x600 typing in playback: {"field":"2027-01-11","tdb":"14:42:44","utc":"11 JAN 2027 14:41:35 UTC","slider":52964,"play":"Pause","speed":"600","status":""}
+FAIL x600: paused on 2027-01-11, day 13
+FAIL x600 typing in playback: {"field":"2027-01-11","tdb":"14:50:14","utc":"11 JAN 2027 14:49:05 UTC","slider":53414,"play":"Pause","speed":"600","status":""}
+FAIL x3600 typing in playback: {"field":"2027-01-11","tdb":"15:34:24","utc":"11 JAN 2027 15:33:15 UTC","slider":56064,"play":"Pause","speed":"3600","status":""}
+checks 377 RESULT FAIL 9
+ALLDONE

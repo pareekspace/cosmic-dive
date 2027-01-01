@@ -1,0 +1,7 @@
+Tycho            limit 0.5: median E-0.10 N+0.20 |0.22| spread(1s) E0.44 N0.30; 29/45 variants inside limit; at search edge 0; ring score 0.41
+Copernicus       limit 0.5: median E+0.80 N+0.20 |0.82| spread(1s) E0.15 N0.30; 3/45 variants inside limit; at search edge 6; ring score 0.51
+Tsiolkovskiy     limit 0.5: median E-0.30 N-0.10 |0.32| spread(1s) E0.15 N0.15; 42/45 variants inside limit; at search edge 0; ring score 0.71
+Olympus edifice  limit 1: median E-0.60 N+0.50 |0.78| spread(1s) E0.59 N0.44; 19/45 variants inside limit; at search edge 4; ring score 0.67
+Olympus caldera  limit 1: median E-1.00 N+0.50 |1.12| spread(1s) E0.15 N0.15; 7/45 variants inside limit; at search edge 11; ring score 0.58
+Arsia caldera    limit 1: median E-0.40 N+0.00 |0.40| spread(1s) E0.44 N0.30; 24/45 variants inside limit; at search edge 6; ring score 0.55
+Lyot             limit 1: median E+0.20 N-0.90 |0.92| spread(1s) E0.15 N0.15; 35/45 variants inside limit; at search edge 0; ring score 0.65

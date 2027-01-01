@@ -1,0 +1,12 @@
+http://127.0.0.1:8765/verify-planets-playback.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 2.3 s
+Running…
+Earth search, focus, pick, distance, playback and arc PASS
+Mars search, focus, pick, distance, playback and arc PASS
+Mercury search, focus, pick, distance, playback and arc PASS
+Venus search, focus, pick, distance, playback and arc PASS
+Jupiter search, focus, pick, distance, playback and arc PASS
+FAIL Saturn heliocentric arc 0
+Error: Saturn heliocentric arc 0
+    at check (http://127.0.0.1:18810/verify-tools.js?v=week1:7:48)
+    at run (http://127.0.0.1:18810/verify-planets-playback.js:93:4)
+--- console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18810/favicon.ico","error Error: Saturn heliocentric arc 0\n    at check (http://127.0.0.1:18810/verify-tools.js?v=week1:7:48)\n    at run (http://127.0.0.1:18810/verify-planets-playback.js:93:4)"] http>=400 [[404,"http://127.0.0.1:18810/favicon.ico"]]

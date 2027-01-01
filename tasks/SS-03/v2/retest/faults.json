@@ -1,0 +1,42 @@
+[
+ {
+  "n": "missing404",
+  "started": false,
+  "message": "Unavailable: orientation.json?v=orient2"
+ },
+ {
+  "n": "network",
+  "started": false,
+  "message": "Failed to fetch"
+ },
+ {
+  "n": "empty",
+  "started": false,
+  "message": "Unexpected end of JSON input"
+ },
+ {
+  "n": "truncated",
+  "started": false,
+  "message": "Expected ',' or ']' after array element in JSON at position 9000 (line 1 column 9001)"
+ },
+ {
+  "n": "swapEarthMars",
+  "started": false,
+  "message": "Incompatible orientation grid or reference frame"
+ },
+ {
+  "n": "reverseEarth",
+  "started": false,
+  "message": "Incompatible orientation grid or reference frame"
+ },
+ {
+  "n": "wrongFrame",
+  "started": false,
+  "message": "Incompatible orientation grid or reference frame"
+ },
+ {
+  "n": "control",
+  "started": true,
+  "message": "(hidden)"
+ }
+]

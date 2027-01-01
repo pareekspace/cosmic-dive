@@ -1,0 +1,8 @@
+new-behind-799-w12 | weeks 2x | FAIL Miranda occlusion at 7599000
+new-label-899-w12 | weeks 2x | FAIL Triton label at 7599000
+new-pick-899-w12 | weeks 2x | FAIL Triton moving pick at 7599000
+new-behind-899-w12 | weeks 2x | FAIL Triton occlusion at 7599000
+gap-arrival-late | clock 2x | FAIL Waiting, shorter frames: 2027-01-25 86394 23:59:54, expected 2419170
+gap-arrival-late | ephemeris 2x | FAIL Playback moved while waiting
+gap-trail-next | playback 2x | FAIL Error: Phobos ring/trail alignment on the second day 0
+gap-dark-side | weeks 2x | FAIL Moon at 3951000 s: brightness 26.7 toward the Sun, 415.9 away

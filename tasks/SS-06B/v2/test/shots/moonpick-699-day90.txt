@@ -1,0 +1,2 @@
+Saturn 2027-03-29 labels 60 (Mimas, Enceladus, Tethys, Dione, Titan, Rhea, Iapetus), worst 0.005 px; markers worst 0.000 px; picks 10, 3 of them on the label (Mimas, Enceladus, Tethys, Dione, Rhea, Titan, Iapetus); picks while playing 6
+RESULT PASS

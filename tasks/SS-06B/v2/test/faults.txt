@@ -1,0 +1,46 @@
+f1-radius | satellites-playback 2x | FAIL Io radius Volume radius1,839.7 km
+f1-radius-drawn | satellites-playback 2x | FAIL Io drawn size: 258.37749046226963 km at 25837.905336055752
+f2-light-frozen | satellites-playback 2x | FAIL Io is lit from 0.7455788254737854,-0.6057682633399963,-0.27777162194252014, the Sun is at 0.7458549630722815,-0.6054830003379792,-0.2776521391276576
+f2-light-parent | satellites-playback 2x | FAIL Io is lit from 0.7455174326896667,-0.605821967124939,-0.2778192162513733, the Sun is at 0.7458549630722815,-0.6054830003379792,-0.2776521391276576
+f2-light-flipped | satellites-playback 2x | FAIL Io is lit from -0.7458549737930298,0.6054829955101013,0.27765214443206787, the Sun is at 0.7458549630722815,-0.6054830003379792,-0.2776521391276576
+f3-behind-599 | satellites-playback 2x | FAIL Io marker/trail 0
+f3-behind-699 | satellites-playback 2x | FAIL Dione marker/planet 41
+f3-behind-799 | satellites-playback 2x | FAIL Miranda marker/planet 66
+f3-behind-899 | satellites-playback 2x | FAIL Triton marker/planet 63
+marker-13.8 | satellites-playback 2x | FAIL Europa,Ganymede,Callisto marker/trail 0
+marker-13.8 | playback 2x | FAIL Error: Phobos missing ring
+f4-pole-fixed | ephemeris 2x | FAIL Incompatible orientation of Mimas
+f4-pole-loose | ephemeris 2x | FAIL Mimas accepts a neighboring week: 0 of 24 refused
+f5-trail-day0 | clock 2x | FAIL Callisto marker and trail at 266400
+f5-trail-stale | clock 2x | FAIL Now: 2026-12-29 86399 60:01:10, expected 216070
+f5-trail-next | ephemeris 2x | FAIL Trail of 199 on day 1 at 0
+f5-trail-next | playback 2x | PASS
+f5-slider-day | clock 2x | FAIL Slider: 2027-03-29 43270 12:01:10, expected 7862400
+f5-details-date | clock 2x | FAIL Callisto details at 266400: Callisto
+late-label | clock 2x | FAIL Earth label at 7516870: Mean radius6,371 km From Sun0.997 AU
+label-one-way | clock 2x | FAIL Earth label at 0: Mean radius6,371 km Earth orientation: long-range estimate, lower accuracy (about 2 arcseconds, 60 m) From Sun0.983 AU
+hash-week-off | ephemeris 2x | FAIL Accepted one flipped bit
+hash-manifest-off | ephemeris 2x | FAIL Accepted manifest with a flipped bit
+hash-js-skipped | ephemeris 2x | FAIL SHA-256 of 
+never-drops | ephemeris 2x | FAIL Held 0,1,11,12 at 7862400
+old-seek-wins | ephemeris 2x | FAIL Pause while waiting
+failure-kept | ephemeris 2x | FAIL missing was kept
+failure-hides | ephemeris 2x | FAIL Failure at the seam: 
+owner-late | ephemeris 2x | FAIL Neighbors of week 2
+extrapolates | ephemeris 2x | FAIL Accepted time 7862400.001
+utc-sign | ephemeris 2x | FAIL 0 s is 29 Dec 2026 00:01:09
+utc-tt | ephemeris 2x | FAIL TDB-UTC 2026-Dec-28 00:00,69.183803,2026-Dec-29 00:00,69.183832,2027-Jan-01 00:00,69.183917,2027-Feb-01 00:00,69.184775,2027-Mar-01 00:00,69.185363,2027-Mar-29 00:00,69.185632,2027-Mar-30 00:00,69.185635
+now-always | clock 2x | FAIL Now at 2026-12-01T00:00:00.000Z
+now-day | clock 2x | FAIL Now: 2027-01-01 43270 12:01:10, expected 216070
+moon-sum | ephemeris 2x | FAIL Moon from the Sun 406.58881980716814 mm, limit 11
+hermite | ephemeris 2x | FAIL Mercury all 5199073.5410559755 mm, RMS 2787649.915129533, limit 1
+arrival-late | ephemeris 2x | PASS
+arrival-late | clock 2x | PASS
+data-reversed-io | ephemeris 2x | FAIL Io all 843486355412.15 mm, RMS 599209713875.0516, limit 837
+data-reversed-io | satellites 2x | FAIL Io knots are not the source values
+data-reversed-moon | ephemeris 2x | FAIL Moon all 571041579501.1891 mm, RMS 334373166610.23773, limit 10
+data-reversed-moon | earth 2x | FAIL Error: Moon knots changed
+data-reversed-triton | satellites 2x | FAIL Triton knots are not the source values
+data-moon-rate | ephemeris 2x | FAIL Moon 3135.9572154432917 arcsec
+data-moon-rate | orientation 2x | FAIL Error: Moon knots 450.6315120000142 arcsec
+data-reversed-io | satellites-playback 2x | FAIL Io marker/planet 39

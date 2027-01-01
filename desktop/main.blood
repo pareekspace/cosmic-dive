@@ -1,0 +1,95 @@
+namespace desktop
+
+@derive(Copy, Eq, Show)
+pub enum Msg { Action(u64) }
+@derive(Copy)
+pub struct State { cam: field.Camera, image: ui.ImageId }
+
+priv fn draw(s: State, mut v: ui.View<Msg>) {
+    v.col("root", ui.Box { gap: 8.0 }) { mut v =>
+        v.text("stats", "${s.cam.count} stars | ${s.cam.fps} FPS | ID ${s.cam.selected}", ui.StyleId.none())
+        v.image("sky", ui.Size { w: 640.0, h: 420.0 }, s.image)
+        v.row("controls", ui.Box { gap: 4.0 }) { mut v =>
+            v.button("a", "1K", .Action(1))
+            v.button("b", "10K", .Action(2))
+            v.button("c", "100K", .Action(3))
+            v.button("d", "Left", .Action(4))
+            v.button("e", "Right", .Action(5))
+            v.button("f", "Zoom", .Action(6))
+            v.button("g", "Reset zoom", .Action(7))
+            v.button("h", "Pick center", .Action(8))
+        }
+    }
+}
+
+priv fn on(mut s: State, move msg: Msg, move cmds: ui.Cmds<Msg>) -> ui.Cmds<Msg> {
+    match msg { .Action(a) => s.cam.control(a) }
+    move cmds
+}
+
+priv fn run(auto: bool) -> u8 needs { ui.WindowHost, std.sys.Stdio } {
+    let sh = ui.Window.open(720.0, 520.0, "Star field", ui.tokens.Theme.Dark, ui.SurfaceMode.Standard {})
+    if !sh.is_open() { return 2u8 }
+    let slot = ui.ExternalSlot { raw: 1u32 }
+    let app = State { cam: field.Camera {}, image: ui.ImageId.external(slot) }
+    let w = ui.Scene.open<Msg>(64, 720.0, 520.0)
+    let ev = std.buf.filled<ui.engine.HostEvent>(16, ui.engine.HostEvent { kind: 0u32, mods: 0u32, a: 0, b: 0, t_ns: 0u64 })
+    let text = ui.OutlineText { advance: 8.5 }
+    let pixels: Vec<u8> = []
+    for _ in 0u64..268800u64 {
+        pixels.push(25u8); pixels.push(12u8); pixels.push(5u8); pixels.push(255u8)
+    }
+    let samples = 0u64
+    while true {
+        let into = std.buf.slice_mut<ui.engine.HostEvent>(mut ev, 0u64, 16u64)
+        if !sh.poll_inputs_with(0u64, mut into, mut w, mut app, text, draw, on) { break }
+        if auto && samples < 15 { app.cam.zoom = 1.0; app.cam.angle = 0.0 }
+        let t = std.perf.now_ns()
+        let f = field.project(app.cam)
+        let projected = std.perf.now_ns()
+        for i in 0u64..268800u64 {
+            let j = i * 4u64
+            pixels[j] = 25u8; pixels[j+1] = 12u8; pixels[j+2] = 5u8
+        }
+        for i in 0u64..(f.rects.len() / 4u64) {
+            let j = 4u64 * (f.rects[i*4].to_u64() + 640u64 * f.rects[i*4+1].to_u64())
+            pixels[j] = 255u8; pixels[j+1] = 244u8; pixels[j+2] = 222u8
+        }
+        if f.sx >= 2.0 && f.sy >= 2.0 && f.sx < 638.0 && f.sy < 418.0 {
+            for y in 0u64..5u64 {
+                for x in 0u64..5u64 {
+                    let j = 4u64 * (f.sx.to_u64()+x-2 + 640u64*(f.sy.to_u64()+y-2))
+                    pixels[j] = 66u8; pixels[j+1] = 148u8; pixels[j+2] = 255u8
+                }
+            }
+        }
+        if !sh.upload_external(slot, pixels.view_of(), 640u64, 420u64, ui.PixelOrder.Bgra8) {
+            sh.close()
+            return 6u8
+        }
+        w.invalidate()
+        let kind = w.step_with(app, mut sh, text, draw)
+        if !(kind is ui.engine.FrameKind.Idle) {
+            let _ = sh.present(mut w, kind, true)
+            if app.cam.tick(std.perf.now_ns() / 1000000u64) {
+                std.sys.Stdio.eprintln("${app.cam.count} stars ${app.cam.fps} FPS projection_ns=${projected-t} zoom=${app.cam.zoom} angle=${app.cam.angle} submitted=${f.rects.len()/4}")
+                if auto {
+                    samples += 1
+                    if samples == 5 { app.cam.control(2) }
+                    if samples == 10 { app.cam.control(3) }
+                    if samples == 15 {
+                        app.cam.control(8)
+                        app.cam.control(5)
+                        app.cam.control(6)
+                        std.sys.Stdio.eprintln("picked=${app.cam.selected}")
+                    }
+                    if samples == 16 { break }
+                }
+            }
+        }
+    }
+    sh.close()
+    0u8
+}
+
+pub fn main() -> u8 { provide { ui.WindowHost, std.sys.SystemStdio, std.sys.SystemEnv } { run((std.sys.Env.var("STAR_BENCH") ?? "") == "1") } }

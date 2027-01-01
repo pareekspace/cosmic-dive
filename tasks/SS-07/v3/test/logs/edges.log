@@ -1,0 +1,10 @@
+Loading ["2027-02-08",86395,"Loading 9 Feb 2027…","Play ×600"] 21
+No data ["2027-02-08",86395,"No data for 9 Feb 2027 to 15 Feb 2027: Unavailable: ephemeris/week-06.bin. The clock stays at the last valid time. Try again with Play or by choosing the date.","Play ×86400"] 21
+Loading ["2027-02-08",86395,"Loading 9 Feb 2027…","Pause"] 21
+after seam ["2027-02-09",11512,"","Play ×86400"]
+Loading ["2027-02-09",11512,"Loading 22 Mar 2027…","Play ×86400"] 21
+restore No data ["Dione",true,"No data for 2 Feb 2027 to 8 Feb 2027: Unavailable: ephemeris/week-05.bin. The clock stays at the last valid time. Try again with Play or by choosing the date.",true]
+restore Loading ["Dione",true,"Loading 25 Feb 2027…",true]
+No data ["2026-12-31",54070,"No data for 2 Feb 2027 to 8 Feb 2027: Unavailable: ephemeris/week-05.bin. The clock stays at the last valid time. Try again with Play or by choosing the date.","Play ×86400"] 21
+after style loss and clock recovery ["2026-12-29",54070,"Could not load explorer.css: the connection failed. Reload the page to try again.","Play ×86400"]
+checks 116 RESULT PASS

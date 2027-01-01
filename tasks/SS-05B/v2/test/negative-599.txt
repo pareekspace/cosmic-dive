@@ -1,0 +1,7 @@
+baseline identity: 128860 vectors and matrices at 6443 times, positions 499,401,402,399,301,199,299,599,699,799,899, orientations 399,301,499,199,299,599,699,799,899; differing 0
+unrotated in candidate: 401:false 402:false 10:false ; new ids: 501,502,503,504,601,602,603,604,605,606,608
+negative cases 324 not refused []
+informational: Io single knot X off by 1 km accepted
+informational: Io single knot X off by 10 km refused
+informational: Io single knot X off by 100 km refused
+informational: Io states advanced 600 s, consistent accepted

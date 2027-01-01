@@ -1,0 +1,9 @@
+Tycho         center [960.49, 758.13]  offset 0.15  uncertainty 0.09
+Copernicus    center [910.84, 457.11]  offset 0.19  uncertainty 0.19
+Tsiolkovskiy  center [1759.61, 628.94]  offset 0.36  uncertainty 0.32
+Olympus Mons  center [261.83, 406.54]  offset 0.20  uncertainty 0.10
+Lyot          center [1190.37, 224.77]  offset 0.06  uncertainty 0.16
+Lowell        center [560.31, 805.39]  offset 0.39  uncertainty 0.21
+Debussy       center [1096.61, 705.71]  offset 0.21  uncertainty 0.10
+Hokusai       center [1118.14, 182.66]  offset 0.08  uncertainty 0.10
+landmarks byte-identical

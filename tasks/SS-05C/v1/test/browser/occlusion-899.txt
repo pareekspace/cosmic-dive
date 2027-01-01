@@ -1,0 +1,4 @@
+camera turned 28 steps right, -9 down
+camera distance 2308676 km; trail residual px 0.053
+occlusion: 20 moon epochs behind Neptune {"Triton":20}, 0 in front of the disk, 4 at an edge or behind another moon skipped, 4 picks through the disk gave Neptune unless listed; disagreements []
+RESULT PASS

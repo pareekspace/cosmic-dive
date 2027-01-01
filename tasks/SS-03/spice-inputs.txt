@@ -1,0 +1,8 @@
+# SS-03 test-only SPICE inputs, fetched 2026-12-30, in ignored .sky-tools/spice/. Never shipped.
+# Kernels: https://naif.jpl.nasa.gov/pub/naif/generic_kernels/ (pck/, fk/satellites/). Wheels: PyPI.
+3a637b3665add1a79f1422dd4b19abf8416778713611a70a3be45034826c7b6d  kernels/earth_000101_270327_261229.bpc
+a47c71e9c9f33796bdafb2c9d69a7ee447b6016ecad80f71cd6f3e479f9cf768  kernels/moon_de440_250416.tf
+60cd55aa401ea2ea97360636f567554bfe4e37bb829f901b4460a455dfaf783f  kernels/moon_pa_de440_200625.bpc
+3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1  kernels/pck00011.tpc
+fbc338f1c27a76fa66412bd5fb8673ed1e55294463dda15a49deaf59aeec2fa0  wheels/numpy-2.6.0-cp313-cp313-macosx_14_0_arm64.whl
+ed1469fbfaa45d7d5b4182bcc1b382c9ee6f3e3e54b08b76b6c75c529387feb8  wheels/spiceypy-8.4.0-cp313-cp313-macosx_11_0_arm64.whl

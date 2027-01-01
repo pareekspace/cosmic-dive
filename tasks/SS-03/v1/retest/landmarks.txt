@@ -1,0 +1,24 @@
+Tycho         limit 0.5  ring+: E-0.20 N+0.10 |0.22| r1.05  ring-: E+0.10 N-0.30 |0.32| r1.12  axisym: E+1.00 N+1.50 |1.80|
+Copernicus    limit 0.5  ring+: E-0.10 N+0.00 |0.10| r1.38  ring-: E+0.70 N-0.10 |0.71| r1.53  axisym: E+0.60 N+0.80 |1.00|
+Tsiolkovskiy  limit 0.5  ring+: E-0.50 N+0.10 |0.51| r2.59  ring-: E+0.00 N-0.30 |0.30| r3.51  axisym: E-0.40 N+0.00 |0.40|
+Olympus       limit 1  ring+: E+0.00 N-0.40 |0.40| r0.52  ring-: E+0.80 N+0.00 |0.80| r0.52  axisym: E-0.90 N+0.40 |0.98|
+Arsia         limit 1  ring+: E-0.80 N-1.40 |1.61| r0.71  ring-: E+0.10 N-0.30 |0.32| r0.71  axisym: E-0.40 N-0.10 |0.41|
+Lyot          limit 1  ring+: E-0.20 N-0.20 |0.28| r1.50  ring-: E-0.50 N+1.40 |1.49| r1.50  axisym: E+0.10 N-0.90 |0.91|
+Agulhas  8192 g>b: tip -34.805,19.995  dE -0.004 dN +0.028 |0.029| texel 0.044
+Agulhas  8192 r>b: tip -34.805,19.995  dE -0.004 dN +0.028 |0.029| texel 0.044
+Agulhas  8192 lum: tip -34.805,19.973  dE -0.022 dN +0.028 |0.036| texel 0.044
+Agulhas  4096 g>b: tip -34.805,19.995  dE -0.004 dN +0.028 |0.029| texel 0.088
+Agulhas  4096 r>b: tip -34.805,19.995  dE -0.004 dN +0.028 |0.029| texel 0.088
+Agulhas  4096 lum: tip -34.805,19.951  dE -0.040 dN +0.028 |0.049| texel 0.088
+Almadies 8192 g>b: tip 14.722,-17.490  dE +0.038 dN -0.019 |0.043| texel 0.044
+Almadies 8192 r>b: tip 14.722,-17.490  dE +0.038 dN -0.019 |0.043| texel 0.044
+Almadies 8192 lum: tip 14.744,-17.446  dE +0.081 dN +0.003 |0.081| texel 0.044
+Almadies 4096 g>b: tip 14.810,-17.402  dE +0.123 dN +0.069 |0.141| texel 0.088
+Almadies 4096 r>b: tip 14.810,-17.314  dE +0.208 dN +0.069 |0.219| texel 0.088
+Almadies 4096 lum: tip 14.810,-17.314  dE +0.208 dN +0.069 |0.219| texel 0.088
+Seixas   8192 g>b: tip -7.485,-34.805  dE -0.008 dN -0.336 |0.336| texel 0.044
+Seixas   8192 r>b: tip -7.396,-34.805  dE -0.008 dN -0.247 |0.247| texel 0.044
+Seixas   8192 lum: tip -7.436,-34.805  dE -0.008 dN -0.287 |0.287| texel 0.044
+Seixas   4096 g>b: tip -7.515,-34.805  dE -0.008 dN -0.366 |0.366| texel 0.088
+Seixas   4096 r>b: tip -7.464,-34.805  dE -0.008 dN -0.315 |0.316| texel 0.088
+Seixas   4096 lum: tip -7.466,-34.805  dE -0.008 dN -0.317 |0.317| texel 0.088

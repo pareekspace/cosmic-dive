@@ -1,0 +1,8 @@
+p-rotation-reference-still | weeks 2x | FAIL rotation of Mercury at 3935520 s is too near an older value: 0 limits
+p-text-reference-last-week | weeks 2x | FAIL position from the planet, text of Moon at 3911400 s is too near an older value: 0 limits
+p-trail-reference-day0 | weeks 2x | FAIL arc of Mercury on day 44 is within 0 px of day 45
+new-stale-live | weeks 2x | FAIL Live distance 199 at 3911400: 0.463 AU to 0.463 AU
+new-label-599-w6 | weeks 2x | FAIL Io label at 3911400
+new-pick-599-w6 | weeks 2x | FAIL Io moving pick at 3911400
+new-behind-599-w6 | weeks 2x | FAIL Cannot read properties of undefined (reading 'parent')
+new-label-699-w6 | weeks 2x | FAIL Mimas label at 3911400

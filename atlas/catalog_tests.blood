@@ -1,0 +1,16 @@
+namespace atlas
+
+test "ESA record preserves exact 64-bit ID and transforms measured parallax" {
+    let .Some(star) = parse_star("2176654103805047936 315.877431341097 53.869176105415704 4.0683630653706375 17.070751 2.5812197") else { assert false; return }
+    assert star.id == 2176654103805047936u64
+    assert star.pos.pc > 245.79910 && star.pos.pc < 245.79911
+    assert star.pos.x > 104.03885 && star.pos.x < 104.03886
+    assert star.pos.y < -100.90015 && star.pos.y > -100.90016
+    assert star.pos.z > 198.52524 && star.pos.z < 198.52526
+}
+
+test "missing or malformed input cannot become a fabricated star" {
+    assert parse_star("1 45 30  13 1") is .None
+    assert parse_star("1 45 30 5 13") is .None
+    assert parse_star("1 45 30 5 13 unknown") is .None
+}

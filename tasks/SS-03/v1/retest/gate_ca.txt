@@ -1,0 +1,28 @@
+C Mars IAU 2015 full series       endpoints  n=   2 max=0.000001" rms=0.000001" limit 0.01" PASS
+C Moon IAU_MOON series            endpoints  n=   2 max=9.889014" rms=9.877499" limit 20" PASS
+C Earth, no pole offsets          endpoints  n=   2 max=0.044229" rms=0.044041" limit 0.1" PASS
+C Earth, IAU2000 pole corr.       endpoints  n=   2 max=0.015351" rms=0.015185" limit 0.1" PASS
+C Mars IAU 2015 full series       knots      n= 145 max=0.000001" rms=0.000001" limit 0.01" PASS
+C Moon IAU_MOON series            knots      n= 145 max=9.908504" rms=9.897314" limit 20" PASS
+C Earth, no pole offsets          knots      n= 145 max=0.056006" rms=0.048955" limit 0.1" PASS
+C Earth, IAU2000 pole corr.       knots      n= 145 max=0.015439" rms=0.012830" limit 0.1" PASS
+C Mars IAU 2015 full series       random     n=1000 max=0.000003" rms=0.000001" limit 0.01" PASS
+C Moon IAU_MOON series            random     n=1000 max=9.908503" rms=9.896944" limit 20" PASS
+C Earth, no pole offsets          random     n=1000 max=0.056006" rms=0.048765" limit 0.1" PASS
+C Earth, IAU2000 pole corr.       random     n=1000 max=0.015437" rms=0.012870" limit 0.1" PASS
+A 399                             endpoints  n=   2 max=0.000000" rms=0.000000" limit 0.01" PASS
+A 399                             shared knots n=  49 max=0.000000" rms=0.000000" limit 0.01" PASS
+A 399                             withheld   n= 432 max=0.000546" rms=0.000261" limit 0.01" PASS
+   raw vs check json max diff 2.220446049250313e-16
+A 301                             endpoints  n=   2 max=0.000000" rms=0.000000" limit 0.01" PASS
+A 301                             shared knots n=  49 max=0.000000" rms=0.000000" limit 0.01" PASS
+A 301                             withheld   n= 432 max=0.000011" rms=0.000007" limit 0.01" PASS
+   raw vs check json max diff 2.220446049250313e-16
+A 499                             endpoints  n=   2 max=0.000000" rms=0.000000" limit 0.01" PASS
+A 499                             shared knots n=  49 max=0.000000" rms=0.000000" limit 0.01" PASS
+A 499                             withheld   n= 432 max=0.000004" rms=0.000001" limit 0.01" PASS
+   raw vs check json max diff 2.220446049250313e-16
+A sources: prod 9 check 9 shared raw 0 shared hash 0
+hashes match cache True
+urls: prod {'10m'} check {'3m'}
+orthonormality 1.9984014443252818e-15 det 2.220446049250313e-15 spin deg/h about +Z (E,Mo,Ma) [(15.04106597480757, 15.041066995223144), (0.5490152283114308, 0.5490265207127303), (14.6204991534966, 14.620499166145441)]

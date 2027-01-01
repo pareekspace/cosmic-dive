@@ -1,0 +1,7 @@
+science: ok listed=0 picked=9 executed=9 passed=9 failed=0 skipped=0 refused=0 
+explorer: ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0 
+atlas: ok listed=0 picked=2 executed=2 passed=2 failed=0 skipped=0 refused=0 
+ok: built explorer -> sky.wasm
+ok: built atlas -> atlas.wasm
+sky.wasm rebuild identical
+atlas.wasm rebuild identical

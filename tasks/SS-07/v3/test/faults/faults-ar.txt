@@ -1,0 +1,8 @@
+w-text-rhea-s6 | weeks 2x | FAIL position from the planet, text of Rhea at 7599000 s: 322651.1,412364.3,-59182.1 is off by 396252.46606152627, limit 0.12, wanted -57169.97534661325,522927.6942477259,-36210.30349199275
+w-text-jupiter-s0 | weeks 2x | FAIL position from the Sun, text of Jupiter at 3911400 s: -596784985.3,481787275.1,221034116.1 is off by 46896204.85396138, limit 0.12, wanted -628287832.8338267,449586277.5564323,207998764.7750711
+w-text-jupiter-s6 | weeks 2x | FAIL position from the Sun, text of Jupiter at 7599000 s: -626109797.7,451940291.2,208954741 is off by 50130420.07507667, limit 0.12, wanted -657575255.9454947,415799478.4436828,194229741.5902375
+w-text-triton-bad | weeks 2x | FAIL position from the planet, text of Triton at 7599000 s: 222884.5,27115.6,-274711.5 is off by 0.6713937764346045, limit 0.12, wanted 222884.1384651572,27115.24738712935,-274711.9424096788
+w-fact-moon-s0 | weeks 2x | FAIL Distance of the Moon Mean radius1,737.5 km
+w-fact-moon-s6 | weeks 2x | FAIL Distance of the Moon Mean radius1,737.5 km
+w-fact-saturn-s0 | weeks 2x | FAIL Saturn distance Mean radius58,232 km
+w-fact-saturn-s6 | weeks 2x | FAIL Saturn distance Mean radius58,232 km

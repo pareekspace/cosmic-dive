@@ -1,0 +1,6 @@
+Phobos: 300 frames at 1.0450 radii, most off center 2.36e-6 px, largest step 2.27e-6 px, distance range 8.34e-7 radii
+Deimos: 300 frames at 1.0450 radii, most off center 4.44e-6 px, largest step 2.98e-6 px, distance range 8.34e-7 radii
+Mimas: 300 frames at 1.0450 radii, most off center 9.30e-7 px, largest step 8.00e-7 px, distance range 8.34e-7 radii
+Miranda: 300 frames at 1.0450 radii, most off center 1.18e-6 px, largest step 9.73e-7 px, distance range 8.34e-7 radii
+Nereid: 300 frames at 1.0450 radii, most off center 3.37e-6 px, largest step 3.10e-6 px, distance range 8.34e-7 radii
+checks 27 RESULT PASS

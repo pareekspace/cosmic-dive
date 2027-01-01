@@ -1,0 +1,9 @@
+Tsiolkovskiy rim           limit 0.5: centre -20.45,129.23 E+0.24 N-0.07 |0.25| +-0.12 r3.14 scatter 0.18; MC 5/95% 0.14/0.43; PASS; crosses limit within 1u: False
+Copernicus outer terrace   limit 0.5: centre 9.55,-19.94 E+0.14 N-0.07 |0.16| +-0.19 r1.49 scatter 0.06; MC 5/95% 0.09/0.57; PASS; crosses limit within 1u: False
+Copernicus inner terrace   limit 0.5: centre 9.76,-19.98 E+0.10 N+0.14 |0.17| +-0.15 r1.11 scatter 0.07; MC 5/95% 0.07/0.40; PASS; crosses limit within 1u: False
+Copernicus rim             limit 0.5: centre 9.65,-19.93 E+0.15 N+0.03 |0.15| +-0.10 r1.66 scatter 0.10; MC 5/95% 0.05/0.36; PASS; crosses limit within 1u: False
+Tycho rim                  limit 0.5: centre -43.28,-11.11 E+0.18 N+0.03 |0.18| +-0.07 r1.37 scatter 0.04; MC 5/95% 0.10/0.29; PASS; crosses limit within 1u: False
+Lyot outer rim             limit 1: centre 50.30,29.41 E+0.04 N-0.17 |0.17| +-0.12 r1.83 scatter 0.10; MC 5/95% 0.06/0.40; PASS; crosses limit within 1u: False
+Lyot inner ring            limit 1: centre 50.34,29.16 E-0.12 N-0.13 |0.18| +-0.17 r1.37 scatter 0.07; MC 5/95% 0.09/0.51; PASS; crosses limit within 1u: False
+Lowell rim                 limit 1: centre -51.78,-81.50 E-0.00 N+0.18 |0.18| +-0.13 r1.83 scatter 0.13; MC 5/95% 0.06/0.43; PASS; crosses limit within 1u: False
+Ptolemaeus rim             limit 1: centre -45.85,-157.61 E-0.00 N+0.03 |0.03| +-0.10 r1.44 scatter 0.05; MC 5/95% 0.03/0.25; PASS; crosses limit within 1u: False

@@ -1,0 +1,126 @@
+{
+  "table": "gaiadr4.gaia_source",
+  "mirror": "https://gaia.aip.de/metadata/gaiadr4/gaia_source/",
+  "doi": "10.17876/gaia/dr.4/1",
+  "credit": "ESA/Gaia/DPAC via Gaia@AIP",
+  "license": "CC BY-NC 3.0 IGO",
+  "query": "SELECT source_id, designation, solution_id, random_index, ref_epoch,\n ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,\n pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,\n phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,\n phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,\n unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,\n colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,\n ra_dec_corr, ra_parallax_corr, dec_parallax_corr\nFROM gaiadr4.gaia_source\nWHERE parallax >= 12 AND parallax_over_error >= 20 AND parallax_error > 0\n AND ruwe < 1.4 AND visibility_periods_used >= 12\n AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'\n AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10\n AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL\n AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL\n",
+  "selection": "WITH ranked AS (\n        SELECT *,source_id >> 53 AS cell,\n          row_number() OVER(PARTITION BY source_id >> 53 ORDER BY random_index,source_id) AS seq\n        FROM sources\n    ), sizes AS (\n        SELECT cell,count(*)*100000 AS mass FROM ranked GROUP BY cell\n    ), quotas AS (\n        SELECT cell,mass // 130324 AS base,row_number() OVER(ORDER BY mass % 130324 DESC,cell) AS priority FROM sizes\n    )\n    SELECT ranked.* EXCLUDE (cell,seq) FROM ranked JOIN quotas USING(cell)\n    WHERE seq<=base+CASE WHEN priority<=100000-(SELECT sum(base) FROM quotas) THEN 1 ELSE 0 END\n    ORDER BY random_index,source_id",
+  "candidates": 130324,
+  "rows": 100000,
+  "sha256": "7f8ed420336b19079b3856f99f7bdc94a5e1a53ded054c89bb5f563932b0d1e8",
+  "partitions": [
+    {
+      "file": "12-12.6.parquet",
+      "sha256": "1ec702efeca4522f4fb4281f4e015d579b85600acfc2c4ce44eeea7889c87d82",
+      "rows": 17187,
+      "query": "SELECT source_id, designation, solution_id, random_index, ref_epoch,\n ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,\n pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,\n phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,\n phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,\n unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,\n colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,\n ra_dec_corr, ra_parallax_corr, dec_parallax_corr\nFROM gaiadr4.gaia_source\nWHERE parallax >= 12 AND parallax < 12.6 AND parallax_over_error >= 20 AND parallax_error > 0\n AND ruwe < 1.4 AND visibility_periods_used >= 12\n AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'\n AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10\n AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL\n AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL",
+      "job": "https://gaia.aip.de/tap/async/ef6c7f20-a823-4f1e-87b9-cf49b33ea75a",
+      "utc": "2026-12-29T18:50:42.018536Z"
+    },
+    {
+      "file": "12.6-13.parquet",
+      "sha256": "86491de421c4b0e0241581cc5ca5a9a3a4a3a9d54c491bf1b6db03826eedbcf2",
+      "rows": 9933,
+      "query": "SELECT source_id, designation, solution_id, random_index, ref_epoch,\n ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,\n pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,\n phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,\n phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,\n unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,\n colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,\n ra_dec_corr, ra_parallax_corr, dec_parallax_corr\nFROM gaiadr4.gaia_source\nWHERE parallax >= 12.6 AND parallax < 13 AND parallax_over_error >= 20 AND parallax_error > 0\n AND ruwe < 1.4 AND visibility_periods_used >= 12\n AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'\n AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10\n AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL\n AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL",
+      "job": "https://gaia.aip.de/tap/async/a51a835b-c26c-4c96-80b3-cf14e516f0cd",
+      "utc": "2026-12-29T18:52:45.831896Z"
+    },
+    {
+      "file": "13-13.5.parquet",
+      "sha256": "5d19a27b27d2087a3b94d4df79df0182b61da00aca78a804ca2c797e45cda932",
+      "rows": 10826,
+      "query": "SELECT source_id, designation, solution_id, random_index, ref_epoch,\n ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,\n pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,\n phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,\n phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,\n unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,\n colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,\n ra_dec_corr, ra_parallax_corr, dec_parallax_corr\nFROM gaiadr4.gaia_source\nWHERE parallax >= 13 AND parallax < 13.5 AND parallax_over_error >= 20 AND parallax_error > 0\n AND ruwe < 1.4 AND visibility_periods_used >= 12\n AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'\n AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10\n AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL\n AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL",
+      "job": "https://gaia.aip.de/tap/async/d6ca005e-1cfb-493d-83d3-829586ec9de4",
+      "utc": "2026-12-29T18:53:48.793248Z"
+    },
+    {
+      "file": "13.5-14.1.parquet",
+      "sha256": "a96c7c15c6d70a4f175cb69967a047274785d8d5160cd621c58b1b1330b703a0",
+      "rows": 11025,
+      "query": "SELECT source_id, designation, solution_id, random_index, ref_epoch,\n ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,\n pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,\n phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,\n phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,\n unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,\n colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,\n ra_dec_corr, ra_parallax_corr, dec_parallax_corr\nFROM gaiadr4.gaia_source\nWHERE parallax >= 13.5 AND parallax < 14.1 AND parallax_over_error >= 20 AND parallax_error > 0\n AND ruwe < 1.4 AND visibility_periods_used >= 12\n AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'\n AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10\n AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL\n AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL",
+      "job": "https://gaia.aip.de/tap/async/e7509729-438c-4d35-aa02-22fa8c2520e6",
+      "utc": "2026-12-29T18:54:11.624296Z"
+    },
+    {
+      "file": "14.1-14.8.parquet",
+      "sha256": "f7f76ea4d92d330d585bf362b800da115d83d484f8de33ee013ccbdac48fe5c4",
+      "rows": 10599,
+      "query": "SELECT source_id, designation, solution_id, random_index, ref_epoch,\n ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,\n pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,\n phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,\n phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,\n unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,\n colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,\n ra_dec_corr, ra_parallax_corr, dec_parallax_corr\nFROM gaiadr4.gaia_source\nWHERE parallax >= 14.1 AND parallax < 14.8 AND parallax_over_error >= 20 AND parallax_error > 0\n AND ruwe < 1.4 AND visibility_periods_used >= 12\n AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'\n AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10\n AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL\n AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL",
+      "job": "https://gaia.aip.de/tap/async/5b4982ea-004e-4b49-bf9d-282b7a21ff06",
+      "utc": "2026-12-29T18:55:24.802717Z"
+    },
+    {
+      "file": "14.8-15.6.parquet",
+      "sha256": "b0a27f1a5ce8209656c95a81c84485c809335b4c27a30904df0ee5568d2d4982",
+      "rows": 10108,
+      "query": "SELECT source_id, designation, solution_id, random_index, ref_epoch,\n ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,\n pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,\n phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,\n phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,\n unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,\n colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,\n ra_dec_corr, ra_parallax_corr, dec_parallax_corr\nFROM gaiadr4.gaia_source\nWHERE parallax >= 14.8 AND parallax < 15.6 AND parallax_over_error >= 20 AND parallax_error > 0\n AND ruwe < 1.4 AND visibility_periods_used >= 12\n AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'\n AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10\n AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL\n AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL",
+      "job": "https://gaia.aip.de/tap/async/c9a9d41c-47ed-4be3-85d0-d0468a82cc7c",
+      "utc": "2026-12-29T18:55:41.737499Z"
+    },
+    {
+      "file": "15.6-16.6.parquet",
+      "sha256": "854e3a91f85bbf27cb990116b70918529d9bea55a4309ccdc759c2f3e4e07f94",
+      "rows": 9909,
+      "query": "SELECT source_id, designation, solution_id, random_index, ref_epoch,\n ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,\n pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,\n phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,\n phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,\n unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,\n colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,\n ra_dec_corr, ra_parallax_corr, dec_parallax_corr\nFROM gaiadr4.gaia_source\nWHERE parallax >= 15.6 AND parallax < 16.6 AND parallax_over_error >= 20 AND parallax_error > 0\n AND ruwe < 1.4 AND visibility_periods_used >= 12\n AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'\n AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10\n AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL\n AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL",
+      "job": "https://gaia.aip.de/tap/async/f5e1c423-ceff-4f05-abb9-ee35c8f9fa73",
+      "utc": "2026-12-29T18:56:58.609721Z"
+    },
+    {
+      "file": "16.6-18.parquet",
+      "sha256": "7b598b856416ebc352f2b641a2d694c816e4b03e59545600d7bf22add036b072",
+      "rows": 10567,
+      "query": "SELECT source_id, designation, solution_id, random_index, ref_epoch,\n ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,\n pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,\n phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,\n phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,\n unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,\n colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,\n ra_dec_corr, ra_parallax_corr, dec_parallax_corr\nFROM gaiadr4.gaia_source\nWHERE parallax >= 16.6 AND parallax < 18 AND parallax_over_error >= 20 AND parallax_error > 0\n AND ruwe < 1.4 AND visibility_periods_used >= 12\n AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'\n AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10\n AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL\n AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL",
+      "job": "https://gaia.aip.de/tap/async/5122ed7e-1a27-4086-ab12-3b5ffe8c0213",
+      "utc": "2026-12-29T18:57:15.186168Z"
+    },
+    {
+      "file": "18-20.parquet",
+      "sha256": "7343a3fa3fc1af40effaf0a94f0b3bffb305dcc0df63c0520e5a05f76f532507",
+      "rows": 10709,
+      "query": "SELECT source_id, designation, solution_id, random_index, ref_epoch,\n ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,\n pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,\n phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,\n phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,\n unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,\n colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,\n ra_dec_corr, ra_parallax_corr, dec_parallax_corr\nFROM gaiadr4.gaia_source\nWHERE parallax >= 18 AND parallax < 20 AND parallax_over_error >= 20 AND parallax_error > 0\n AND ruwe < 1.4 AND visibility_periods_used >= 12\n AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'\n AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10\n AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL\n AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL",
+      "job": "https://gaia.aip.de/tap/async/18562442-6718-4153-85f5-c7088bb3c343",
+      "utc": "2026-12-29T18:58:31.810963Z"
+    },
+    {
+      "file": "20-23.parquet",
+      "sha256": "fd9189403c2cf688bd1b931f72f06ceee5473986957002b405a1ef4e76731ec6",
+      "rows": 10205,
+      "query": "SELECT source_id, designation, solution_id, random_index, ref_epoch,\n ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,\n pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,\n phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,\n phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,\n unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,\n colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,\n ra_dec_corr, ra_parallax_corr, dec_parallax_corr\nFROM gaiadr4.gaia_source\nWHERE parallax >= 20 AND parallax < 23 AND parallax_over_error >= 20 AND parallax_error > 0\n AND ruwe < 1.4 AND visibility_periods_used >= 12\n AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'\n AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10\n AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL\n AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL",
+      "job": "https://gaia.aip.de/tap/async/b8569173-3c1f-4aca-bf98-9ac9932e0bc9",
+      "utc": "2026-12-29T18:58:29.099893Z"
+    },
+    {
+      "file": "23-28.parquet",
+      "sha256": "accdcc74b322c58f6462085a17b46e2746071b3e611103d08301852d34dd59b7",
+      "rows": 8669,
+      "query": "SELECT source_id, designation, solution_id, random_index, ref_epoch,\n ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,\n pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,\n phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,\n phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,\n unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,\n colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,\n ra_dec_corr, ra_parallax_corr, dec_parallax_corr\nFROM gaiadr4.gaia_source\nWHERE parallax >= 23 AND parallax < 28 AND parallax_over_error >= 20 AND parallax_error > 0\n AND ruwe < 1.4 AND visibility_periods_used >= 12\n AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'\n AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10\n AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL\n AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL",
+      "job": "https://gaia.aip.de/tap/async/9fe836d5-76f7-4c9c-8a90-9b0f95c36859",
+      "utc": "2026-12-29T18:59:43.697987Z"
+    },
+    {
+      "file": "28-33.parquet",
+      "sha256": "ca3ace9c3ffd48241f760cae50c5d145553e98978b47eff20862cbec49eb3aa4",
+      "rows": 4049,
+      "query": "SELECT source_id, designation, solution_id, random_index, ref_epoch,\n ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,\n pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,\n phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,\n phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,\n unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,\n colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,\n ra_dec_corr, ra_parallax_corr, dec_parallax_corr\nFROM gaiadr4.gaia_source\nWHERE parallax >= 28 AND parallax < 33 AND parallax_over_error >= 20 AND parallax_error > 0\n AND ruwe < 1.4 AND visibility_periods_used >= 12\n AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'\n AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10\n AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL\n AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL",
+      "job": "https://gaia.aip.de/tap/async/593bbbf1-0880-4721-b65a-940e26d521f6",
+      "utc": "2026-12-30T04:46:44.784535Z"
+    },
+    {
+      "file": "33-40.parquet",
+      "sha256": "257856072b31852e74913e308d63c2af46c84114ebea3b3ad785abd74bb9c0d1",
+      "rows": 2838,
+      "query": "SELECT source_id, designation, solution_id, random_index, ref_epoch,\n ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,\n pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,\n phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,\n phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,\n unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,\n colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,\n ra_dec_corr, ra_parallax_corr, dec_parallax_corr\nFROM gaiadr4.gaia_source\nWHERE parallax >= 33 AND parallax < 40 AND parallax_over_error >= 20 AND parallax_error > 0\n AND ruwe < 1.4 AND visibility_periods_used >= 12\n AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'\n AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10\n AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL\n AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL",
+      "job": "https://gaia.aip.de/tap/async/292db411-f184-4590-811c-f11775746ff3",
+      "utc": "2026-12-30T04:46:49.084417Z"
+    },
+    {
+      "file": "40-None.parquet",
+      "sha256": "2be3211e1c10c0d0367517b0ae0a015564d555ae232e1f727ee8f561b79f8c5e",
+      "rows": 3700,
+      "query": "SELECT source_id, designation, solution_id, random_index, ref_epoch,\n ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,\n pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,\n phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,\n phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,\n unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,\n colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,\n ra_dec_corr, ra_parallax_corr, dec_parallax_corr\nFROM gaiadr4.gaia_source\nWHERE parallax >= 40 AND parallax_over_error >= 20 AND parallax_error > 0\n AND ruwe < 1.4 AND visibility_periods_used >= 12\n AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'\n AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10\n AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL\n AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL",
+      "job": "https://gaia.aip.de/tap/async/169f5f8b-b598-4df7-846a-f2a700900a3b",
+      "utc": "2026-12-29T19:00:41.244394Z"
+    }
+  ]
+}

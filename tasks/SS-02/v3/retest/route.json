@@ -1,0 +1,153 @@
+{
+ "stops": [
+  {
+   "n": "Earth start",
+   "title": "Earth",
+   "ruler": "2,000 km",
+   "facts": "Mean radius6,371 km From Sun0.983 AU",
+   "clock": "+00:00:00",
+   "play": "Play ×600",
+   "gl": 0,
+   "lost": false,
+   "errs": 0,
+   "hidden": false,
+   "vp": "1024x768"
+  },
+  {
+   "n": "Solar system",
+   "title": "Solar system",
+   "ruler": "10 AU",
+   "facts": "Planets8 CoordinatesHeliocentric",
+   "clock": "+00:00:00",
+   "play": "Play ×600",
+   "gl": 0,
+   "lost": false,
+   "errs": 0,
+   "hidden": false,
+   "vp": "1024x768"
+  },
+  {
+   "n": "Nearby stars",
+   "title": "Nearby stars",
+   "ruler": "2 ly",
+   "facts": "Sources100,000 EpochJ2017.5",
+   "clock": "+00:00:00",
+   "play": "Play ×600",
+   "gl": 0,
+   "lost": false,
+   "errs": 0,
+   "hidden": false,
+   "vp": "1024x768"
+  },
+  {
+   "n": "Proxima Centauri",
+   "title": "Proxima Centauri",
+   "ruler": "500 AU",
+   "facts": "From origin4.2 ly · 1.30 pc G magnitude9.022176",
+   "clock": "+00:00:00",
+   "play": "Play ×600",
+   "gl": 0,
+   "lost": false,
+   "errs": 0,
+   "hidden": false,
+   "vp": "1024x768"
+  },
+  {
+   "n": "catalog dialog",
+   "open": true,
+   "id": true
+  },
+  {
+   "n": "Earth return",
+   "title": "Earth",
+   "ruler": "2,000 km",
+   "facts": "Mean radius6,371 km From Sun0.983 AU",
+   "clock": "+00:00:00",
+   "play": "Play ×600",
+   "gl": 0,
+   "lost": false,
+   "errs": 0,
+   "hidden": false,
+   "vp": "1024x768"
+  },
+  {
+   "n": "Moon, playing",
+   "title": "Moon",
+   "ruler": "1,000 km",
+   "facts": "Mean radius1,737.5 km From Earth374,437.1 km",
+   "clock": "+00:52:59",
+   "play": "Pause",
+   "gl": 0,
+   "lost": false,
+   "errs": 0,
+   "hidden": false,
+   "vp": "1024x768"
+  },
+  {
+   "n": "Mars, playing",
+   "title": "Mars",
+   "ruler": "10,000 km",
+   "facts": "Mean radius3,389.5 km From Sun1.645 AU",
+   "clock": "+01:17:09",
+   "play": "Pause",
+   "gl": 0,
+   "lost": false,
+   "errs": 0,
+   "hidden": false,
+   "vp": "1024x768"
+  },
+  {
+   "n": "Moon after interruptions, playing",
+   "title": "Moon",
+   "ruler": "1,000 km",
+   "facts": "Mean radius1,737.5 km From Earth374,664.2 km",
+   "clock": "+01:46:59",
+   "play": "Pause",
+   "gl": 0,
+   "lost": false,
+   "errs": 0,
+   "hidden": false,
+   "vp": "1024x768"
+  },
+  {
+   "n": "Moon dragged and zoomed out",
+   "title": "Moon",
+   "ruler": "1,000 km",
+   "facts": "Mean radius1,737.5 km From Earth374,723.8 km",
+   "clock": "+02:01:09",
+   "play": "Pause",
+   "gl": 0,
+   "lost": false,
+   "errs": 0,
+   "hidden": false,
+   "vp": "1024x768"
+  },
+  {
+   "n": "Moon refocused",
+   "title": "Moon",
+   "ruler": "1,000 km",
+   "facts": "Mean radius1,737.5 km From Earth374,838.2 km",
+   "clock": "+02:28:19",
+   "play": "Pause",
+   "gl": 0,
+   "lost": false,
+   "errs": 0,
+   "hidden": false,
+   "vp": "1024x768"
+  },
+  {
+   "n": "Earth end",
+   "title": "Earth",
+   "ruler": "2,000 km",
+   "facts": "Mean radius6,371 km From Sun0.983 AU",
+   "clock": "+02:57:59",
+   "play": "Pause",
+   "gl": 0,
+   "lost": false,
+   "errs": 0,
+   "hidden": false,
+   "vp": "1024x768"
+  }
+ ],
+ "errs": []
+}

@@ -1,0 +1,8 @@
+f5-trail-next | playback 2x | PASS
+f5-slider-day | clock 2x | FAIL Slider: 2027-03-29 43270 12:01:10, expected 7862400
+f5-details-date | clock 2x | FAIL Callisto details at 266400: Callisto
+late-label | clock 2x | FAIL Earth label at 7516870: Mean radius6,371 km From Sun0.997 AU
+label-one-way | clock 2x | FAIL Earth label at 0: Mean radius6,371 km Earth orientation: long-range estimate, lower accuracy (about 2 arcseconds, 60 m) From Sun0.983 AU
+hash-week-off | ephemeris 2x | FAIL Accepted one flipped bit
+hash-manifest-off | ephemeris 2x | FAIL Accepted manifest with a flipped bit
+hash-js-skipped | ephemeris 2x | FAIL SHA-256 of 

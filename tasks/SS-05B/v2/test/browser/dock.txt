@@ -1,0 +1,37 @@
+
+375x812 Earth {"count":12,"scroll":[50,765,351],"visible":["Mercury","Venus","Earth","Moon","Mars"],"min":60,"nav":[11.3,683,363.8,763],"panel":[0,573,375,635]}
+  Saturn {"count":19,"scroll":[302,1206,351],"visible":["Mars","Jupiter","Saturn","Mimas","Enceladus"],"min":60,"nav":[11.3,683,363.8,763],"panel":[0,573,375,635]}
+  Iapetus {"title":[18.8,113.9,185.9,160.6],"facts":[18.8,169.6,185.9,201.6],"details":[18.8,205.6,128.2,233.6],"ruler":[18.8,636,97.1,662],"tools":[328.8,294.7,363.8,549.7],"marsPanel":[0,573,375,635],"hint":null}
+  labels zoomed out [["Mimas",95.5,454.5,152.7,478],["Enceladus",220.8,484.6,296.2,508.1],["Tethys",216.3,382.5,273.9,406]] markers 601@104,467 602@230,498 603@225,395 604@375,450 605@436,528 606@51,1115 608@1966,1042
+  console ["error Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8765/favicon.ico"]
+
+1024x768 Earth {"count":12,"scroll":[0,831,831],"visible":["Sun","Mercury","Venus","Earth","Moon","Mars","Jupiter","Saturn","Uranus","Neptune","Phobos","Deimos"],"min":65.53125,"nav":[95.3,628,928.7,714],"panel":[320.3,532,703.7,580]}
+  Saturn {"count":19,"scroll":[38,1311,961],"visible":["Mercury","Venus","Earth","Moon","Mars","Jupiter","Saturn","Mimas","Enceladus","Tethys","Dione","Rhea","Titan"],"min":65.53125,"nav":[30.7,628,993.3,714],"panel":[320.3,532,703.7,580]}
+  Iapetus {"title":[61.4,215.6,276.4,293.8],"facts":[61.4,321.8,276.4,363.8],"details":[61.4,389.8,170.9,425.8],"ruler":[61.4,547,106.6,573],"tools":[947.2,209.5,990.2,512.5],"marsPanel":[320.3,532,703.7,580],"hint":null}
+  labels zoomed out [["Mimas",537.2,358.5,600,384.5],["Enceladus",651.4,385.9,735.5,411.9],["Tethys",647.6,292.5,710.7,318.5],["Dione",784.8,343,843.4,369],["Rhea",838.5,413.6,892.8,439.6]] markers 601@546,371 602@660,399 603@657,306 604@794,356 605@847,427 606@504,932 608@2245,896
+  console ["error Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8765/favicon.ico"]
+
+1440x900 Earth {"count":12,"scroll":[0,1151,1151],"visible":["Sun","Mercury","Venus","Earth","Moon","Mars","Jupiter","Saturn","Uranus","Neptune","Phobos","Deimos"],"min":92.15625,"nav":[143.6,760,1296.4,846],"panel":[528.3,640,911.7,688]}
+  Saturn {"count":19,"scroll":[42.5,1817,1352],"visible":["Mercury","Venus","Earth","Moon","Mars","Jupiter","Saturn","Mimas","Enceladus","Tethys","Dione","Rhea","Titan"],"min":92.15625,"nav":[43.2,760,1396.8,846],"panel":[528.3,640,911.7,688]}
+  Iapetus {"title":[86.4,297.6,388.7,407.4],"facts":[86.4,435.4,388.7,477.4],"details":[86.4,503.4,195.8,539.4],"ruler":[86.4,667,144.1,693],"tools":[1349.5,271.5,1392.5,574.5],"marsPanel":[528.3,640,911.7,688],"hint":[0,694,1440,708]}
+  labels zoomed out [["Mimas",767.6,424.7,830.4,450.7],["Enceladus",915.1,460.4,999.1,486.4],["Tethys",909.1,340.8,972.2,366.8],["Dione",1085.3,404.7,1143.9,430.7],["Rhea",1159.2,496.9,1213.6,522.9]] markers 601@777,438 602@924,473 603@918,354 604@1094,418 605@1168,510 606@698,1279 608@2964,1113
+  switch Jupiter 4949996 km {"paths":4,"rings":3}  |  5050000 km {"paths":1,"rings":0}
+  switch Mars 1979998 km {"paths":2,"rings":2}  |  2020000 km {"paths":1,"rings":0}
+  switch Earth 1979998 km {"paths":1,"rings":1}  |  2020000 km {"paths":1,"rings":0}
+  switch Mercury 1979998 km {"paths":0,"rings":0}  |  2020000 km {"paths":1,"rings":0}
+  switch Venus 1979998 km {"paths":0,"rings":0}  |  2020000 km {"paths":1,"rings":0}
+  switch Saturn 8909994 km {"paths":7,"rings":7}  |  9090000 km {"paths":1,"rings":0}
+  switch Uranus 1979998 km {"paths":0,"rings":0}  |  2020000 km {"paths":1,"rings":0}
+  switch Neptune 1979998 km {"paths":0,"rings":0}  |  2020000 km {"paths":1,"rings":0}
+  Mimas arrival 951 km {"paths":6,"rings":2}
+  console ["error Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8765/favicon.ico"]
+viewer missing404: Unavailable: satellites-699.json | dock buttons 0
+viewer networkError: offline | dock buttons 0
+viewer htmlBody: Unexpected token '<', "<html>" is not valid JSON | dock buttons 0
+viewer truncatedJson: Expected ',' or ']' after array element in JSON at position 102439 (line 1 column 102440) | dock buttons 0
+viewer swapped: Incompatible satellites of Saturn | dock buttons 0
+viewer wrongParent: Incomplete satellite ephemeris | dock buttons 0
+viewer wrongSolution: Incompatible satellites of Saturn | dock buttons 0
+viewer metres: Incompatible satellites of Saturn | dock buttons 0
+viewer empty: Incomplete satellite ephemeris | dock buttons 0
+RESULT PASS

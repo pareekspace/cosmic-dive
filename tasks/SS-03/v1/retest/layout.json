@@ -1,0 +1,632 @@
+[
+ {
+  "b": "Earth",
+  "s": "360x800",
+  "ok": true,
+  "bad": [],
+  "R": 110.6,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "375x667",
+  "ok": true,
+  "bad": [],
+  "R": 50.48,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "390x664",
+  "ok": true,
+  "bad": [],
+  "R": 49.13,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "390x844",
+  "ok": true,
+  "bad": [],
+  "R": 130.49,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "393x852",
+  "ok": true,
+  "bad": [],
+  "R": 134.1,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "412x915",
+  "ok": true,
+  "bad": [],
+  "R": 156.56,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "430x932",
+  "ok": true,
+  "bad": [],
+  "R": 163.4,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "667x375",
+  "ok": true,
+  "bad": [],
+  "R": 60,
+  "cover": 41,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "800x360",
+  "ok": true,
+  "bad": [],
+  "R": 57.6,
+  "cover": 18,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "844x390",
+  "ok": true,
+  "bad": [],
+  "R": 35.77,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "932x430",
+  "ok": true,
+  "bad": [],
+  "R": 57.49,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "768x1024",
+  "ok": true,
+  "bad": [],
+  "R": 172.03,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "820x1180",
+  "ok": true,
+  "bad": [],
+  "R": 183.68,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "1024x768",
+  "ok": true,
+  "bad": [],
+  "R": 169.02,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "1180x820",
+  "ok": true,
+  "bad": [],
+  "R": 197.26,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "1280x720",
+  "ok": true,
+  "bad": [],
+  "R": 142.96,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "1366x768",
+  "ok": true,
+  "bad": [],
+  "R": 169.02,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "1440x900",
+  "ok": true,
+  "bad": [],
+  "R": 216.7,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "1536x864",
+  "ok": true,
+  "bad": [],
+  "R": 221.15,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "1920x1080",
+  "ok": true,
+  "bad": [],
+  "R": 314.44,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Earth",
+  "s": "2560x1440",
+  "ok": true,
+  "bad": [],
+  "R": 457.92,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "360x800",
+  "ok": true,
+  "bad": [],
+  "R": 110.6,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "375x667",
+  "ok": true,
+  "bad": [],
+  "R": 50.48,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "390x664",
+  "ok": true,
+  "bad": [],
+  "R": 49.13,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "390x844",
+  "ok": true,
+  "bad": [],
+  "R": 130.49,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "393x852",
+  "ok": true,
+  "bad": [],
+  "R": 134.1,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "412x915",
+  "ok": true,
+  "bad": [],
+  "R": 156.56,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "430x932",
+  "ok": true,
+  "bad": [],
+  "R": 163.4,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "667x375",
+  "ok": true,
+  "bad": [],
+  "R": 60,
+  "cover": 41,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "800x360",
+  "ok": true,
+  "bad": [],
+  "R": 57.6,
+  "cover": 18,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "844x390",
+  "ok": true,
+  "bad": [],
+  "R": 35.77,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "932x430",
+  "ok": true,
+  "bad": [],
+  "R": 57.49,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "768x1024",
+  "ok": true,
+  "bad": [],
+  "R": 172.03,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "820x1180",
+  "ok": true,
+  "bad": [],
+  "R": 183.68,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "1024x768",
+  "ok": true,
+  "bad": [],
+  "R": 169.02,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "1180x820",
+  "ok": true,
+  "bad": [],
+  "R": 197.26,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "1280x720",
+  "ok": true,
+  "bad": [],
+  "R": 142.96,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "1366x768",
+  "ok": true,
+  "bad": [],
+  "R": 169.02,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "1440x900",
+  "ok": true,
+  "bad": [],
+  "R": 216.7,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "1536x864",
+  "ok": true,
+  "bad": [],
+  "R": 221.15,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "1920x1080",
+  "ok": true,
+  "bad": [],
+  "R": 314.44,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Moon",
+  "s": "2560x1440",
+  "ok": true,
+  "bad": [],
+  "R": 457.92,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "360x800",
+  "ok": true,
+  "bad": [],
+  "R": 16.22,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "375x667",
+  "ok": true,
+  "bad": [],
+  "R": 16.9,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "390x664",
+  "ok": true,
+  "bad": [],
+  "R": 17.58,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "390x844",
+  "ok": true,
+  "bad": [],
+  "R": 17.58,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "393x852",
+  "ok": true,
+  "bad": [],
+  "R": 17.71,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "412x915",
+  "ok": true,
+  "bad": [],
+  "R": 18.57,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "430x932",
+  "ok": true,
+  "bad": [],
+  "R": 19.38,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "667x375",
+  "ok": true,
+  "bad": [],
+  "R": 16.91,
+  "cover": 26,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "800x360",
+  "ok": true,
+  "bad": [],
+  "R": 16.23,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "844x390",
+  "ok": true,
+  "bad": [],
+  "R": 17.59,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "932x430",
+  "ok": true,
+  "bad": [],
+  "R": 19.39,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "768x1024",
+  "ok": true,
+  "bad": [],
+  "R": 34.62,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "820x1180",
+  "ok": true,
+  "bad": [],
+  "R": 36.96,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "1024x768",
+  "ok": true,
+  "bad": [],
+  "R": 34.63,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "1180x820",
+  "ok": true,
+  "bad": [],
+  "R": 36.98,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "1280x720",
+  "ok": true,
+  "bad": [],
+  "R": 32.47,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "1366x768",
+  "ok": true,
+  "bad": [],
+  "R": 34.63,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "1440x900",
+  "ok": true,
+  "bad": [],
+  "R": 40.59,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "1536x864",
+  "ok": true,
+  "bad": [],
+  "R": 38.96,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "1920x1080",
+  "ok": true,
+  "bad": [],
+  "R": 48.7,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ },
+ {
+  "b": "Mars",
+  "s": "2560x1440",
+  "ok": true,
+  "bad": [],
+  "R": 64.94,
+  "cover": 0,
+  "oriented": true,
+  "sameAsOld": true
+ }
+]

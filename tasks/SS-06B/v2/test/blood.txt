@@ -1,0 +1,10 @@
+ok listed=0 picked=9 executed=0 passed=9 failed=0 skipped=0 refused=0 cached=9
+exit science 0
+ok listed=0 picked=1 executed=0 passed=1 failed=0 skipped=0 refused=0 cached=1
+exit explorer 0
+ok listed=0 picked=2 executed=0 passed=2 failed=0 skipped=0 refused=0 cached=2
+exit atlas 0
+ok: built explorer -> sky.wasm
+ok: built atlas -> atlas.wasm
+sky same
+atlas same

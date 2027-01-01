@@ -1,0 +1,78 @@
+namespace science
+
+priv fn close(a: f64, b: f64) -> bool { a - b < 0.000000000001 && b - a < 0.000000000001 }
+
+priv fn quarter() -> Quaternion {
+    let r = std.f64.sqrt(0.5)
+    Quaternion { x: 0.0, y: 0.0, z: r, w: r }
+}
+
+priv fn still() -> Quaternion { Quaternion { x: 0.0, y: 0.0, z: 0.0, w: 1.0 } }
+
+priv fn row(q: Quaternion, i: u32, j: u32) -> f64 {
+    let sum = 0.0
+    for k in 0u32..3u32 { sum = sum + matrix_element(q,3u32*i+k)*matrix_element(q,3u32*j+k) }
+    sum
+}
+
+priv fn determinant(q: Quaternion) -> f64 {
+    let a = matrix_element(q,0)
+    let b = matrix_element(q,1)
+    let c = matrix_element(q,2)
+    let d = matrix_element(q,3)
+    let e = matrix_element(q,4)
+    let f = matrix_element(q,5)
+    let g = matrix_element(q,6)
+    let h = matrix_element(q,7)
+    let i = matrix_element(q,8)
+    a*(e*i-f*h) - b*(d*i-f*g) + c*(d*h-e*g)
+}
+
+test "identity quaternion gives the identity matrix" {
+    let q = slerp(still(),still(),0.3)
+    for i in 0u32..9u32 {
+        assert matrix_element(q,i) == (if i == 0 || i == 4 || i == 8 { 1.0 } else { 0.0 })
+    }
+}
+
+test "quarter turn about +Z takes +X to +Y and +Y to -X" {
+    let q = quarter()
+    assert close(matrix_element(q,0),0.0) && close(matrix_element(q,3),1.0) && close(matrix_element(q,6),0.0)
+    assert close(matrix_element(q,1),-1.0) && close(matrix_element(q,4),0.0) && close(matrix_element(q,7),0.0)
+    assert close(matrix_element(q,8),1.0)
+}
+
+test "slerp turns at a constant rate, unlike a normalized lerp" {
+    // One third of 90 degrees is 30 degrees: cosine sqrt(3)/2, sine 1/2.
+    let q = slerp(still(),quarter(),1.0/3.0)
+    assert close(matrix_element(q,0),std.f64.sqrt(0.75)) && close(matrix_element(q,3),0.5)
+}
+
+test "general rotations stay orthonormal and right-handed" {
+    let a = Quaternion { x: 0.5, y: -0.5, z: 0.5, w: 0.5 }
+    let b = Quaternion { x: 0.1, y: 0.7, z: -0.5, w: 0.5 }
+    for n in 0u32..11u32 {
+        let q = slerp(a,b,std.u32.to_f64(n)/10.0)
+        assert close(determinant(q),1.0)
+        for i in 0u32..3u32 {
+            for j in 0u32..3u32 { assert close(row(q,i,j),if i == j { 1.0 } else { 0.0 }) }
+        }
+    }
+}
+
+test "opposite signs take the shorter arc" {
+    let r = quarter()
+    let q = slerp(still(),Quaternion { x: -r.x, y: -r.y, z: -r.z, w: -r.w },1.0/3.0)
+    assert close(matrix_element(q,0),std.f64.sqrt(0.75)) && close(matrix_element(q,3),0.5)
+}
+
+test "equal and nearly equal quaternions stay finite and accurate" {
+    let r = quarter()
+    let same = slerp(r,r,0.7)
+    assert close(same.z,r.z) && close(same.w,r.w)
+    // Half angles of 1e-12 and 1e-6 rad, on both sides of the linear branch.
+    let tiny = slerp(still(),Quaternion { x: 0.0, y: 0.0, z: 0.000000000001, w: 1.0 },0.25)
+    assert tiny.z > 0.0000000000002499999 && tiny.z < 0.0000000000002500001 && tiny.w == 1.0
+    let small = slerp(still(),Quaternion { x: 0.0, y: 0.0, z: 0.000001, w: 0.9999999999995 },0.25)
+    assert small.z > 0.0000002499999999 && small.z < 0.0000002500000001
+}

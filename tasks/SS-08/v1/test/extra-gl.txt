@@ -1,0 +1,7 @@
+13 weeks played to 2027-03-29 24:00:00
+13 weeks GL errors 0 console []
+missing GL errors 0 console []
+truncated GL errors 0 console []
+altered GL errors 0 console []
+late GL errors 0 console []
+checks 11 RESULT PASS

@@ -1,0 +1,2 @@
+Result: "PASS\nEarth search, focus, pick, distance, playback and arc PASS\nMars search, focus, pick, distance, playback and arc PASS\nMercury search, focus, pick, distance, playback and arc PASS\nVenus search, focus, pick, distance, playback and arc PASS\nJupiter search, focus, pick, distance, playback and arc PASS\nSaturn search, focus, pick, distance, playback and arc PASS\nUranus search, focus, pick, distance, playback and arc PASS\nNeptune search, focus, pick, distance, playback and arc PASS"
+

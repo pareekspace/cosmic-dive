@@ -1,0 +1,5 @@
+p-count-twice | weeks 2x | FAIL light counted twice: 299
+p-light-reference-still | weeks 2x | FAIL light of Mercury at 3911400 s is too near an older value: 0 limits
+p-rotation-reference-still | weeks 2x | FAIL rotation of Mercury at 3935520 s is too near an older value: 0 limits
+p-text-reference-last-week | weeks 2x | FAIL position from the planet, text of Moon at 3911400 s is too near an older value: 0 limits
+p-trail-reference-day0 | weeks 2x | FAIL arc of Mercury on day 44 is within 0 px of day 45

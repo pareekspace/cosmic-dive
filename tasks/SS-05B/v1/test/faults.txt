@@ -1,0 +1,21 @@
+missing599 | planets-playback 2x | FAIL Jupiter map does not turn
+missing699 | planets-playback 2x | FAIL Saturn map does not turn
+pickother | satellites-playback 2x | FAIL Callisto moving pick: Ganymede
+late599 | planets-playback 2x | FAIL Jupiter turned 36.63505893146443 degrees per hour
+pickoffset | satellites-playback 2x | FAIL Io moving pick: Jupiter
+missing699 | orientation-playback 2x | FAIL Error: Saturn GPU matrix at 0
+pickfrozen | satellites-playback 2x | FAIL Europa marker/trail 0
+late599 | orientation-playback 2x | FAIL Error: Jupiter GPU matrix at 180
+frozen699 | planets-playback 2x | FAIL Saturn turned -0.0000036209919148752877 degrees per hour
+missing599 | orientation-playback 2x | FAIL Error: Jupiter GPU matrix at 0
+frozen699 | orientation-playback 2x | FAIL Error: Saturn GPU matrix at 180
+transposed699 | planets-playback 2x | FAIL Saturn turned -33.54033516685785 degrees per hour
+strict | satellites-playback 2x | PASS
+transposed699 | orientation-playback 2x | FAIL Error: Saturn GPU matrix at 0
+moonmatrix699 | planets-playback 2x | FAIL Saturn turned 0.9407084079609053 degrees per hour
+moonmatrix699 | orientation-playback 2x | FAIL Error: Saturn GPU matrix at 0
+nolabel | satellites-playback 2x | PASS
+nolabel-strict | satellites-playback 2x | FAIL Iapetus has no label at 0
+longitude699 | planets-playback 2x | PASS
+longitude699 | orientation-playback 2x | FAIL Error: Saturn GPU matrix at 0
+strict | satellites-playback 1x | PASS

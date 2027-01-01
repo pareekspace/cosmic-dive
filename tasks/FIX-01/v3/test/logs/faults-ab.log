@@ -1,0 +1,5 @@
+f3-behind-599 | satellites-playback 2x | FAIL Io marker/trail 0
+f3-behind-699 | satellites-playback 2x | FAIL Dione marker/planet 41
+f3-behind-799 | satellites-playback 2x | FAIL Miranda marker/planet 66
+f3-behind-899 | satellites-playback 2x | FAIL Triton marker/planet 62
+marker-13.8 | satellites-playback 2x | FAIL Europa,Ganymede,Callisto marker/trail 0

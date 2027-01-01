@@ -1,0 +1,73 @@
+http://127.0.0.1:8932/instrumented/verify-satellites-playback.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 4.7 s
+PASS
+Jupiter: dock, 4 trails, markers and separate labels PASS; each of 4 removed labels noticed
+Io: search, focus, pick, tracking, surface, details and playback PASS
+Europa: search, focus, pick, tracking, surface, details and playback PASS
+Ganymede: search, focus, pick, tracking, surface, details and playback PASS
+Callisto: search, focus, pick, tracking, surface, details and playback PASS
+Saturn: dock, 7 trails, markers and separate labels PASS; each of 7 removed labels noticed
+Mimas: search, focus, pick, tracking, surface, details and playback PASS
+Enceladus: search, focus, pick, tracking, surface, details and playback PASS
+Tethys: search, focus, pick, tracking, surface, details and playback PASS
+Dione: search, focus, pick, tracking, surface, details and playback PASS
+Rhea: search, focus, pick, tracking, surface, details and playback PASS
+Titan: search, focus, pick, tracking, surface, details and playback PASS
+Iapetus: search, focus, pick, tracking, surface, details and playback PASS
+Overview PASS
+Viewer refuses missing, exchanged and wrong satellites PASS
+Jupiter | 0 | Io | 429,335 | EXEMPT marker hidden
+Jupiter | 0 | Europa | 475,339 | tested
+Jupiter | 0 | Ganymede | 547,295 | tested
+Jupiter | 0 | Callisto | 336,456 | tested
+Jupiter | 21600 | Io | 520,318 | tested
+Jupiter | 21600 | Europa | 463,349 | tested
+Jupiter | 21600 | Ganymede | 517,310 | tested
+Jupiter | 21600 | Callisto | 379,440 | tested
+Jupiter | 43200 | Io | 511,328 | tested
+Jupiter | 43200 | Europa | 473,349 | tested
+Jupiter | 43200 | Ganymede | 487,325 | tested
+Jupiter | 43200 | Callisto | 428,420 | tested
+Jupiter | 64800 | Io | 558,310 | tested
+Jupiter | 64800 | Europa | 508,336 | tested
+Jupiter | 64800 | Ganymede | 460,340 | tested
+Jupiter | 64800 | Callisto | 482,397 | tested
+Jupiter | 86400 | Io | 626,277 | tested
+Jupiter | 86400 | Europa | 563,313 | tested
+Jupiter | 86400 | Ganymede | 436,354 | tested
+Jupiter | 86400 | Callisto | 540,371 | tested
+Saturn | 0 | Mimas | 567,296 | tested
+Saturn | 0 | Enceladus | 587,301 | tested
+Saturn | 0 | Tethys | 588,283 | tested
+Saturn | 0 | Dione | 614,293 | tested
+Saturn | 0 | Rhea | 619,305 | tested
+Saturn | 0 | Titan | 570,344 | tested
+Saturn | 0 | Iapetus | 882,394 | tested
+Saturn | 21600 | Mimas | 591,298 | tested
+Saturn | 21600 | Enceladus | 601,294 | tested
+Saturn | 21600 | Tethys | 567,283 | tested
+Saturn | 21600 | Dione | 608,286 | tested
+Saturn | 21600 | Rhea | 626,299 | tested
+Saturn | 21600 | Titan | 582,344 | tested
+Saturn | 21600 | Iapetus | 880,390 | tested
+Saturn | 43200 | Mimas | 591,288 | tested
+Saturn | 43200 | Enceladus | 590,285 | tested
+Saturn | 43200 | Tethys | 554,290 | tested
+Saturn | 43200 | Dione | 593,281 | tested
+Saturn | 43200 | Rhea | 627,293 | tested
+Saturn | 43200 | Titan | 594,344 | tested
+Saturn | 43200 | Iapetus | 879,386 | tested
+Saturn | 64800 | Mimas | 567,289 | tested
+Saturn | 64800 | Enceladus | 567,286 | tested
+Saturn | 64800 | Tethys | 558,298 | tested
+Saturn | 64800 | Dione | 575,280 | tested
+Saturn | 64800 | Rhea | 623,287 | tested
+Saturn | 64800 | Titan | 607,344 | tested
+Saturn | 64800 | Iapetus | 877,382 | tested
+Saturn | 86400 | Mimas | 571,298 | tested
+Saturn | 86400 | Enceladus | 559,294 | tested
+Saturn | 86400 | Tethys | 576,303 | tested
+Saturn | 86400 | Dione | 558,282 | tested
+Saturn | 86400 | Rhea | 614,281 | tested
+Saturn | 86400 | Titan | 618,342 | tested
+Saturn | 86400 | Iapetus | 876,378 | tested
+--- console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:8932/favicon.ico","error Error: Unavailable: satellites-599.json\n    at get (http://127.0.0.1:8932/instrumented/explorer.js?v=sat3:42:65)\n    at async http://127.0.0.1:8932/instrumented/explorer.js?v=sat3:53:103\n    at async Promise.all (index 1)\n    at async start (http://127.0.0.1:8932/instrumented/explorer.js?v=sat3:53:34)","error Error: Incompatible satellites of Jupiter\n    at satelliteTracks (http://127.0.0.1:8932/instrumented/mars.js?v=sat2:70:14)\n    at http://127.0.0.1:8932/instrumented/mars.js?v=sat2:90:25\n    at Array.map (<anonymous>)\n    at planetSystems (http://127.0.0.1:8932/instrumented/mars.js?v=sat2:83:19)\n    at start (http://127.0.0.1:8932/instrumented/explorer.js?v=sat3:54:18)","error Error: Incompatible satellites of Jupiter\n    at satelliteTracks (http://127.0.0.1:8932/instrumented/mars.js?v=sat2:70:14)\n    at http://127.0.0.1:8932/instrumented/mars.js?v=sat2:90:25\n    at Array.map (<anonymous>)\n    at planetSystems (http://127.0.0.1:8932/instrumented/mars.js?v=sat2:83:19)\n    at start (http://127.0.0.1:8932/instrumented/explorer.js?v=sat3:54:18)","error Error: Incompatible satellites of Jupiter\n    at satelliteTracks (http://127.0.0.1:8932/instrumented/mars.js?v=sat2:70:14)\n    at http://127.0.0.1:8932/instrumented/mars.js?v=sat2:90:25\n    at Array.map (<anonymous>)\n    at planetSystems (http://127.0.0.1:8932/instrumented/mars.js?v=sat2:83:19)\n    at start (http://127.0.0.1:8932/instrumented/explorer.js?v=sat3:54:18)","error Error: Incompatible orientation grid or reference frame\n    at orientationSampler (http://127.0.0.1:8932/instrumented/orientation.js?v=sat2:98:9)\n    at start (http://127.0.0.1:8932/instrumented/explorer.js?v=sat3:58:21)"] http>=400 [[404,"http://127.0.0.1:8932/favicon.ico"]]

@@ -1,0 +1,8 @@
+f3-behind-899 | satellites-playback 2x | FAIL Triton marker/planet 62
+marker-13.8 | satellites-playback 2x | FAIL Europa,Ganymede,Callisto marker/trail 0
+marker-13.8 | playback 2x | FAIL Error: Phobos missing ring
+f4-pole-fixed | ephemeris 2x | FAIL Incompatible orientation of Mimas
+f4-pole-loose | ephemeris 2x | FAIL Mimas accepts a neighboring week: 0 of 24 refused
+f5-trail-day0 | clock 2x | FAIL Callisto marker and trail at 266400
+f5-trail-stale | clock 2x | FAIL Now: 2026-12-29 86399 60:01:10, expected 216070
+f5-trail-next | ephemeris 2x | FAIL Trail of 199 on day 1 at 0

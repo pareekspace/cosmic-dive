@@ -1,0 +1,166 @@
+{
+  "epoch": "2026-12-29 00:00 TDB",
+  "frame": "ICRF",
+  "center": "Sun",
+  "bodies": [
+    {
+      "name": "Earth",
+      "id": 399,
+      "km": [
+        -17643370.3117411,
+        134003549.7916876,
+        58087965.70186495
+      ],
+      "kms": [
+        -30.05398195500844,
+        -3.371670083753155,
+        -1.46019906087687
+      ],
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=399&EPHEM_TYPE=VECTORS&CENTER=500@10&TLIST=2461403.5&REF_PLANE=FRAME&OUT_UNITS=KM-S&CSV_FORMAT=YES&VEC_TABLE=2",
+      "sha256": "b54a9cb7913cd87bb8538e1cdcf0182db0eee0cdc4cd0832a15a9f8ee9a89928"
+    },
+    {
+      "name": "Moon",
+      "id": 301,
+      "km": [
+        -18004052.26917503,
+        134099586.2496005,
+        58114834.56125464
+      ],
+      "kms": [
+        -30.39358843046759,
+        -4.241858237019837,
+        -1.934100043611995
+      ],
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=301&EPHEM_TYPE=VECTORS&CENTER=500@10&TLIST=2461403.5&REF_PLANE=FRAME&OUT_UNITS=KM-S&CSV_FORMAT=YES&VEC_TABLE=2",
+      "sha256": "5501921196b5cd6f557c91e8cb0e533d2fbfd6e12d11919c2a2afe8829b4df7d"
+    },
+    {
+      "name": "Mercury",
+      "id": 199,
+      "km": [
+        223338.7293154282,
+        -61171401.80989265,
+        -32701225.62891647
+      ],
+      "kms": [
+        38.9424518922425,
+        3.769743213097557,
+        -2.022060124168129
+      ],
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=199&EPHEM_TYPE=VECTORS&CENTER=500@10&TLIST=2461403.5&REF_PLANE=FRAME&OUT_UNITS=KM-S&CSV_FORMAT=YES&VEC_TABLE=2",
+      "sha256": "2ef93e23d089f5b138b5019a985f63eb54cc0217a00f46831fd399c163e5b52b"
+    },
+    {
+      "name": "Venus",
+      "id": 299,
+      "km": [
+        -77995863.88066432,
+        65469298.05787066,
+        34394176.99531035
+      ],
+      "kms": [
+        -24.18828394418877,
+        -23.92941749398679,
+        -9.237390951737222
+      ],
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=299&EPHEM_TYPE=VECTORS&CENTER=500@10&TLIST=2461403.5&REF_PLANE=FRAME&OUT_UNITS=KM-S&CSV_FORMAT=YES&VEC_TABLE=2",
+      "sha256": "6ea89293570823c1c9f978b620be3063fb943f7015fb72d0d0c56fad9915bbe3"
+    },
+    {
+      "name": "Mars",
+      "id": 499,
+      "km": [
+        -148520641.4924265,
+        176772173.5258736,
+        85086847.25630288
+      ],
+      "kms": [
+        -18.3982675100712,
+        -11.60642722290443,
+        -4.827427013284281
+      ],
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=499&EPHEM_TYPE=VECTORS&CENTER=500@10&TLIST=2461403.5&REF_PLANE=FRAME&OUT_UNITS=KM-S&CSV_FORMAT=YES&VEC_TABLE=2",
+      "sha256": "f3bc7e00edd3b7f6870dcd0f9e7d6495a825d6828094437b55333f155ef657da"
+    },
+    {
+      "name": "Jupiter",
+      "id": 599,
+      "km": [
+        -594803674.526073,
+        483687815.4130326,
+        221800519.6281246
+      ],
+      "kms": [
+        -8.870649297950939,
+        -8.476450151396028,
+        -3.41728335546135
+      ],
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=599&EPHEM_TYPE=VECTORS&CENTER=500@10&TLIST=2461403.5&REF_PLANE=FRAME&OUT_UNITS=KM-S&CSV_FORMAT=YES&VEC_TABLE=2",
+      "sha256": "3a7e6b1666d05cbffb9b3a6fae65527f25f9d15cb95477b96ca7ea4e59d47c10"
+    },
+    {
+      "name": "Saturn",
+      "id": 699,
+      "km": [
+        1365180601.563913,
+        332828226.8144343,
+        78677867.13633849
+      ],
+      "kms": [
+        -2.848137294552602,
+        8.601707181791538,
+        3.674964420979101
+      ],
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=699&EPHEM_TYPE=VECTORS&CENTER=500@10&TLIST=2461403.5&REF_PLANE=FRAME&OUT_UNITS=KM-S&CSV_FORMAT=YES&VEC_TABLE=2",
+      "sha256": "11f3b141246bd553784ba9c7b08ca498ffc40e9dde42f4ff39b3b123280b7274"
+    },
+    {
+      "name": "Uranus",
+      "id": 799,
+      "km": [
+        1288830995.512115,
+        2392382989.118375,
+        1029553898.851703
+      ],
+      "kms": [
+        -6.163475896282059,
+        2.43936065127024,
+        1.155542597460637
+      ],
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=799&EPHEM_TYPE=VECTORS&CENTER=500@10&TLIST=2461403.5&REF_PLANE=FRAME&OUT_UNITS=KM-S&CSV_FORMAT=YES&VEC_TABLE=2",
+      "sha256": "5a9e2f1d93b15dc1d0815e46b40e1356cb4d4f67add59d6c8d0fa544dc138647"
+    },
+    {
+      "name": "Neptune",
+      "id": 899,
+      "km": [
+        4461163464.218821,
+        270848533.8608747,
+        -202005.9007491803
+      ],
+      "kms": [
+        -0.3461024464065213,
+        5.0455448152027,
+        2.073741696085999
+      ],
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=899&EPHEM_TYPE=VECTORS&CENTER=500@10&TLIST=2461403.5&REF_PLANE=FRAME&OUT_UNITS=KM-S&CSV_FORMAT=YES&VEC_TABLE=2",
+      "sha256": "afb11cf49fb0af55590e0aaeefa94b66ace9d7c1d2bfc15fd793bd8e3e962c45"
+    },
+    {
+      "name": "Sun",
+      "id": 10,
+      "km": [
+        0,
+        0,
+        0
+      ],
+      "kms": [
+        0,
+        0,
+        0
+      ],
+      "origin": true
+    }
+  ]
+}

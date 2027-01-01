@@ -1,0 +1,5 @@
+manifest 3e9d6c385d55781496c4e17dae78fe25b717553b67bd5e59e6586f0789c07b54 709
+changed ['EXPLORER.md', 'public/explorer.css', 'public/explorer.js', 'public/index.html', 'public/load.js', 'public/verify-weeks.js', 'tasks/SS-07/candidate.rb']
+candidate 709 mismatch []
+SS-06B public 326 mismatch []
+SS-05C public 296 mismatch []

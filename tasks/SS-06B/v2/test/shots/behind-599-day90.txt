@@ -1,0 +1,2 @@
+Jupiter 2027-03-29 hidden behind the planet 135 {"Io":17,"Ganymede":72,"Europa":46}, shown elsewhere 1414, skipped 179, picks through the disk 8, disagreements 0
+RESULT PASS

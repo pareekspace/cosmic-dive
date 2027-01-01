@@ -1,0 +1,82 @@
+{
+ "Earth": {
+  "distinct": 6,
+  "reversible": false,
+  "t1": 1200,
+  "paused": true,
+  "t2": 1800,
+  "moved": true,
+  "end": 86400,
+  "label": "Replay ×600",
+  "endSame": true,
+  "replayFrom": 0
+ },
+ "Moon": {
+  "distinct": 6,
+  "reversible": false,
+  "t1": 1200,
+  "paused": true,
+  "t2": 1800,
+  "moved": true,
+  "end": 86400,
+  "label": "Replay ×600",
+  "endSame": false,
+  "replayFrom": 0
+ },
+ "Mars": {
+  "distinct": 6,
+  "reversible": false,
+  "t1": 1200,
+  "paused": true,
+  "t2": 1800,
+  "moved": true,
+  "end": 86400,
+  "label": "Replay ×600",
+  "endSame": true,
+  "replayFrom": 0
+ },
+ "subEarth": {
+  "0": [
+   7.181,
+   2.671
+  ],
+  "43200": [
+   7.42,
+   3.388
+  ],
+  "86400": [
+   7.556,
+   4.047
+  ]
+ },
+ "unfocused": [
+  [
+   "Earth",
+   64800,
+   2.420724676266417e-8
+  ],
+  [
+   "Moon",
+   64800,
+   2.176321256541769e-8
+  ],
+  [
+   "Mars",
+   64800,
+   2.0436962011594062e-8
+  ]
+ ],
+ "sameFrame": [
+  2,
+  2,
+  [
+   0.10848009586334229,
+   1.9847480058670044
+  ]
+ ],
+ "phobosDiff": {
+  "insidePhobos": 605,
+  "elsewhere": 135246,
+  "PR": 458.7520262902411
+ }
+}

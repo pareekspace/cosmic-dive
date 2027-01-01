@@ -1,0 +1,4 @@
+(async()=>{let raf=0;const k=()=>{raf++;requestAnimationFrame(k)};requestAnimationFrame(k);const $=i=>document.getElementById(i);
+const ok=()=>$('status').hidden&&document.querySelectorAll('nav button').length===12&&$('ruler').innerText.trim()!=='';
+while(!ok()&&performance.now()<30000)await new Promise(r=>setTimeout(r,50));const g=$('space').getContext('webgl2');
+return {ok:ok(),ms:Math.round(performance.now()),nav:document.querySelectorAll('nav button').length,clock:$('clock').textContent,statusHidden:$('status').hidden,status:$('status').textContent,ruler:$('ruler').innerText.trim(),ownFrames:raf,vis:document.visibilityState,focus:document.hasFocus(),port:location.port,lastResource:Math.round(Math.max(...performance.getEntriesByType('resource').map(e=>e.responseEnd))),gl:g.getError(),lost:g.isContextLost()}})()

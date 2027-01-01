@@ -1,0 +1,1 @@
+concurrent port 18992: 120 of 120 started, 0 failed; 5 loads lost a connection, 10 files {"dr4/points#.txt":1,"maps/2k_venus_atmosphere.jpg":1,"maps/8k_earth_daymap.jpg":1,"maps/2k_moon.jpg":1,"maps/2k_earth_clouds.jpg":1,"maps/rings.png":1,"maps/2k_saturn.jpg":2,"maps/2k_uranus.jpg":2}; slowest start 1455 ms []

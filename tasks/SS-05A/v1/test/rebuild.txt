@@ -1,0 +1,4 @@
+exit 0
+public/satellites-599.json identical
+public/check-satellites-599.json identical
+public/maps/neutral.png identical

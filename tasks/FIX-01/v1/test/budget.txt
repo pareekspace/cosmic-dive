@@ -1,0 +1,12 @@
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 | HTTP cache disabled | 1280x800 at 2x
+week load ms: n 65, median 4.000, p95 6.100, max 12.600, limit 50 ok
+uncached seek ms: n 60, median 4.500, p95 4.900, max 5.700, limit 150 ok
+sampling ms per frame (batches of 20): n 200, median 0.020, p95 0.025, max 0.030, limit 0.5 ok
+ephemeris files by startup [["manifest.json",45958],["week-00.bin",1219888]]
+manifest and week 0 bytes 1265846 limit 1500000 ok
+startup ms, fresh profile: n 8, median 530.800, p95 567.100, max 567.100, limit 3000 ok
+Earth frame ms across the seam of 9 Feb: n 600, median 33.300, p95 33.400, max 33.500, limit 20 MISSED
+Saturn frame ms across the seam of 9 Feb: n 600, median 33.300, p95 33.400, max 33.500, limit 20 MISSED
+Jupiter frame ms across the seam of 9 Feb: n 600, median 33.300, p95 33.400, max 33.500, limit 20 MISSED
+JS heap bytes 39472171 limit 150000000 ok
+RESULT FAIL 3

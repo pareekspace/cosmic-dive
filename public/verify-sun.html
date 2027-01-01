@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>Independent Mars vectors</title><pre>Running…</pre>
+<script type="module">
+import {openWeek,mathOf,json,stats} from './verify-tools.js?v=week1';
+const report=document.querySelector('pre');
+try{
+ const {sample,week,track}=await openWeek(await mathOf()),ref=await json('check-sun.json');
+ if(ref.center!==10||ref.units!=='km'||ref.frame!==week.frame||ref.epochJD_TDB!==week.epochJD_TDB||
+  ref.references.map(r=>r.id).join()!=='499,401,402')throw Error('Incompatible reference');
+ const meters=v=>{const {n,max,rms}=stats(v);return {n,max_m:max,rms_m:rms}};
+ const results=ref.references.map(({id,name,xyz})=>{
+  if(xyz.length!==481)throw Error(name+' coverage');
+  const {step}=track(id),errors=xyz.map((row,i)=>{
+   const predicted=sample(i*ref.step).positions.get(id);
+   return 1000*Math.hypot(...predicted.map((v,k)=>v-row[k]));
+  });
+  const withheld=meters(errors.filter((_,i)=>i*ref.step%step!==0));
+  const knots=meters(errors.filter((_,i)=>i*ref.step%step===0));
+  const endpoints=meters([errors[0],errors.at(-1)]);
+  const pass=knots.n>8&&withheld.n>=432&&knots.max_m<.001&&withheld.max_m<({499:.001,401:20,402:.2})[id];
+  if(!pass)throw Error(name+' '+JSON.stringify({withheld,knots}));
+  return {name,pass,withheld,knots,endpoints,all:meters(errors)};
+ });
+ report.textContent='PASS\n'+JSON.stringify(results,null,2);
+}catch(e){report.textContent='FAIL '+e;throw e}
+</script>

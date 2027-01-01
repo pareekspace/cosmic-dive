@@ -1,0 +1,6 @@
+plain field, typing on in the year part: 2027-12-29
+typing on as the old script: {"field":"2027-12-29","credit":"JPL HORIZONS  /  28 DEC 2026 23:58:50 UTC","status":"Loading 21 Feb 2027…"} | after loading {"field":"2027-12-29","credit":"JPL HORIZONS  /  20 FEB 2027 23:58:50 UTC","status":""}
+back to the day part first: {"field":"2027-03-25","credit":"JPL HORIZONS  /  28 DEC 2026 23:58:50 UTC","status":"Loading 21 Feb 2027…"} | after loading {"field":"2027-03-25","credit":"JPL HORIZONS  /  20 FEB 2027 23:58:50 UTC","status":""}
+Enter {"field":"2027-03-25","credit":"JPL HORIZONS  /  24 MAR 2027 23:58:50 UTC","status":""}
+GL errors [] | console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18702/favicon.ico"] | requests 161 refused or remote [[404,"http://127.0.0.1:18702/favicon.ico"]]
+checks 9 RESULT PASS

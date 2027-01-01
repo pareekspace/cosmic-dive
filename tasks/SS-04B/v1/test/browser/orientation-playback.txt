@@ -1,0 +1,20 @@
+http://127.0.0.1:8765/verify-orientation-playback.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 3.2 s
+Running…
+Earth: pole 0.15° from ICRF north, turns forward
+Moon: pole 22.25° from ICRF north, turns forward
+Mars: pole 37.13° from ICRF north, turns forward
+Mercury: pole 28.59° from ICRF north, turns forward
+Venus: pole 22.84° from ICRF north, turns backward
+Jupiter: pole 25.50° from ICRF north, turns forward
+Saturn: pole 6.46° from ICRF north, turns forward
+Uranus: pole 105.17° from ICRF north, turns backward
+Neptune: pole 47.04° from ICRF north, turns forward
+GPU matrices equal the production sampler in float32; at most 0.0080 arcsec from Horizons
+Forward and backward scrub, play, pause, resume and endpoint PASS
+91 sphere draws, trails, labels and picks identical with rotation switched off; other bodies unrotated PASS
+Saturn ring and map poles agree to 0.0020° PASS
+Map edge at 180°, levels of 765: Mercury 3.5 (elsewhere 5.5, t = 0, sun -0.23), Venus 4.2 (elsewhere 5.0, t = 0, sun -0.84), Jupiter 1.9 (elsewhere 16.2, t = 43200, sun 1.00), Saturn 11.4 (elsewhere 5.8, t = 46080, sun 0.99), Uranus 0.0 (elsewhere 0.1, t = 23040, sun 0.72), Neptune 0.1 (elsewhere 0.2, t = 74160, sun 0.98)
+FAIL Error: Visible map edge
+    at check (http://127.0.0.1:8765/verify-orientation-playback.js:6:41)
+    at run (http://127.0.0.1:8765/verify-orientation-playback.js:425:2)
+--- console ["error Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8765/favicon.ico","error Error: Visible map edge\n    at check (http://127.0.0.1:8765/verify-orientation-playback.js:6:41)\n    at run (http://127.0.0.1:8765/verify-orientation-playback.js:425:2)"] http>=400 [[404,"http://127.0.0.1:8765/favicon.ico"]]

@@ -1,0 +1,7 @@
+run 1, steady view, playing x600: 648 frames | interval ms p95 16.70 p99 16.80 max 16.80 | script ms p95 1.20 max 3.40 | GPU ms, whole part, p95 3.57 max 3.86
+run 1, week seams at x86400: 305 frames around 5 seams | interval ms p95 16.70 p99 16.80 max 16.80 | script ms p95 1.00 max 2.00 | GPU ms, whole part, p95 3.07 max 3.61
+run 2, steady view, playing x600: 648 frames | interval ms p95 16.70 p99 16.80 max 16.80 | script ms p95 1.20 max 5.00 | GPU ms, whole part, p95 3.59 max 3.72
+run 2, week seams at x86400: 305 frames around 5 seams | interval ms p95 16.70 p99 16.80 max 16.80 | script ms p95 1.00 max 2.20 | GPU ms, whole part, p95 3.08 max 3.73
+run 3, steady view, playing x600: 648 frames | interval ms p95 16.70 p99 16.80 max 16.80 | script ms p95 1.20 max 5.80 | GPU ms, whole part, p95 3.59 max 3.71
+run 3, week seams at x86400: 305 frames around 5 seams | interval ms p95 16.80 p99 16.80 max 16.80 | script ms p95 1.00 max 2.10 | GPU ms, whole part, p95 3.10 max 3.66
+checks 15 RESULT PASS

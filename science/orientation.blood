@@ -1,0 +1,46 @@
+namespace science
+
+/// Unit quaternion x, y, z, w for the rotation v' = q v q*.
+@derive(Copy)
+pub struct Quaternion { pub x: f64, pub y: f64, pub z: f64, pub w: f64 }
+
+/// Constant-rate rotation from a (t = 0) to b (t = 1) along the shorter arc.
+/// Inputs are unit quaternions; q and -q are the same orientation.
+pub fn slerp(a: Quaternion, b: Quaternion, t: f64) -> Quaternion {
+    let s = if a.x*b.x + a.y*b.y + a.z*b.z + a.w*b.w < 0.0 { -1.0 } else { 1.0 }
+    let dx = s*b.x - a.x
+    let dy = s*b.y - a.y
+    let dz = s*b.z - a.z
+    let dw = s*b.w - a.w
+    // Half the chord. Unlike acos of the dot product, exact for tiny angles.
+    let half = 0.5 * std.f64.sqrt(dx*dx + dy*dy + dz*dz + dw*dw)
+    let angle = 2.0 * std.f64.asin(if half < 1.0 { half } else { 1.0 })
+    let u = 1.0 - t
+    let v = t
+    // Below 1e-8 rad the linear weights are the same in f64.
+    if angle > 0.00000001 {
+        let k = std.f64.sin(angle)
+        u = std.f64.sin((1.0-t)*angle) / k
+        v = std.f64.sin(t*angle) / k
+    }
+    v = v * s
+    let x = u*a.x + v*b.x
+    let y = u*a.y + v*b.y
+    let z = u*a.z + v*b.z
+    let w = u*a.w + v*b.w
+    let n = 1.0 / std.f64.sqrt(x*x + y*y + z*z + w*w)
+    Quaternion { x: x*n, y: y*n, z: z*n, w: w*n }
+}
+
+/// Element 3*row + column of the matrix M with M v = q v q*.
+pub fn matrix_element(q: Quaternion, element: u32) -> f64 {
+    if element == 0 { return 1.0 - 2.0*(q.y*q.y + q.z*q.z) }
+    if element == 1 { return 2.0*(q.x*q.y - q.w*q.z) }
+    if element == 2 { return 2.0*(q.x*q.z + q.w*q.y) }
+    if element == 3 { return 2.0*(q.x*q.y + q.w*q.z) }
+    if element == 4 { return 1.0 - 2.0*(q.x*q.x + q.z*q.z) }
+    if element == 5 { return 2.0*(q.y*q.z - q.w*q.x) }
+    if element == 6 { return 2.0*(q.x*q.z - q.w*q.y) }
+    if element == 7 { return 2.0*(q.y*q.z + q.w*q.x) }
+    1.0 - 2.0*(q.x*q.x + q.y*q.y)
+}

@@ -1,0 +1,7 @@
+catalog before the error: message stays, retry clears it
+after recovery by Play the line says: "Unavailable: dr4/info18.txt. Reload the page to try again."
+catalog during the error: message stays, another date clears it
+catalog after recovery: nothing left on screen
+failed catalog, after the week arrived: "Unavailable: dr4/points19.txt. Reload the page to try again."
+errors in turn, then clear
+checks 32 RESULT PASS

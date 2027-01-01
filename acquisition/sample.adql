@@ -1,0 +1,16 @@
+SELECT TOP 100000 source_id, designation, solution_id, random_index, ref_epoch,
+ ra, ra_error, dec, dec_error, parallax, parallax_error, parallax_over_error,
+ pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error,
+ phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,
+ phot_g_mean_flux, phot_g_mean_flux_error, phot_bp_mean_flux, phot_bp_mean_flux_error,
+ phot_rp_mean_flux, phot_rp_mean_flux_error, ruwe, unreliable_astrometry,
+ unreliable_g_photometry, blended, tentative_parallax_bias, astrometry_origin,
+ colour_origin, g_photometry_origin, astrometric_params, visibility_periods_used,
+ ra_dec_corr, ra_parallax_corr, dec_parallax_corr
+FROM gaiadr4.gaia_source
+WHERE parallax >= 2 AND parallax_over_error >= 20 AND parallax_error > 0
+ AND ruwe < 1.4 AND visibility_periods_used >= 12
+ AND unreliable_astrometry = 'false' AND unreliable_g_photometry = 'false'
+ AND phot_g_mean_flux_over_error >= 20 AND phot_bp_mean_flux_over_error >= 10
+ AND phot_rp_mean_flux_over_error >= 10 AND bp_rp IS NOT NULL
+ AND phot_g_mean_mag IS NOT NULL AND phot_bp_mean_mag IS NOT NULL AND phot_rp_mean_mag IS NOT NULL

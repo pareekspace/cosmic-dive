@@ -1,0 +1,7 @@
+Package {
+ name: "explorer"
+ entry: "explorer.root"
+ deps: [Dep { name: "science" }]
+ caps: []
+ ffi: Ffi { symbols: ["sky_*"] }
+}

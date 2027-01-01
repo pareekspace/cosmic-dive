@@ -1,0 +1,2 @@
+negative cases 240 failures ["ACCEPTED Moon 1 percent rate error"]
+known limit of shape checks: Earth longitude +180: accepted; Moon longitude +180: accepted; Mars longitude +180: accepted; Mercury longitude +180: accepted; Venus longitude +180: accepted; Jupiter longitude +180: accepted; Saturn longitude +180: accepted; Uranus longitude +180: accepted; Neptune longitude +180: accepted

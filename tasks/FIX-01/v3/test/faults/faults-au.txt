@@ -1,0 +1,5 @@
+w-trail-mars-s6 | weeks 2x | FAIL trail of Phobos at 7599000 s, point 0: 438.1,260.1, expected 427.51657045151603,294.38575085004743
+w-trail-earth-s0 | weeks 2x | FAIL trail of Moon at 3911400 s, point 0: 632.8,382.1, expected 334.86231440338304,205.33912853286205
+w-trail-earth-s6 | weeks 2x | FAIL trail of Moon at 7599000 s, point 0: 307.9,316, expected 580.8828191264844,435.96593281634694
+w-trail-jupiter-s0 | weeks 2x | FAIL trail of Io at 3911400 s, point 0: 478.8,216.7, expected 408.11247646610474,301.34374265729525
+w-trail-jupiter-s6 | weeks 2x | FAIL trail of Io at 7599000 s, point 0: 466.8,218.2, expected 469.3358256189305,366.61369683118255

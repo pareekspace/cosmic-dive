@@ -1,0 +1,44 @@
+{
+ "note": "Old copy also differs at this level: camera easing remainder, not orientation",
+ "r4": {
+  "Earth": {
+   "orientationBitIdentical": true,
+   "cameraDrift": 1.1920928955078125e-7,
+   "maxPixelStep": 165,
+   "pixelsChanged": [
+    343,
+    221,
+    163,
+    7,
+    0,
+    0
+   ]
+  },
+  "Moon": {
+   "orientationBitIdentical": true,
+   "cameraDrift": 1.7136335372924805e-7,
+   "maxPixelStep": 141,
+   "pixelsChanged": [
+    161,
+    97,
+    87,
+    76,
+    77,
+    1
+   ]
+  },
+  "Mars": {
+   "orientationBitIdentical": true,
+   "cameraDrift": 3.129243850708008e-7,
+   "maxPixelStep": 163,
+   "pixelsChanged": [
+    26,
+    13,
+    9,
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}

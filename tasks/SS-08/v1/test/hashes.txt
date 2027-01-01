@@ -1,0 +1,5 @@
+manifest fb5611521d7fffa17e0ae261460972aa11ad3bd97b417bc30a388953aae823a9 709
+changed ['EXPLORER.md', 'public/ephemeris.js', 'public/explorer.css', 'public/explorer.js', 'public/index.html', 'public/load.js', 'public/renderer.js', 'public/verify-clock.js', 'public/verify-ephemeris.js', 'public/verify-loading.js', 'public/verify-planets-playback.js', 'public/verify-playback.js', 'public/verify-weeks.js', 'tasks/SS-08/candidate.rb']
+candidate 709 mismatch []
+SS-06B public 326 mismatch []
+SS-05C public 296 mismatch []

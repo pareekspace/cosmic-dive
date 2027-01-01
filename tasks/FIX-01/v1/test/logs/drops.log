@@ -1,0 +1,23 @@
+map lost four times: Could not load maps/2k_mars.jpg: the connection failed. Reload the page to try again.
+ring lost four times: Could not load maps/rings.png: the connection failed. Reload the page to try again.
+Gaia lost four times: Could not load dr4/points3.txt: the connection failed. Reload the page to try again.
+WASM lost four times: Could not load sky.wasm?v=orient1: the connection failed. Reload the page to try again.
+horizons lost four times: Could not load horizons.json: the connection failed. Reload the page to try again.
+manifest lost four times: Could not load ephemeris/manifest.json: the connection failed. Reload the page to try again.
+manifest damaged: The ephemeris manifest is damaged or from another version. Reload the page to try again.
+week lost four times: Could not load ephemeris/week-00.bin: the connection failed. Reload the page to try again.
+week damaged: week-00.bin is damaged. Reload the page to try again.
+explorer.js always lost: Could not load explorer.js: the connection failed. Reload the page to try again.
+load.js always lost: Could not load load.js: the connection failed. Reload the page to try again.
+renderer.js always lost: Could not load renderer.js: the connection failed. Reload the page to try again.
+sha256.js always lost: Could not load sha256.js: the connection failed. Reload the page to try again.
+explorer.css always lost: Could not load explorer.css: the connection failed. Reload the page to try again.
+storage blocked: pages 1 Could not load explorer.js: the connection failed. Reload the page to try again.
+storage full (5120 K characters): 1 pages in 15 s, 1 in 20 s; Could not load explorer.js: the connection failed. Reload the page to try again.
+stalled maps/2k_mars.jpg {"on":true,"text":"Timed out loading maps/2k_mars.jpg: nothing arrived for 10 seconds. Reload the page to try again.","ruler":"","date":"2026-12-29"}
+stalled ephemeris/week-00.bin {"on":true,"text":"Timed out loading ephemeris/week-00.bin: nothing arrived for 10 seconds. Reload the page to try again.","ruler":"","date":"2026-12-29"}
+stalled dr4/points3.txt {"on":true,"text":"Timed out loading dr4/points3.txt: nothing arrived for 10 seconds. Reload the page to try again.","ruler":"2,000 km","date":"2026-12-29"}
+stalled explorer.js {"on":true,"text":"Timed out loading the explorer script or style. Reload the page to try again.","ruler":"","date":"2026-12-29"}
+stalled explorer.css {"on":true,"text":"Timed out loading the explorer script or style. Reload the page to try again.","ruler":"","date":"2026-12-29"}
+textures: SS-09 v2 15 uploads, 15 different; candidate 15 uploads, 15 different; same pixels 15
+checks 107 RESULT PASS

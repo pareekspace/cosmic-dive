@@ -1,0 +1,60 @@
+phone {"width":390,"height":844,"deviceScaleFactor":3,"mobile":true} title Earth clock 2026-12-29 00:00:00
+Proxima facts: From origin4.2 ly · 1.30 pc G magnitude9.022176
+Proxima details: Gaia DR4 | Gaia DR4 5853498713190525696 · ICRS · epoch J2017.5 | RA 217.38888872823364° ± 0.004898208 mas / Dec -62.67575450923386° ± 0.0068012658 mas | Parallax 768.0238494578335 ± 0.010181011 mas / RUWE 1.0071503 | G 9.022176 BP 11.397657 RP 7.5878515 BP−RP 3.8098059 mag | μα* -3781.8649428218278 ± 0.0034494952 μδ 769.617705503196 ± 0.0045862617 mas/yr | Radial velocity (km/s): -20.89489 ± 0.17456084 | Open 3D atlas ↗
+ruler on the route: [["Earth","5,000 km"],["Solar system","20 AU"],["Nearby stars","5 ly"],["Proxima","500 AU"],["Earth","5,000 km"]]
+  Mercury    Mean radius2,439.4 km From Sun0.464 AU (raw 0.464 AU) | ruler 2,000 km
+  Venus      Mean radius6,051.8 km From Sun0.718 AU (raw 0.718 AU) | ruler 5,000 km
+  Earth      Mean radius6,371 km From Sun0.983 AU (raw 0.983 AU) | ruler 5,000 km
+  Moon       Mean radius1,737.5 km From Earth374,214.4 km  | ruler 1,000 km
+  Mars       Mean radius3,389.5 km From Sun1.645 AU (raw 1.645 AU) | ruler 20,000 km
+  Phobos     Volume radius11.1 km ParentMars  | ruler 5 km
+  Deimos     Volume radius6.2 km ParentMars  | ruler 2 km
+  Jupiter    Mean radius69,911 km From Sun5.335 AU (raw 5.335 AU) | ruler 50,000 km
+  Io         Volume radius1,821.5 km ParentJupiter  | ruler 1,000 km
+  Europa     Volume radius1,560.8 km ParentJupiter  | ruler 1,000 km
+  Ganymede   Mean radius2,631.2 km ParentJupiter  | ruler 2,000 km
+  Callisto   Mean radius2,410.3 km ParentJupiter  | ruler 2,000 km
+  Saturn     Mean radius58,232 km From Sun9.408 AU (raw 9.408 AU) | ruler 100,000 km
+  Mimas      Volume radius198.2 km ParentSaturn  | ruler 100 km
+  Enceladus  Volume radius252.1 km ParentSaturn  | ruler 200 km
+  Tethys     Volume radius531 km ParentSaturn  | ruler 200 km
+  Dione      Volume radius561.4 km ParentSaturn  | ruler 500 km
+  Rhea       Volume radius763.5 km ParentSaturn  | ruler 500 km
+  Titan      Volume radius2,574.8 km ParentSaturn  | ruler 2,000 km
+  Iapetus    Volume radius734.3 km ParentSaturn  | ruler 500 km
+  Uranus     Mean radius25,362 km From Sun19.425 AU (raw 19.425 AU) | ruler 20,000 km
+  Miranda    Volume radius235.8 km ParentUranus  | ruler 200 km
+  Ariel      Volume radius578.9 km ParentUranus  | ruler 500 km
+  Umbriel    Mean radius584.7 km ParentUranus  | ruler 500 km
+  Titania    Mean radius788.9 km ParentUranus  | ruler 500 km
+  Oberon     Mean radius761.4 km ParentUranus  | ruler 500 km
+  Neptune    Mean radius24,622 km From Sun29.876 AU (raw 29.876 AU) | ruler 20,000 km
+  Triton     Mean radius1,352.6 km ParentNeptune  | ruler 1,000 km
+  Nereid     Mean radius170 km ParentNeptune  | ruler 100 km
+301 finds the Moon
+Saturn details: Saturn | JPL Horizons · 699 · Target: sat441l · Sun: DE441 | 2026-12-29 00:00:00 TDB · 28 Dec 2026 23:58:50 UTC (assumes no new leap second) · geometric ICRF | Sun-centered XYZ (km) | 1,365,180,601.6 · 332,828,226.8 · 78,677,867.1 | Local trails cover the TDB day 29 Dec 2026, including paths behind the planet. Zoom out beyond 9 million km for its heliocentric arc over the same day. Marker rings are not physical disks and stay visible through Saturn’s rings. | Zoom out and drag to see more of a w
+Moon details: Moon | JPL Horizons · 301 · Target: DE441 · Earth: DE441 | 2026-12-29 00:00:00 TDB · 28 Dec 2026 23:58:50 UTC (assumes no new leap second) · geometric ICRF | Earth-centered XYZ (km) | -360,682 · 96,036.5 · 26,868.9 | Sun-centered XYZ (km) | -18,004,052.3 · 134,099,586.2 · 58,114,834.6 | Local trails cover the TDB day 29 Dec 2026, including paths behind the planet. Zoom out from the planet for its heliocentric arc. Marker rings are not physical disks. | Zoom out and drag to see more of a wide orb
+Titan details: Titan | JPL Horizons · 606 · Target: sat441l · Saturn: sat441l | 2026-12-29 00:00:00 TDB · 28 Dec 2026 23:58:50 UTC (assumes no new leap second) · geometric ICRF | Saturn-centered XYZ (km) | -784,360.7 · -948,191 · 133,081.7 | Sun-centered XYZ (km) | 1,364,396,240.9 · 331,880,035.8 · 78,810,948.9 | Local trails cover the TDB day 29 Dec 2026, including paths behind the planet. Zoom out from the planet for its heliocentric arc. Marker rings are not physical disks and stay visible through Saturn’s 
+Earth details: Earth | JPL Horizons · 399 · Target: DE441 · Sun: DE441 | 2026-12-29 00:00:00 TDB · 28 Dec 2026 23:58:50 UTC (assumes no new leap second) · geometric ICRF | Sun-centered XYZ (km) | -17,643,370.3 · 134,003,549.8 · 58,087,965.7 | Local trails cover the TDB day 29 Dec 2026, including paths behind the planet. Zoom out beyond 2 million km for its heliocentric arc over the same day. Marker rings are not physical disks. | Zoom out and drag to see more of a wide orbit. Search for a moon to center it. Ad
+Phobos details: Phobos | JPL Horizons · 401 · Target: mar099 · Mars: mar099 | 2026-12-29 00:00:00 TDB · 28 Dec 2026 23:58:50 UTC (assumes no new leap second) · geometric ICRF | Mars-centered XYZ (km) | 3,174.3 · -7,148 · -5,234.3 | Sun-centered XYZ (km) | -148,517,467.2 · 176,765,025.5 · 85,081,613 | Local trails cover the TDB day 29 Dec 2026, including paths behind the planet. Zoom out from the planet for its heliocentric arc. Marker rings are not physical disks. | Zoom out and drag to see more of a wide orbit
+Nereid details: Nereid | JPL Horizons · 802 · Target: nep098_merged · Neptune: nep098_merged | 2026-12-29 00:00:00 TDB · 28 Dec 2026 23:58:50 UTC (assumes no new leap second) · geometric ICRF | Neptune-centered XYZ (km) | -1,861,190.3 · -225,810 · -236,573.4 | Sun-centered XYZ (km) | 4,459,302,273.9 · 270,622,723.8 · -438,579.3 | Local trails cover the TDB day 29 Dec 2026, including paths behind the planet. Zoom out from the planet for its heliocentric arc. Marker rings are not physical disks. | Zoom out and dr
+speed x600 moved 1209 s in about 2 s
+speed x1 moved 2 s in about 2 s
+speed x60 moved 121 s in about 2 s
+speed x3600 moved 7200 s in about 2 s
+speed x86400 moved 174234 s in about 2 s
+slider clicked in the middle: 12:00:00
+day buttons 2026-12-31 12:00:00 > 2027-01-01 12:00:00 > 2026-12-31 12:00:00
+date typed 15 Feb 2027: 2027-02-15 clock 2027-02-15 12:00:00
+date outside: No data for 1 May 2028. Coverage: 29 Dec 2026 to 30 Mar 2027 00:00 TDB
+clock before the refused date 2027-02-15 12:00:00 , after leaving the field 2027-02-01 12:00:00
+Now: 2026-12-31 12:31:51 TDB; computer clock as TDB seconds 217911.2 shown 217911 | JPL HORIZONS / 31 DEC 2026 12:30:41 UTC
+end of coverage: 2027-03-29 24:00:00 | Replay ×600 | next disabled true
+typed 2027-03-29 but the field says 2027-03-09 - typing again
+played into the end from 2027-03-29 23:59:51 to 2027-03-29 24:00:00 | Replay ×60
+replay at 2026-12-29 00:00:27 | start 2026-12-29 00:00:00 previous disabled true
+Jupiter rings, labels, trail length: enhanced 3,1,6976 true 0,1,6976 | True scale, no marker rings
+spheres sent to the GPU differ between the scales by 1.1081077696860055e-7 (relative; the camera settles to 1e-6)
+pinch 200,000 km -> 100,000 km depth in radii 1521.115478515625 -> 750.365478515625
+GL errors [] | console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18700/favicon.ico"] | requests 99 refused or remote [[404,"http://127.0.0.1:18700/favicon.ico"]]
+checks 286 RESULT PASS

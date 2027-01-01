@@ -1,0 +1,76 @@
+FAIL set 2027-01-10 got 1036799.184
+FAIL set 2027-01-10 got 1036799.184
+FAIL set 2027-01-10 got 1036799.184
+FAIL set 2027-03-20 got 6998399.184
+FAIL 2027-03-20>2027-03-29: moved while typing, or field 2027-03-20
+FAIL 2027-03-20>2027-03-29 60 ms Enter: wanted 2027-03-29, clock day 81.000 (90), field 2027-03-20, status ""
+FAIL set 2027-03-20 got 6998399.184
+FAIL 2027-03-20>2027-03-29: moved while typing, or field 2027-03-20
+FAIL 2027-03-20>2027-03-29 60 ms Tab: wanted 2027-03-29, clock day 81.000 (90), field 2027-03-20, status ""
+FAIL set 2027-03-20 got 6998399.184
+FAIL 2027-03-20>2027-03-29: moved while typing, or field 2027-03-20
+FAIL 2027-03-20>2027-03-29 60 ms click: wanted 2027-03-29, clock day 81.000 (90), field 2027-03-20, status ""
+FAIL set 2027-01-10 got 1036799.184
+FAIL 2027-01-10>2027-02-21: moved while typing, or field 2027-01-10
+FAIL 2027-01-10>2027-02-21 60 ms Enter: wanted 2027-02-21, clock day 12.000 (54), field 2027-01-10, status ""
+FAIL set 2027-01-10 got 1036799.184
+FAIL 2027-01-10>2027-02-21: moved while typing, or field 2027-01-10
+FAIL 2027-01-10>2027-02-21 60 ms Tab: wanted 2027-02-21, clock day 12.000 (54), field 2027-01-10, status ""
+FAIL set 2027-01-10 got 1036799.184
+FAIL 2027-01-10>2027-02-21: moved while typing, or field 2027-01-10
+FAIL 2027-01-10>2027-02-21 60 ms click: wanted 2027-02-21, clock day 12.000 (54), field 2027-01-10, status ""
+FAIL set 2026-12-29 got -0.8160000000000025
+FAIL 2026-12-29>2027-02-15: moved while typing, or field 2026-12-29
+FAIL 2026-12-29>2027-02-15 60 ms Enter: wanted 2027-02-15, clock day -0.000 (48), field 2026-12-29, status ""
+FAIL set 2026-12-29 got -0.8160000000000025
+FAIL 2026-12-29>2027-02-15: moved while typing, or field 2026-12-29
+FAIL 2026-12-29>2027-02-15 60 ms Tab: wanted 2027-02-15, clock day -0.000 (48), field 2026-12-29, status ""
+FAIL set 2026-12-29 got -0.8160000000000025
+FAIL 2026-12-29>2027-02-15: moved while typing, or field 2026-12-29
+FAIL 2026-12-29>2027-02-15 60 ms click: wanted 2027-02-15, clock day -0.000 (48), field 2026-12-29, status ""
+FAIL set 2027-03-05 got 5702399.184
+FAIL 2027-03-05>2027-03-12: moved while typing, or field 2027-03-05
+FAIL 2027-03-05>2027-03-12 60 ms Enter: wanted 2027-03-12, clock day 66.000 (73), field 2027-03-05, status ""
+FAIL set 2027-03-05 got 5702399.184
+FAIL 2027-03-05>2027-03-12: moved while typing, or field 2027-03-05
+FAIL 2027-03-05>2027-03-12 60 ms Tab: wanted 2027-03-12, clock day 66.000 (73), field 2027-03-05, status ""
+FAIL set 2027-03-05 got 5702399.184
+FAIL 2027-03-05>2027-03-12: moved while typing, or field 2027-03-05
+FAIL 2027-03-05>2027-03-12 60 ms click: wanted 2027-03-12, clock day 66.000 (73), field 2027-03-05, status ""
+FAIL set 2027-02-10 got 3715199.184
+FAIL 2027-02-10>2027-03-25: moved while typing, or field 2027-02-10
+FAIL 2027-02-10>2027-03-25 60 ms Enter: wanted 2027-03-25, clock day 43.000 (86), field 2027-02-10, status ""
+FAIL set 2027-02-10 got 3715199.184
+FAIL 2027-02-10>2027-03-25: moved while typing, or field 2027-02-10
+FAIL 2027-02-10>2027-03-25 60 ms Tab: wanted 2027-03-25, clock day 43.000 (86), field 2027-02-10, status ""
+FAIL set 2027-02-10 got 3715199.184
+FAIL 2027-02-10>2027-03-25: moved while typing, or field 2027-02-10
+FAIL 2027-02-10>2027-03-25 60 ms click: wanted 2027-03-25, clock day 43.000 (86), field 2027-02-10, status ""
+FAIL set 2027-01-10 got 1036799.184
+FAIL 2027-01-10>2027-03-29: moved while typing, or field 2027-01-10
+FAIL 2027-01-10>2027-03-29 250 ms Enter: wanted 2027-03-29, clock day 12.000 (90), field 2027-01-10, status ""
+FAIL set 2027-01-10 got 1036799.184
+FAIL 2027-01-10>2027-03-29: moved while typing, or field 2027-01-10
+FAIL 2027-01-10>2027-03-29 250 ms Tab: wanted 2027-03-29, clock day 12.000 (90), field 2027-01-10, status ""
+FAIL set 2027-01-10 got 1036799.184
+FAIL 2027-01-10>2027-03-29: moved while typing, or field 2027-01-10
+FAIL 2027-01-10>2027-03-29 250 ms click: wanted 2027-03-29, clock day 12.000 (90), field 2027-01-10, status ""
+FAIL set 2027-03-20 got 6998399.184
+FAIL 2027-03-20>2027-03-29: moved while typing, or field 2027-03-20
+FAIL 2027-03-20>2027-03-29 250 ms Enter: wanted 2027-03-29, clock day 81.000 (90), field 2027-03-20, status ""
+FAIL set 2027-03-20 got 6998399.184
+FAIL 2027-03-20>2027-03-29: moved while typing, or field 2027-03-20
+FAIL 2027-03-20>2027-03-29 250 ms Tab: wanted 2027-03-29, clock day 81.000 (90), field 2027-03-20, status ""
+FAIL set 2027-03-20 got 6998399.184
+FAIL 2027-03-20>2027-03-29: moved while typing, or field 2027-03-20
+FAIL 2027-03-20>2027-03-29 250 ms click: wanted 2027-03-29, clock day 81.000 (90), field 2027-03-20, status ""
+FAIL set 2027-01-10 got 1036799.184
+FAIL 2027-01-10>2027-02-21: moved while typing, or field 2027-01-10
+FAIL 2027-01-10>2027-02-21 250 ms Enter: wanted 2027-02-21, clock day 12.000 (54), field 2027-01-10, status ""
+FAIL set 2027-01-10 got 1036799.184
+FAIL 2027-01-10>2027-02-21: moved while typing, or field 2027-01-10
+FAIL 2027-01-10>2027-02-21 250 ms Tab: wanted 2027-02-21, clock day 12.000 (54), field 2027-01-10, status ""
+FAIL set 2027-01-10 got 1036799.184
+FAIL 2027-01-10>2027-02-21: moved while typing, or field 2027-01-10
+FAIL 2027-01-10>2027-02-21 250 ms click: wanted 2027-02-21, clock day 12.000 (54), field 2027-01-10, status ""
+FAIL set 2026-12-29 got -0.8160000000000025

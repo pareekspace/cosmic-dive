@@ -1,0 +1,1 @@
+Control, clock wrong by 1 s: 50 of 50 position pairs over the limit; 26 of 26 orientations over the limit; 4800 failures reported

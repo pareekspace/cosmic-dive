@@ -1,0 +1,8 @@
+data-reversed-moon | ephemeris 2x | FAIL Moon all 571041579501.1891 mm, RMS 334373166610.23773, limit 10
+data-reversed-moon | earth 2x | FAIL Error: Moon knots changed
+data-reversed-triton | satellites 2x | FAIL Triton knots are not the source values
+data-moon-rate | ephemeris 2x | FAIL Moon 3135.9572154432917 arcsec
+data-moon-rate | orientation 2x | FAIL Error: Moon knots 450.6315120000142 arcsec
+data-reversed-io | satellites-playback 2x | FAIL Io marker/planet 39
+w-pos-earth-s0 | weeks 2x | FAIL light of Earth at 3911400 s: 0.17889641225337982,-0.9027041792869568,-0.3913070261478424 is off by 0.7268775533789512, limit 0.000001, wanted 0.7978844468473851,-0.553082103627319,-0.23975111287796338
+w-pos-earth-s6 | weeks 2x | FAIL light of Earth at 7599000 s: 0.7661480903625488,-0.5896477103233337,-0.2556025981903076 is off by 0.7760293421412358, limit 0.000001, wanted 0.9951052216059345,0.09067234649551295,0.039295337046545906

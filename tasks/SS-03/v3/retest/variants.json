@@ -1,0 +1,212 @@
+{
+ "e2earth": {
+  "end": "FAIL",
+  "reason": "FAIL Error: No land in crop",
+  "rows": []
+ },
+ "w2earth": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Landmarks outside their limits: Cape Agulhas,Pointe des Almadies,Cape Comorin",
+  "rows": [
+   "Earth Cape Agulhas: 1.52° FAIL",
+   "Earth Pointe des Almadies: 1.50° FAIL",
+   "Earth Cape Comorin: 1.78° FAIL",
+   "Moon Tycho: 0.15° PASS",
+   "Moon Copernicus: 0.18° PASS",
+   "Moon Tsiolkovskiy: 0.37° PASS",
+   "Mars Olympus Mons: 0.22° PASS",
+   "Mars Lyot: 0.06° PASS",
+   "Mars Lowell: 0.38° PASS"
+  ]
+ },
+ "n2earth": {
+  "end": "FAIL",
+  "reason": "FAIL Error: No land in crop",
+  "rows": []
+ },
+ "s2earth": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Landmarks outside their limits: Cape Agulhas,Pointe des Almadies,Cape Comorin",
+  "rows": [
+   "Earth Cape Agulhas: 1.54° FAIL",
+   "Earth Pointe des Almadies: 1.66° FAIL",
+   "Earth Cape Comorin: 1.50° FAIL",
+   "Moon Tycho: 0.15° PASS",
+   "Moon Copernicus: 0.18° PASS",
+   "Moon Tsiolkovskiy: 0.37° PASS",
+   "Mars Olympus Mons: 0.22° PASS",
+   "Mars Lyot: 0.06° PASS",
+   "Mars Lowell: 0.38° PASS"
+  ]
+ },
+ "c12": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Hand-measured fixture: Tycho center does not match the outline, Copernicus ok, Tsiolkovskiy ok, Olympus Mons ok, Lyot ok, Lowell ok",
+  "rows": []
+ },
+ "c40all": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Hand-measured fixture: Tycho center does not match the outline, Copernicus center does not match the outline, Tsiolkovskiy center does not match the outline, Olympus Mons center does not match the outline, Lyot center does not match the outline, Lowell center does not match the outline",
+  "rows": []
+ },
+ "c1": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Hand-measured fixture: Tycho ok, Copernicus ok, Tsiolkovskiy ok, Olympus Mons ok, Lyot center does not match the outline, Lowell ok",
+  "rows": []
+ },
+ "c01": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Hand-measured fixture: Tycho ok, Copernicus center does not match the outline, Tsiolkovskiy ok, Olympus Mons ok, Lyot ok, Lowell ok",
+  "rows": []
+ },
+ "outpoint": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Hand-measured fixture: Tycho ok, Copernicus ok, Tsiolkovskiy ok, Olympus Mons ok, Lyot ok, Lowell center does not match the outline",
+  "rows": []
+ },
+ "outall": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Hand-measured fixture: Tycho ok, Copernicus ok, Tsiolkovskiy ok, Olympus Mons center does not match the outline, Lyot ok, Lowell ok",
+  "rows": []
+ },
+ "pic1": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Hand-measured fixture: Tycho ok, Copernicus ok, Tsiolkovskiy picture does not match the map at the center (28.0 levels), Olympus Mons ok, Lyot ok, Lowell ok",
+  "rows": []
+ },
+ "picswap": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Hand-measured fixture: Tycho ok, Copernicus ok, Tsiolkovskiy ok, Olympus Mons ok, Lyot picture does not match the map at the center (163.2 levels), Lowell ok",
+  "rows": []
+ },
+ "radius": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Hand-measured fixture: Tycho size does not match the outline, Copernicus ok, Tsiolkovskiy ok, Olympus Mons ok, Lyot ok, Lowell ok",
+  "rows": []
+ },
+ "hash": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Lowell: the hand-measured center belongs to another version of 2k_mars.jpg",
+  "rows": []
+ },
+ "missing": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Hand-measured features",
+  "rows": []
+ },
+ "posfar": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Landmarks outside their limits: Tycho",
+  "rows": [
+   "Earth Cape Agulhas: 0.10° PASS",
+   "Earth Pointe des Almadies: 0.23° PASS",
+   "Earth Cape Comorin: 0.06° PASS",
+   "Moon Tycho: 0.84° FAIL",
+   "Moon Copernicus: 0.18° PASS",
+   "Moon Tsiolkovskiy: 0.37° PASS",
+   "Mars Olympus Mons: 0.22° PASS",
+   "Mars Lyot: 0.06° PASS",
+   "Mars Lowell: 0.38° PASS"
+  ]
+ },
+ "pos03": {
+  "end": "PASS",
+  "reason": "",
+  "rows": [
+   "Earth Cape Agulhas: 0.10° PASS",
+   "Earth Pointe des Almadies: 0.23° PASS",
+   "Earth Cape Comorin: 0.06° PASS",
+   "Moon Tycho: 0.09° PASS",
+   "Moon Copernicus: 0.18° PASS",
+   "Moon Tsiolkovskiy: 0.37° PASS",
+   "Mars Olympus Mons: 0.22° PASS",
+   "Mars Lyot: 0.06° PASS",
+   "Mars Lowell: 0.38° PASS"
+  ]
+ },
+ "posmeas": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Hand-measured fixture: Tycho ok, Copernicus ok, Tsiolkovskiy ok, Olympus Mons ok, Lyot ok, Lowell center does not match the outline",
+  "rows": []
+ },
+ "uncert": {
+  "end": "PASS",
+  "reason": "",
+  "rows": [
+   "Earth Cape Agulhas: 0.10° PASS",
+   "Earth Pointe des Almadies: 0.23° PASS",
+   "Earth Cape Comorin: 0.06° PASS",
+   "Moon Tycho: 0.15° PASS",
+   "Moon Copernicus: 0.18° PASS",
+   "Moon Tsiolkovskiy: 0.37° PASS",
+   "Mars Olympus Mons: 0.22° PASS",
+   "Mars Lyot: 0.06° PASS",
+   "Mars Lowell: 0.38° PASS"
+  ]
+ },
+ "regen1": {
+  "end": "PASS",
+  "reason": "",
+  "rows": [
+   "Earth Cape Agulhas: 0.10° PASS",
+   "Earth Pointe des Almadies: 0.23° PASS",
+   "Earth Cape Comorin: 0.06° PASS",
+   "Moon Tycho: 0.26° PASS",
+   "Moon Copernicus: 0.18° PASS",
+   "Moon Tsiolkovskiy: 0.37° PASS",
+   "Mars Olympus Mons: 0.22° PASS",
+   "Mars Lyot: 0.06° PASS",
+   "Mars Lowell: 0.38° PASS"
+  ]
+ },
+ "e2cons": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Landmarks outside their limits: Tycho,Copernicus,Tsiolkovskiy,Olympus Mons,Lyot,Lowell",
+  "rows": [
+   "Earth Cape Agulhas: 0.10° PASS",
+   "Earth Pointe des Almadies: 0.23° PASS",
+   "Earth Cape Comorin: 0.06° PASS",
+   "Moon Tycho: 1.54° FAIL",
+   "Moon Copernicus: 2.10° FAIL",
+   "Moon Tsiolkovskiy: 2.13° FAIL",
+   "Mars Olympus Mons: 1.66° FAIL",
+   "Mars Lyot: 1.16° FAIL",
+   "Mars Lowell: 1.24° FAIL"
+  ]
+ },
+ "e2": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Hand-measured fixture: Tycho picture does not match the map at the center (207.1 levels), Copernicus picture does not match the map at the center (197.9 levels), Tsiolkovskiy picture does not match the map at the center (368.2 levels), Olympus Mons picture does not match the map at the center (118.9 levels), Lyot pic",
+  "rows": []
+ },
+ "w2": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Hand-measured fixture: Tycho picture does not match the map at the center (218.3 levels), Copernicus picture does not match the map at the center (196.7 levels), Tsiolkovskiy picture does not match the map at the center (369.0 levels), Olympus Mons picture does not match the map at the center (121.7 levels), Lyot pic",
+  "rows": []
+ },
+ "n2": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Hand-measured fixture: Tycho picture does not match the map at the center (214.6 levels), Copernicus picture does not match the map at the center (234.2 levels), Tsiolkovskiy picture does not match the map at the center (354.3 levels), Olympus Mons picture does not match the map at the center (165.9 levels), Lyot pic",
+  "rows": []
+ },
+ "s2": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Hand-measured fixture: Tycho picture does not match the map at the center (186.1 levels), Copernicus picture does not match the map at the center (231.8 levels), Tsiolkovskiy picture does not match the map at the center (358.4 levels), Olympus Mons picture does not match the map at the center (166.4 levels), Lyot pic",
+  "rows": []
+ },
+ "swap": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Hand-measured fixture: Tycho picture does not match the map at the center (330.0 levels), Copernicus picture does not match the map at the center (325.2 levels), Tsiolkovskiy picture does not match the map at the center (366.1 levels), Olympus Mons picture does not match the map at the center (285.0 levels), Lyot pic",
+  "rows": []
+ },
+ "swapraw": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Tycho: the hand-measured center belongs to another version of 2k_moon.jpg",
+  "rows": []
+ },
+ "e2raw": {
+  "end": "FAIL",
+  "reason": "FAIL Error: Tycho: the hand-measured center belongs to another version of 2k_moon.jpg",
+  "rows": []
+ }
+}

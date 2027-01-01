@@ -1,0 +1,7 @@
+ok Earth {"title":"Earth","date":"2026-12-29","clock":"00:00:00","credit":"JPL HORIZONS  /  28 DEC 2026 23:58:50 UTC","status":"","dock":30}
+ok Saturn {"title":"Saturn","date":"2026-12-29","clock":"00:00:00","credit":"JPL HORIZONS  /  28 DEC 2026 23:58:50 UTC","status":"","dock":30}
+ok date {"title":"Saturn","date":"2027-02-24","clock":"00:00:00","credit":"JPL HORIZONS  /  23 FEB 2027 23:58:50 UTC","status":"","dock":30}
+ok Now, 2026-12-31T06:47:50.957Z {"title":"Saturn","date":"2026-12-31","clock":"06:48:59","credit":"JPL HORIZONS  /  31 DEC 2026 06:47:49 UTC","status":"","dock":30}
+ok GL errors [390,[]]
+ok page errors []
+RESULT PASS

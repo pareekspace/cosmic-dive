@@ -1,0 +1,3 @@
+gap-mirrored | weeks 2x | FAIL Moon at 3951000 s is lit from 32.1 degrees beside the Sun
+gap-unlit | weeks 2x | FAIL Moon at 3951000 s: brightness 431.2 toward the Sun, 441.0 away
+gap-one-pixel | weeks 2x | FAIL Moon at 3951000 s: brightness 11.4 toward the Sun, 10.7 away

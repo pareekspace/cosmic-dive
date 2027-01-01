@@ -1,0 +1,20 @@
+960x640 Uranus: 147 views, 107 markers on screen and clear of header/footer, 0 without a label, of these 0 within 20/120 px of an edge; off screen 70; label text cut by the right edge {"Miranda":1}
+960x640 Neptune: 294 views, 343 markers on screen and clear of header/footer, 0 without a label, of these 0 within 20/120 px of an edge; off screen 147; label text cut by the right edge {}
+960x640 Saturn: 294 views, 1443 markers on screen and clear of header/footer, 0 without a label, of these 0 within 20/120 px of an edge; off screen 217; label text cut by the right edge {}
+960x640 Jupiter: 294 views, 830 markers on screen and clear of header/footer, 0 without a label, of these 0 within 20/120 px of an edge; off screen 86; label text cut by the right edge {"Ganymede":18,"Callisto":27}
+375x812 Uranus: 147 views, 69 markers on screen and clear of header/footer, 0 without a label, of these 0 within 20/120 px of an edge; off screen 290; label text cut by the right edge {"Miranda":10}
+375x812 Neptune: 294 views, 294 markers on screen and clear of header/footer, 0 without a label, of these 0 within 20/120 px of an edge; off screen 245; label text cut by the right edge {}
+375x812 Saturn: 294 views, 1085 markers on screen and clear of header/footer, 0 without a label, of these 0 within 20/120 px of an edge; off screen 786; label text cut by the right edge {"Enceladus":31,"Dione":31,"Tethys":14,"Rhea":2}
+375x812 Jupiter: 294 views, 561 markers on screen and clear of header/footer, 0 without a label, of these 0 within 20/120 px of an edge; off screen 466; label text cut by the right edge {"Io":9,"Europa":32}
+1024x768 Uranus: 147 views, 145 markers on screen and clear of header/footer, 0 without a label, of these 0 within 20/120 px of an edge; off screen 63; label text cut by the right edge {"Miranda":1}
+1024x768 Neptune: 294 views, 343 markers on screen and clear of header/footer, 0 without a label, of these 0 within 20/120 px of an edge; off screen 147; label text cut by the right edge {}
+1024x768 Saturn: 294 views, 1406 markers on screen and clear of header/footer, 0 without a label, of these 0 within 20/120 px of an edge; off screen 348; label text cut by the right edge {"Rhea":12}
+1024x768 Jupiter: 294 views, 873 markers on screen and clear of header/footer, 0 without a label, of these 0 within 20/120 px of an edge; off screen 131; label text cut by the right edge {"Ganymede":18,"Callisto":18}
+1440x900 Uranus: 147 views, 146 markers on screen and clear of header/footer, 0 without a label, of these 0 within 20/120 px of an edge; off screen 31; label text cut by the right edge {}
+1440x900 Neptune: 294 views, 343 markers on screen and clear of header/footer, 0 without a label, of these 0 within 20/120 px of an edge; off screen 147; label text cut by the right edge {}
+1440x900 Saturn: 294 views, 1500 markers on screen and clear of header/footer, 0 without a label, of these 0 within 20/120 px of an edge; off screen 196; label text cut by the right edge {"Titan":9}
+1440x900 Jupiter: 294 views, 911 markers on screen and clear of header/footer, 0 without a label, of these 0 within 20/120 px of an edge; off screen 49; label text cut by the right edge {"Ganymede":17,"Callisto":28}
+draw order: 945 cameras, 348 rays where a moon's disk meets Saturn or its ring, 55 of them with the moon behind the ring; wrong order 0 []
+centers behind the ring: 12, with a marker 12: {"Titan":5,"Tethys":4,"Mimas":3} without: []
+picked through the ring: Titan,Tethys,Mimas
+RESULT PASS

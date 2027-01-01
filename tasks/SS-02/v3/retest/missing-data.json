@@ -1,0 +1,52 @@
+[
+ {
+  "case": "missing404",
+  "started": false,
+  "message": "Unavailable: earth.json"
+ },
+ {
+  "case": "networkError",
+  "started": false,
+  "message": "Failed to fetch"
+ },
+ {
+  "case": "emptyBody",
+  "started": false,
+  "message": "Unexpected end of JSON input"
+ },
+ {
+  "case": "truncatedJSON",
+  "started": false,
+  "message": "Expected ',' or ']' after array element in JSON at position 5000 (line 1 column 5001)"
+ },
+ {
+  "case": "shortGrid",
+  "started": false,
+  "message": "Incompatible ephemeris grid or reference frame"
+ },
+ {
+  "case": "nullValue",
+  "started": false,
+  "message": "Incompatible ephemeris grid or reference frame"
+ },
+ {
+  "case": "wrongSolution",
+  "started": false,
+  "message": "Incompatible ephemeris grid or reference frame"
+ },
+ {
+  "case": "barycentreId",
+  "started": false,
+  "message": "Incompatible ephemeris grid or reference frame"
+ },
+ {
+  "case": "moonMissing",
+  "started": false,
+  "message": "Incompatible ephemeris grid or reference frame"
+ },
+ {
+  "case": "unmodified",
+  "started": true,
+  "message": "(hidden)"
+ }
+]

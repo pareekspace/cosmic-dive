@@ -1,0 +1,5 @@
+w-trail-saturn-s0 | weeks 2x | FAIL trail of Mimas at 3911400 s, point 0: 492.7,274.4, expected 467.98745955231306,304.9148346037846
+w-trail-saturn-s6 | weeks 2x | FAIL trail of Mimas at 7599000 s, point 0: 480.1,312.2, expected 462.9570610318459,290.4917387350836
+w-trail-uranus-s0 | weeks 2x | FAIL trail of Miranda at 3911400 s, point 0: 513.2,349.5, expected 532.0143966273954,250.7323558033502
+w-trail-uranus-s6 | weeks 2x | FAIL trail of Miranda at 7599000 s, point 0: 477.3,228.5, expected 534.9421510476736,254.44552252861038
+w-trail-neptune-s0 | weeks 2x | FAIL trail of Triton at 3911400 s, point 0: 501.6,236.1, expected 449.3859040573625,243.7392186267445

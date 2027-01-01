@@ -1,0 +1,56 @@
+run 1 Earth steady, paused: 648 frames, 0 drawn | interval p95 16.80 p99 16.80 max 16.80 | script p95 none max none | GPU p95 none max none
+run 1 Earth drag and zoom x600: 649 frames, 649 drawn | interval p95 16.80 p99 16.80 max 16.80 | script p95 1.40 max 3.20 | GPU p95 3.25 max 4.76
+  clock 2026-12-29 00:00:00 to 2026-12-29 01:48:09
+run 1 Earth drag and zoom x86400: 649 frames, 649 drawn | interval p95 16.70 p99 16.80 max 16.80 | script p95 1.40 max 2.60 | GPU p95 3.37 max 4.18
+  clock 2026-12-29 01:48:09 to 2027-01-08 21:23:29
+run 1 Saturn steady, paused: 648 frames, 0 drawn | interval p95 16.80 p99 16.80 max 16.80 | script p95 none max none | GPU p95 2.72 max 2.72
+run 1 Saturn drag and zoom x600: 649 frames, 649 drawn | interval p95 16.70 p99 16.80 max 16.80 | script p95 1.30 max 4.30 | GPU p95 3.16 max 4.81
+  clock 2027-01-08 21:23:29 to 2027-01-08 23:11:39
+run 1 Saturn drag and zoom x86400: 649 frames, 649 drawn | interval p95 16.80 p99 16.80 max 16.80 | script p95 1.40 max 2.20 | GPU p95 3.19 max 4.95
+  clock 2027-01-08 23:11:39 to 2027-01-19 18:46:58
+run 1 stars steady, paused: 648 frames, 0 drawn | interval p95 16.70 p99 16.80 max 16.80 | script p95 none max none | GPU p95 3.52 max 3.52
+run 1 stars drag and zoom x600: 649 frames, 649 drawn | interval p95 16.80 p99 16.80 max 16.80 | script p95 1.20 max 2.10 | GPU p95 3.21 max 4.90
+  clock 2027-01-19 18:46:58 to 2027-01-19 20:35:08
+run 1 stars drag and zoom x86400: 649 frames, 649 drawn | interval p95 16.80 p99 16.80 max 16.80 | script p95 1.20 max 2.00 | GPU p95 2.14 max 2.57
+  clock 2027-01-19 20:35:08 to 2027-01-30 16:10:28
+run 1 | GL errors [] | console []
+run 2 Earth steady, paused: 648 frames, 0 drawn | interval p95 16.70 p99 16.80 max 16.80 | script p95 none max none | GPU p95 none max none
+run 2 Earth drag and zoom x600: 649 frames, 649 drawn | interval p95 16.80 p99 16.80 max 16.80 | script p95 1.30 max 4.90 | GPU p95 3.62 max 6.18
+  clock 2026-12-29 00:00:00 to 2026-12-29 01:48:09
+run 2 Earth drag and zoom x86400: 649 frames, 649 drawn | interval p95 16.70 p99 16.80 max 16.80 | script p95 1.30 max 2.30 | GPU p95 3.55 max 6.07
+  clock 2026-12-29 01:48:09 to 2027-01-08 21:23:38
+run 2 Saturn steady, paused: 648 frames, 0 drawn | interval p95 16.70 p99 16.80 max 16.80 | script p95 none max none | GPU p95 3.25 max 3.25
+run 2 Saturn drag and zoom x600: 649 frames, 649 drawn | interval p95 16.70 p99 16.80 max 16.80 | script p95 1.20 max 3.20 | GPU p95 3.00 max 4.15
+  clock 2027-01-08 21:23:38 to 2027-01-08 23:11:47
+run 2 Saturn drag and zoom x86400: 649 frames, 649 drawn | interval p95 16.70 p99 16.80 max 16.80 | script p95 1.20 max 2.30 | GPU p95 3.01 max 4.92
+  clock 2027-01-08 23:11:47 to 2027-01-19 18:47:16
+run 2 stars steady, paused: 648 frames, 0 drawn | interval p95 16.70 p99 16.80 max 16.80 | script p95 none max none | GPU p95 1.90 max 1.90
+run 2 stars drag and zoom x600: 649 frames, 649 drawn | interval p95 16.70 p99 16.80 max 16.80 | script p95 1.20 max 2.00 | GPU p95 3.15 max 4.16
+  clock 2027-01-19 18:47:16 to 2027-01-19 20:35:25
+run 2 stars drag and zoom x86400: 649 frames, 649 drawn | interval p95 16.80 p99 16.80 max 16.80 | script p95 1.10 max 2.00 | GPU p95 2.11 max 2.40
+  clock 2027-01-19 20:35:25 to 2027-01-30 16:10:54
+run 2 | GL errors [] | console []
+run 3 Earth steady, paused: 648 frames, 0 drawn | interval p95 16.70 p99 16.80 max 16.80 | script p95 none max none | GPU p95 none max none
+run 3 Earth drag and zoom x600: 649 frames, 649 drawn | interval p95 16.80 p99 16.80 max 16.80 | script p95 1.30 max 3.00 | GPU p95 4.21 max 5.89
+  clock 2026-12-29 00:00:00 to 2026-12-29 01:48:09
+run 3 Earth drag and zoom x86400: 649 frames, 649 drawn | interval p95 16.80 p99 16.80 max 16.80 | script p95 1.30 max 2.50 | GPU p95 4.21 max 5.85
+  clock 2026-12-29 01:48:09 to 2027-01-08 21:23:29
+run 3 Saturn steady, paused: 648 frames, 0 drawn | interval p95 16.80 p99 16.80 max 16.80 | script p95 none max none | GPU p95 2.98 max 2.98
+run 3 Saturn drag and zoom x600: 649 frames, 649 drawn | interval p95 16.80 p99 16.80 max 16.80 | script p95 1.30 max 4.20 | GPU p95 3.42 max 6.35
+  clock 2027-01-08 21:23:29 to 2027-01-08 23:11:39
+run 3 Saturn drag and zoom x86400: 649 frames, 649 drawn | interval p95 16.70 p99 16.80 max 16.80 | script p95 1.30 max 2.90 | GPU p95 3.39 max 6.10
+  clock 2027-01-08 23:11:39 to 2027-01-19 18:46:58
+run 3 stars steady, paused: 648 frames, 0 drawn | interval p95 16.70 p99 16.80 max 16.80 | script p95 none max none | GPU p95 1.51 max 1.51
+run 3 stars drag and zoom x600: 649 frames, 649 drawn | interval p95 16.70 p99 16.80 max 16.80 | script p95 1.10 max 2.00 | GPU p95 3.22 max 4.33
+  clock 2027-01-19 18:46:58 to 2027-01-19 20:35:08
+run 3 stars drag and zoom x86400: 649 frames, 649 drawn | interval p95 16.80 p99 16.80 max 16.80 | script p95 1.10 max 2.00 | GPU p95 2.08 max 2.41
+  clock 2027-01-19 20:35:08 to 2027-01-30 16:10:28
+run 3 | GL errors [] | console []
+13 weeks end 2027-03-29 24:00:00
+13 weeks | GL errors [] | console []
+missing | GL errors [] | console []
+truncated | GL errors [] | console []
+altered | GL errors [] | console []
+farthest distance 848.0 ly, 260 pc is 848.0
+scale | GL errors [] | console []
+checks 67 RESULT PASS

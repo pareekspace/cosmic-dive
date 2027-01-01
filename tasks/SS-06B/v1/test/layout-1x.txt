@@ -1,0 +1,4 @@
+baseline 315 candidate 252 exact lines new 0 new kinds []
+gone 63
+['D2 disk 56.1 px under panel Earth 360x640 fresh', 'D2 disk 56.1 px under panel Earth 360x640 resized', 'D2 disk 56.1 px under panel Moon 360x640 fresh', 'D2 disk 56.1 px under panel Moon 360x640 resized', 'R2 20.5% of disk hidden Earth 360x480']
+[]

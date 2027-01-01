@@ -1,0 +1,5 @@
+date 2027-03-27 JPL HORIZONS  /  26 MAR 2027 23:58:50 UTC
+camera turned 3 steps right, 4 down
+camera distance 813109 km; trail residual px 0.064
+occlusion: 132 moon epochs behind Saturn {"Mimas":16,"Enceladus":19,"Dione":27,"Titan":55,"Tethys":15}, 21 in front of the disk, 6 at an edge or behind another moon skipped, 22 picks through the disk gave Saturn unless listed; disagreements []
+RESULT PASS

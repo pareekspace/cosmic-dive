@@ -1,0 +1,25 @@
+
+1440x900 Earth {"count":12,"scroll":[0,1151,1151],"visible":["Sun","Mercury","Venus","Earth","Moon","Mars","Jupiter","Saturn","Uranus","Neptune","Phobos","Deimos"],"min":92.15625,"nav":[143.6,760,1296.4,846],"panel":[528.3,640,911.7,688]}
+  Jupiter {"count":16,"scroll":[0,1532,1352],"visible":["Sun","Mercury","Venus","Earth","Moon","Mars","Jupiter","Io","Europa","Ganymede","Callisto","Saturn","Uranus","Neptune"],"min":92.15625,"nav":[43.2,760,1396.8,846],"panel":[528.3,640,911.7,688]}
+  Callisto {"title":[86.4,297.6,385.8,407.4],"facts":[86.4,435.4,385.8,477.4],"details":[86.4,503.4,195.8,539.4],"ruler":[86.4,667,174.3,693],"tools":[1349.5,271.5,1392.5,574.5],"marsPanel":[528.3,640,911.7,688],"hint":[0,694,1440,708]}
+  labels zoomed out [["Europa",682,477,747.6,503],["Ganymede",806.9,402.1,893.2,428.1],["Callisto",353.9,738.1,421.8,764.1],["Wolf 359",1198.5,140.3,1276,166.3],["Ross 128",953.1,261.2,1030.1,287.2]] markers 502@691,490 503@816,415 504@363,751
+  Saturn {"count":19,"scroll":[42.5,1817,1352],"visible":["Mercury","Venus","Earth","Moon","Mars","Jupiter","Saturn","Mimas","Enceladus","Tethys","Dione","Rhea","Titan"],"min":92.15625,"nav":[43.2,760,1396.8,846],"panel":[528.3,640,911.7,688]}
+  Iapetus {"title":[86.4,297.6,388.7,407.4],"facts":[86.4,435.4,388.7,477.4],"details":[86.4,503.4,195.8,539.4],"ruler":[86.4,667,144.1,693],"tools":[1349.5,271.5,1392.5,574.5],"marsPanel":[528.3,640,911.7,688],"hint":[0,694,1440,708]}
+  labels zoomed out [["Mimas",767.6,424.7,830.4,450.7],["Enceladus",915.1,460.4,999.1,486.4],["Tethys",909.1,340.8,972.2,366.8],["Dione",1085.3,404.7,1143.9,430.7],["Rhea",1159.2,496.9,1213.6,522.9]] markers 601@777,438 602@924,473 603@918,354 604@1094,418 605@1168,510 606@698,1279 608@2964,1113
+  Uranus {"count":17,"scroll":[137.5,1627,1352],"visible":["Venus","Earth","Moon","Mars","Jupiter","Saturn","Uranus","Miranda","Ariel","Umbriel","Titania","Oberon","Neptune"],"min":92.15625,"nav":[43.2,760,1396.8,846],"panel":[528.3,640,911.7,688]}
+  Oberon {"title":[86.4,297.6,397.1,407.4],"facts":[86.4,435.4,397.1,477.4],"details":[86.4,503.4,195.8,539.4],"ruler":[86.4,667,142.1,693],"tools":[1349.5,271.5,1392.5,574.5],"marsPanel":[528.3,640,911.7,688],"hint":[0,694,1440,708]}
+  labels zoomed out [["Miranda",1093,492.6,1164.6,518.6],["Ariel",576.2,234.5,627.7,260.5],["Umbriel",1338.5,671.9,1408.5,697.9]] markers 705@1102,506 701@585,248 702@1347,685 703@417,-385 704@525,-1107
+  Neptune {"count":14,"scroll":[0,1341,1341],"visible":["Sun","Mercury","Venus","Earth","Moon","Mars","Jupiter","Saturn","Uranus","Neptune","Triton","Nereid","Phobos","Deimos"],"min":92.15625,"nav":[48.4,760,1391.6,846],"panel":[528.3,640,911.7,688]}
+  Nereid {"title":[86.4,297.6,364.3,407.4],"facts":[86.4,435.4,364.3,477.4],"details":[86.4,503.4,195.8,539.4],"ruler":[86.4,667,148.7,693],"tools":[1349.5,271.5,1392.5,574.5],"marsPanel":[528.3,640,911.7,688],"hint":[0,694,1440,708]}
+  labels zoomed out [["Triton",918,519.7,976.6,545.7]] markers 801@927,533 802@-479,895
+  switch Jupiter 4949996 km {"paths":4,"rings":3}  |  5050000 km {"paths":1,"rings":0}
+  switch Mars 1979998 km {"paths":2,"rings":2}  |  2020000 km {"paths":1,"rings":0}
+  switch Earth 1979998 km {"paths":1,"rings":1}  |  2020000 km {"paths":1,"rings":0}
+  switch Mercury 1979998 km {"paths":0,"rings":0}  |  2020000 km {"paths":1,"rings":0}
+  switch Venus 1979998 km {"paths":0,"rings":0}  |  2020000 km {"paths":1,"rings":0}
+  switch Saturn 8909994 km {"paths":7,"rings":7}  |  9090000 km {"paths":1,"rings":0}
+  switch Uranus 1979998 km {"paths":5,"rings":5}  |  2020000 km {"paths":1,"rings":0}
+  switch Neptune 4949996 km {"paths":2,"rings":2}  |  5050000 km {"paths":1,"rings":0}
+  Mimas arrival 951 km {"paths":6,"rings":2}
+  console ["error Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8765/favicon.ico"]
+RESULT PASS

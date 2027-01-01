@@ -1,0 +1,5 @@
+date 2027-03-29 JPL HORIZONS  /  28 MAR 2027 23:58:50 UTC
+camera turned 29 steps right, -1 down
+camera distance 1131070 km; trail residual px 0.063
+occlusion: 46 moon epochs behind Uranus {"Titania":27,"Miranda":12,"Umbriel":7}, 11 in front of the disk, 7 at an edge or behind another moon skipped, 8 picks through the disk gave Uranus unless listed; disagreements []
+RESULT PASS

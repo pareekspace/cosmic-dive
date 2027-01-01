@@ -1,0 +1,2 @@
+Result: "PASS\nEarth tracking and XYZ PASS\nLunar trail, marker, motion and selection PASS\nMoon tracking, XYZ, shared clock, endpoints and replay PASS\nEarth heliocentric arc beyond 2 million km PASS\nReachable controls, clear disks, resize framing and arrival trail PASS\nShort windows: tools on screen, disk size and v1 limits PASS"
+

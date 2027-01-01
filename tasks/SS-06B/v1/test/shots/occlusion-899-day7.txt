@@ -1,0 +1,5 @@
+date 2027-01-05 JPL HORIZONS  /  4 JAN 2027 23:58:50 UTC
+camera turned 24 steps right, -3 down
+camera distance 3347653 km; trail residual px 0.060
+occlusion: 31 moon epochs behind Neptune {"Nereid":31}, 0 in front of the disk, 12 at an edge or behind another moon skipped, 6 picks through the disk gave Neptune unless listed; disagreements []
+RESULT PASS

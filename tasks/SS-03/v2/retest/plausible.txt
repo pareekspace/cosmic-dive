@@ -1,0 +1,22 @@
+rejected swap 0-1 - Incompatible orientation grid or reference frame
+rejected swap 0-2 - Incompatible orientation grid or reference frame
+rejected swap 1-2 - Incompatible orientation grid or reference frame
+rejected cycle - Incompatible orientation grid or reference frame
+rejected reverse 0 - Incompatible orientation grid or reference frame
+rejected conjugate 0 - Incompatible orientation grid or reference frame
+rejected reverse+conjugate 0 - Incompatible orientation grid or reference frame
+rejected frozen 0 - Incompatible orientation grid or reference frame
+rejected reverse 1 - Incompatible orientation grid or reference frame
+rejected conjugate 1 - Incompatible orientation grid or reference frame
+rejected reverse+conjugate 1 - Incompatible orientation grid or reference frame
+rejected frozen 1 - Incompatible orientation grid or reference frame
+rejected reverse 2 - Incompatible orientation grid or reference frame
+rejected conjugate 2 - Incompatible orientation grid or reference frame
+rejected reverse+conjugate 2 - Incompatible orientation grid or reference frame
+rejected frozen 2 - Incompatible orientation grid or reference frame
+rejected reverse all - Incompatible orientation grid or reference frame
+accepted 0 of 17
+shipped grid accepted; samples valid 172801 over 0..86400 s
+margin used track 0 pole 0.0021 deg; rate 1.01e-7
+margin used track 1 pole 1.5588 deg; rate 2.10e-5
+margin used track 2 pole 0.0012 deg; rate 9.01e-10

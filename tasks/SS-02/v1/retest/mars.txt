@@ -1,0 +1,3 @@
+Mars PASS max midpoint error 0.0001228781230931777 m; knots 0 km
+Phobos PASS max midpoint error 9.646899861044046 m; knots 2.1030176252973027e-8 km
+Deimos PASS max midpoint error 0.08740085734477579 m; knots 2.0661821127000238e-8 km

@@ -1,0 +1,134 @@
+namespace orbit
+
+@derive(Copy, Eq, Show)
+pub enum Msg { Action(u64) }
+
+@derive(Copy)
+pub struct State {
+    pub cam: field.Camera
+    pub backend: Backend
+    pub speed: f32 = 0.00035
+    pub paused: bool = false
+    pub last: u64 = 0
+}
+priv fn button(mut v: web.View<Msg>, label: str, action: u64) {
+    v.button { v =>
+        v.on_click(.Action(action))
+        v.text(label)
+    }
+}
+
+pub fn draw(s: State, mut v: web.View<Msg>) {
+    v.div { v =>
+        v.p { v => v.text("${s.cam.count} points   /   ${s.cam.fps} FPS") }
+        v.canvas { v => v.id("sky"); v.width_attr("1280"); v.height_attr("720") }
+        v.div { v =>
+            button(mut v, "100K", 1)
+            button(mut v, "500K", 2)
+            button(mut v, "1M", 3)
+            button(mut v, if s.paused { "Resume" } else { "Pause" }, 4)
+            button(mut v, "Reverse", 5)
+            button(mut v, "Zoom", 6)
+            button(mut v, "Reset zoom", 7)
+        }
+    }
+}
+
+@export("bw_open")
+pub fn bw_open(_init: [u8]) -> u64 {
+    std.hot.box_new(web.IslandHost.new<State, Msg>(State { cam: field.Camera { count: 100000 }, backend: Backend {} }))
+}
+
+@export("bw_notify")
+pub fn bw_notify(handle: u64, kind: u32, _req: u32, payload: [u8], mut out: [u8]) -> u32 {
+    let .Some(h) = std.hot.try_box_take<web.IslandHost<State, Msg>>(handle) else { return 0u32 }
+    h.cmds.clear()
+    if kind == web.HOST_RAF.to_u32() {
+        let fe = web.FrameEvent.parse(std.text.from_utf8_lossy(payload))
+        let now = fe.now_ms.to_u64()
+        if h.state.last > 0 && !h.state.paused {
+            h.state.cam.angle += (now - h.state.last).to_f32() * h.state.speed
+        }
+        h.state.last = now
+        let _ = h.state.cam.tick(now)
+        h.state.backend.render(h.state.cam.count.to_u32(), h.state.cam.angle, 2.0 * h.state.cam.zoom, mut h.cmds)
+        h.cmds.raf(1u32)
+    }
+    let next = web.View.new<Msg>()
+    draw(h.state, mut next)
+    let n = h.commit(move next, mut out)
+    let _ = std.hot.try_box_put<web.IslandHost<State, Msg>>(handle, move h)
+    n
+}
+@export("bw_close")
+pub fn bw_close(handle: u64) -> u32 {
+    if std.hot.try_box_drop<web.IslandHost<State, Msg>>(handle) { 1u32 } else { 0u32 }
+}
+
+@export("bw_mount")
+pub fn bw_mount(handle: u64, mut out: [u8]) -> u32 {
+    let .Some(h) = std.hot.try_box_take<web.IslandHost<State, Msg>>(handle) else { return 0u32 }
+    let v = web.View.new<Msg>()
+    draw(h.state, mut v)
+    h.cmds.raf(1u32)
+    let n = h.mount(move v, mut out)
+    let _ = std.hot.try_box_put<web.IslandHost<State, Msg>>(handle, move h)
+    n
+}
+
+@export("bw_resume")
+pub fn bw_resume(handle: u64, mut out: [u8]) -> u32 {
+    let .Some(h) = std.hot.try_box_take<web.IslandHost<State, Msg>>(handle) else { return 0u32 }
+    let v = web.View.new<Msg>()
+    draw(h.state, mut v)
+    let n = h.resume(move v, mut out)
+    let _ = std.hot.try_box_put<web.IslandHost<State, Msg>>(handle, move h)
+    n
+}
+
+@export("bw_event")
+pub fn bw_event(handle: u64, slot: u32, _payload: [u8], mut out: [u8]) -> u32 {
+    let .Some(h) = std.hot.try_box_take<web.IslandHost<State, Msg>>(handle) else { return 0u32 }
+    let .Some((msg, _kind)) = h.binding_at(slot) else {
+        let _ = std.hot.try_box_put<web.IslandHost<State, Msg>>(handle, move h)
+        return 0u32
+    }
+    h.cmds.clear()
+    match msg { .Action(a) => {
+        if a <= 3 {
+            h.state.cam.count = if a == 1 { 100000 } else if a == 2 { 500000 } else { 1000000 }
+            h.state.cam.start = 0; h.state.cam.frames = 0; h.state.cam.fps = 0
+        } else if a == 4 { h.state.paused = !h.state.paused }
+        else if a == 5 { h.state.speed = -h.state.speed }
+        else { h.state.cam.control(a) }
+    } }
+    let next = web.View.new<Msg>()
+    draw(h.state, mut next)
+    let n = h.commit(move next, mut out)
+    let _ = std.hot.try_box_put<web.IslandHost<State, Msg>>(handle, move h)
+    n
+}
+
+@export("bw_flush")
+pub fn bw_flush(handle: u64, mut out: [u8]) -> u32 {
+    let .Some(h) = std.hot.try_box_take<web.IslandHost<State, Msg>>(handle) else { return 0u32 }
+    let n = h.flush(mut out)
+    let _ = std.hot.try_box_put<web.IslandHost<State, Msg>>(handle, move h)
+    n
+}
+
+@export("bw_root")
+pub fn root(flag: u32) -> u32 {
+    if flag == 0x4257_4f50u32 {
+        let empty: [u8; 1] = ['0']
+        let scratch: [u8; 64] = [0u8; 64]
+        let h = bw_open(empty)
+        let _ = bw_mount(h, mut scratch)
+        let _ = bw_resume(h, mut scratch)
+        let _ = bw_event(h, 0u32, empty, mut scratch)
+        let _ = bw_notify(h, 0u32, 0u32, empty, mut scratch)
+        let _ = bw_flush(h, mut scratch)
+        let _ = bw_close(h)
+    }
+    0x4257_4f50u32
+}

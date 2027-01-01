@@ -1,0 +1,5 @@
+sound {"st":"","date":"2027-02-25","nav":30,"subtle":false,"secure":false,"host":"sidereal.invalid:18813"}
+manifest bit {"st":"The ephemeris manifest is damaged or from another version. Reload the page to try again.","date":"2026-12-29","nav":0,"subtle":false,"secure":false,"host":"sidereal.invalid:18813"}
+week bit {"st":"week-00.bin is damaged. Reload the page to try again.","date":"2026-12-29","nav":0,"subtle":false,"secure":false,"host":"sidereal.invalid:18813"}
+later week bit {"st":"No data for 23 Feb 2027 to 1 Mar 2027: week-08.bin is damaged. The clock stays at the last valid time. Try again with Play or by choosing the date.","date":"2026-12-29","nav":30,"subtle":false,"secure":false,"host":"sidereal.invalid:18813"}
+RESULT PASS

@@ -1,0 +1,14 @@
+week 1219888 bytes, manifest 45958 5936577aad213aeee484cd17cdcf67a984fdf8727161c2b05784ec2a2668f566
+Traceback (most recent call last):
+  File "/private/tmp/ss07-test.u2sg0N/rb/acquisition/ephemeris.py", line 368, in <module>
+    main()
+    ~~~~^^
+  File "/private/tmp/ss07-test.u2sg0N/rb/acquisition/ephemeris.py", line 364, in main
+    build(data)
+    ~~~~~^^^^^^
+  File "/private/tmp/ss07-test.u2sg0N/rb/acquisition/ephemeris.py", line 353, in build
+    need(digest in open('public/ephemeris.js').read(), 'Set MANIFEST in public/ephemeris.js to the digest above')
+                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'public/ephemeris.js'
+exit 1
+15 files identical of 15

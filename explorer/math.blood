@@ -1,0 +1,33 @@
+namespace explorer
+
+/// Convert the curated Gaia inputs without converting the identifiers to floats.
+@export("sky_xyz")
+pub fn xyz(ra: f64, dec: f64, mas: f64, axis: u32) -> f64 {
+    let .Some(p) = science.cartesian(ra,dec,mas) else { return 0.0 }
+    if axis == 0 { p.x } else if axis == 1 { p.y } else { p.z }
+}
+
+/// Subtract heliocentric coordinates before reducing to GPU precision.
+@export("sky_relative")
+pub fn relative(a: f64,b: f64,c: f64,x: f64,y: f64,z: f64,i: f64,j: f64,k: f64) -> f64 {
+    (a-x)*i + (b-y)*j + (c-z)*k
+}
+
+@export("sky_root")
+pub fn root(axis: u32) -> f64 {
+    relative(xyz(0.0,0.0,1.0,axis),0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0)
+}
+
+/// Element 3*row + column of the ICRF-to-body matrix between two unit
+/// quaternions (x, y, z, w) at fraction t. One engine for every rotating body.
+@export("sky_orientation")
+pub fn orientation(ax: f64,ay: f64,az: f64,aw: f64,bx: f64,by: f64,bz: f64,bw: f64,t: f64,element: u32) -> f64 {
+    let a = science.Quaternion { x: ax, y: ay, z: az, w: aw }
+    let b = science.Quaternion { x: bx, y: by, z: bz, w: bw }
+    science.matrix_element(science.slerp(a,b,t),element)
+}
+
+test "relative projection retains lunar scale at solar distance" {
+    let x = relative(-18004052.26917503,0.0,0.0,-17643370.3117411,0.0,0.0,1.0,0.0,0.0)
+    assert x > -360681.958 && x < -360681.957
+}

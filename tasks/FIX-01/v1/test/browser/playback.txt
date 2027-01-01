@@ -1,0 +1,7 @@
+http://127.0.0.1:8765/verify-playback.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 3.4 s
+PASS
+Mars PASS
+Trails of the second day PASS
+Phobos PASS
+Deimos PASS
+--- console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18833/favicon.ico"] http>=400 [[404,"http://127.0.0.1:18833/favicon.ico"]]

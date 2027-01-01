@@ -1,0 +1,41 @@
+http://127.0.0.1:8765/verify-orientation-playback.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 22.7 s
+PASS in 21 s
+Earth: pole 0.15° from ICRF north, turns forward
+Moon: pole 22.25° from ICRF north, turns forward
+Mars: pole 37.13° from ICRF north, turns forward
+Mercury: pole 28.59° from ICRF north, turns forward
+Venus: pole 22.84° from ICRF north, turns backward
+Jupiter: pole 25.50° from ICRF north, turns forward
+Saturn: pole 6.46° from ICRF north, turns forward
+Uranus: pole 105.17° from ICRF north, turns backward
+Neptune: pole 47.04° from ICRF north, turns forward
+GPU matrices equal the production sampler in float32; at most 0.0080 arcsec from Horizons
+Forward and backward scrub, play, pause, resume and endpoint PASS
+144 sphere draws, trails, labels and picks identical with rotation switched off; other bodies unrotated PASS
+Saturn ring and map poles agree to 0.0020° PASS
+Map edge at 180°, levels of 765: Mercury 3.5 (elsewhere 4.2, t = 0, latitude -45, contrast 93, sun -0.19), Venus 1.0 (elsewhere 1.6, t = 0, latitude 45, contrast 57, sun -0.74), Jupiter 0.1 (elsewhere 0.1, t = 43200, latitude 0, contrast 146, sun 1.00), Saturn 0.1 (elsewhere 0.1, t = 46080, latitude -15, contrast 77, sun 0.99), Uranus 0.0 (elsewhere 0.0, t = 23040, latitude 45, contrast 70, sun 0.87), Neptune 0.1 (elsewhere 0.1, t = 74160, latitude -15, contrast 91, sun 1.00)
+Fixture edit rejected: center 12 px, Tycho (center does not match the outline)
+Fixture edit rejected: center 40 px, all (center does not match the outline)
+Fixture edit rejected: outline 12 px, Tycho (center does not match the outline)
+Fixture edit rejected: outline 1 px, all (center does not match the outline)
+Fixture edit rejected: Tycho and Copernicus pictures swapped (picture does not match the map at the center (274.2 levels))
+Fixture edit rejected: center and outline 1 px, picture kept, all (picture does not match the map at the center (199.6 levels))
+Fixture edit rejected: picture spacing 10 %, all (size does not match the outline)
+Fixture edit rejected: center removed, Lyot (missing or invalid field)
+Fixture edit rejected: center not a number, Lowell (missing or invalid field)
+Earth Cape Agulhas: 0.10° from published, uncertainty 0.09°, limit 0.25° PASS (coast found automatically; map-to-screen placement 0.00°, match 0.996; t = 20160,38520,56700)
+Earth Pointe des Almadies: 0.23° from published, uncertainty 0.09°, limit 0.25° PASS (coast found automatically; map-to-screen placement 0.00°, match 1.000; t = 34200,47520,60660)
+Earth Cape Comorin: 0.06° from published, uncertainty 0.09°, limit 0.25° PASS (coast found automatically; map-to-screen placement 0.00°, match 0.999; t = 10440,24660,38880)
+Moon Tycho: 0.15° from published, uncertainty 0.09°, limit 0.5° PASS (hand-measured center, picture match 0.989; map-to-screen placement 0.00°, match 0.998; t = 0,28800,57600)
+Moon Copernicus: 0.18° from published, uncertainty 0.19°, limit 0.5° PASS (hand-measured center, picture match 0.997; map-to-screen placement 0.00°, match 1.000; t = 0,43200,86400)
+Moon Tsiolkovskiy: 0.37° from published, uncertainty 0.32°, limit 0.5° PASS (hand-measured center, picture match 0.995; map-to-screen placement 0.00°, match 0.997; t = 0,43200,86400, dim)
+Mars Olympus Mons: 0.22° from published, uncertainty 0.10°, limit 1° PASS (hand-measured center, picture match 0.988; map-to-screen placement 0.00°, match 0.967; t = 29880,47160,64260)
+Mars Lyot: 0.06° from published, uncertainty 0.16°, limit 1° PASS (hand-measured center, picture match 0.998; map-to-screen placement 0.00°, match 1.000; t = 0,16740,86400)
+Mars Lowell: 0.38° from published, uncertainty 0.21°, limit 1° PASS (hand-measured center, picture match 0.980; map-to-screen placement 0.00°, match 0.977; t = 0,43200,86400, dim)
+Mercury Debussy: 0.21° from published, uncertainty 0.10°, limit 1° PASS (hand-measured center, picture match 0.998; map-to-screen placement 0.00°, match 0.999; t = 9360,47880,86400)
+Mercury Hokusai: 0.07° from published, uncertainty 0.10°, limit 1° PASS (hand-measured center, picture match 0.982; map-to-screen placement 0.00°, match 0.996; t = 0,43200,86400, dim)
+Map-to-screen placement PASS; a deliberate 180 s error reads 0.62°
+Self-check, all maps displaced 2° east (Mercury 2.6°): Cape Agulhas 1.50° rejected, Pointe des Almadies not found rejected, Cape Comorin 1.53° rejected, Tycho 1.60° rejected, Copernicus 2.14° rejected, Tsiolkovskiy 2.19° rejected, Olympus Mons 1.72° rejected, Lyot 1.20° rejected, Lowell 1.28° rejected, Debussy 1.84° rejected, Hokusai 1.00° rejected
+Self-check, automatic gradients: Mercury 79.3 (elsewhere 3.4, t = 0, latitude -45, contrast 93, sun -0.19), Venus 57.8 (elsewhere 1.6, t = 0, latitude 45, contrast 57, sun -0.74), Jupiter 126.8 (elsewhere 0.1, t = 43200, latitude 0, contrast 146, sun 1.00), Saturn 23.9 (elsewhere 0.1, t = 46080, latitude -15, contrast 77, sun 0.99), Uranus 43.9 (elsewhere 0.0, t = 23040, latitude 45, contrast 70, sun 0.87), Neptune 81.1 (elsewhere 0.1, t = 74160, latitude -15, contrast 91, sun 1.00)
+Landmarks PASS. Moon, Mars and Mercury centers are one observer's hand measurements, not automatic detections: see the crops.
+--- console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18822/favicon.ico"] http>=400 [[404,"http://127.0.0.1:18822/favicon.ico"]]

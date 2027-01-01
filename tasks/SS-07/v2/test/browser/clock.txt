@@ -1,0 +1,11 @@
+http://127.0.0.1:8765/verify-clock.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 13.2 s
+PASS, 44 cases
+Opening date and reset to now on 31 Dec 2026 PASS
+Dates inside and outside coverage, and both ends PASS
+Positions, trails and markers in other weeks PASS
+Seams: loaded in time, and late with a visible wait PASS
+Missing and damaged weeks: stop, reason, retry PASS
+Accuracy label of Earth PASS
+Messages of the clock stand while the catalog arrives late, early or not at all PASS
+Reset to now is off outside coverage, with the reason PASS
+--- console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18761/favicon.ico","warning Failed to execute 'requestFullscreen' on 'Element': API can only be initiated by a user gesture. about:srcdoc","error Error: Unavailable: dr4/points19.txt\n    at failure (http://127.0.0.1:18761/load.js?v=retry1:10:35)\n    at load (http://127.0.0.1:18761/load.js?v=retry1:30:9)\n    at async loadText (http://127.0.0.1:18761/load.js?v=retry1:33:59)\n    at async http://127.0.0.1:18761/explorer.js?v=controls1:413:18"] http>=400 [[404,"http://127.0.0.1:18761/favicon.ico"]]

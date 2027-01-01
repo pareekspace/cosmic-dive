@@ -1,0 +1,1 @@
+gaia seed 20261232 sources 500 bad 0 archive files used 14 worst XYZ difference 1.4210854715202004e-14 pc

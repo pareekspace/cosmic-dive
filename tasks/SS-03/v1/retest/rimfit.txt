@@ -1,0 +1,46 @@
+INVALID AS EVIDENCE: rimbias.txt shows these fits follow their start position (pull about 0.9). Kept for the record.
+Tycho rim              limit 0.5: E-0.18 N+0.14 |0.23| +-0.21 (method [0.23 0.18], bootstrap [0.03 0.02]) r 1.46; 60 fits, offsets 10-90%: 0.23-0.70, inside limit 73%
+      crest  n=15 E-0.23 N+0.18 r1.40 azimuths used 80%
+      dark   n=15 E+0.16 N-0.28 r1.64 azimuths used 78%
+      rise   n=15 E+0.08 N-0.20 r1.46 azimuths used 78%
+      fall   n=15 E-0.23 N+0.19 r1.64 azimuths used 78%
+Copernicus rim         limit 0.5: E-0.12 N-0.00 |0.12| +-0.12 (method [0.07 0.14], bootstrap [0.03 0.02]) r 1.62; 60 fits, offsets 10-90%: 0.09-0.95, inside limit 55%
+      crest  n=15 E-0.07 N-0.00 r1.61 azimuths used 82%
+      dark   n=15 E-0.12 N-0.01 r2.01 azimuths used 78%
+      rise   n=15 E-0.14 N-0.10 r1.41 azimuths used 72%
+      fall   n=15 E-0.08 N+0.12 r1.63 azimuths used 74%
+Tsiolkovskiy rim       limit 0.5: E-0.17 N+0.05 |0.18| +-0.33 (method [0.35 0.31], bootstrap [0.04 0.03]) r 3.14; 60 fits, offsets 10-90%: 0.18-1.40, inside limit 65%
+      crest  n=15 E-0.18 N+0.05 r3.14 azimuths used 73%
+      dark   n=15 E+1.37 N-0.17 r3.45 azimuths used 87%
+      rise   n=15 E-0.41 N+0.26 r2.65 azimuths used 73%
+      fall   n=15 E-0.06 N-0.21 r3.61 azimuths used 88%
+Olympus edifice scarp  limit 1: E+0.23 N+0.04 |0.24| +-0.41 (method [0.35 0.45], bootstrap [0.08 0.08]) r 4.61; 60 fits, offsets 10-90%: 0.27-0.70, inside limit 92%
+      crest  n=15 E+0.25 N-0.46 r3.58 azimuths used 82%
+      dark   n=15 E+0.42 N+0.16 r5.96 azimuths used 86%
+      rise   n=15 E-0.00 N+0.26 r5.95 azimuths used 88%
+      fall   n=15 E-0.35 N+0.05 r4.55 azimuths used 80%
+Olympus caldera        limit 1: E+0.12 N-0.17 |0.21| +-0.25 (method [0.28 0.23], bootstrap [0.03 0.03]) r 0.85; 56 fits, offsets 10-90%: 0.26-0.63, inside limit 100%
+      crest  n=15 E+0.20 N-0.17 r0.87 azimuths used 74%
+      dark   n=11 E-0.46 N-0.24 r0.70 azimuths used 78%
+      rise   n=15 E+0.01 N-0.19 r0.79 azimuths used 79%
+      fall   n=15 E+0.29 N+0.10 r0.89 azimuths used 72%
+Arsia caldera ring     limit 1: E-0.07 N-0.11 |0.13| +-0.41 (method [0.4  0.41], bootstrap [0.04 0.03]) r 1.26; 60 fits, offsets 10-90%: 0.16-1.02, inside limit 87%
+      crest  n=15 E-0.43 N-0.50 r0.91 azimuths used 77%
+      dark   n=15 E-0.06 N+0.00 r1.50 azimuths used 82%
+      rise   n=15 E+0.13 N+0.23 r1.33 azimuths used 77%
+      fall   n=15 E-0.37 N-0.18 r1.09 azimuths used 72%
+Arsia outer ring       limit 1: E-0.08 N-0.19 |0.21| +-0.45 (method [0.55 0.31], bootstrap [0.07 0.06]) r 2.46; 60 fits, offsets 10-90%: 0.25-0.80, inside limit 97%
+      crest  n=15 E+0.53 N-0.27 r2.52 azimuths used 82%
+      dark   n=15 E-0.41 N-0.05 r2.43 azimuths used 100%
+      rise   n=15 E-0.14 N-0.17 r2.54 azimuths used 79%
+      fall   n=15 E-0.11 N-0.17 r2.31 azimuths used 74%
+Lyot outer rim         limit 1: E-0.14 N-0.05 |0.15| +-0.55 (method [0.1  0.76], bootstrap [0.04 0.04]) r 2.01; 60 fits, offsets 10-90%: 0.31-1.02, inside limit 87%
+      crest  n=15 E-0.10 N-0.61 r2.03 azimuths used 75%
+      dark   n=15 E-0.16 N+0.59 r1.71 azimuths used 91%
+      rise   n=15 E-0.30 N-0.01 r1.64 azimuths used 71%
+      fall   n=15 E-0.16 N-0.52 r2.25 azimuths used 78%
+Lyot inner ring        limit 1: E+0.00 N-0.07 |0.07| +-0.14 (method [0.18 0.07], bootstrap [0.03 0.04]) r 1.23; 58 fits, offsets 10-90%: 0.08-0.80, inside limit 100%
+      crest  n=13 E-0.06 N-0.08 r1.39 azimuths used 76%
+      dark   n=15 E+0.01 N-0.08 r1.15 azimuths used 86%
+      rise   n=15 E+0.01 N-0.09 r1.10 azimuths used 85%
+      fall   n=15 E-0.07 N-0.05 r1.20 azimuths used 68%
