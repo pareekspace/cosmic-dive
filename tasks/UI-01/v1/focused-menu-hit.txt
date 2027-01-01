@@ -1,0 +1,40 @@
+1280 800 false [
+  'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36',
+  0,
+  370
+]
+PASS 1280
+375 812 true [
+  'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36',
+  0,
+  373
+]
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
++   true,
++   true,
++   true,
++   true
+-   false,
+-   false,
+-   false,
+-   false
+  ]
+
+    at state (file:///Users/amitpareek/Documents/pareekspace/Cosmic%20Dive/tasks/UI-01/focused.mjs:15:34)
+    at async file:///Users/amitpareek/Documents/pareekspace/Cosmic%20Dive/tasks/UI-01/focused.mjs:32:74 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [ true, true, true, true ],
+  expected: [ false, false, false, false ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.15.1

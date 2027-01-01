@@ -1,0 +1,4 @@
+manifest 27f85e966bb2ba884d10e266cbcde40ed23d29ca66c799e11eeb6b76b7e99b33 714
+changed ['.gitignore', 'AGENTS.md', 'ARCHITECTURE.md', 'DATA-LICENSES.md', 'EXPLORER.md', 'README.md', 'public/coverage.html', 'public/explorer.css', 'public/explorer.js', 'public/index.html', 'public/verify-clock.js', 'public/verify-earth-playback.js', 'public/verify-tools.js']
+candidate 714 mismatch []
+SS-09 v2 public 326 files, all hashes right

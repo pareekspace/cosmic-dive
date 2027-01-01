@@ -1,0 +1,4 @@
+gap-field-overwritten | clock 2x | FAIL Playback wrote into the field: 2027-03-20 4200
+gap-leaving-ignored | clock 2x | FAIL Typed date: Loading 20 Mar 2027…
+gap-never-at-once | clock 2x | FAIL Calendar moved only the field: JPL HORIZONS  /  23 MAR 2027 00:58:50 UTC
+gap-pause-toggles | clock 2x | FAIL Pause after typing: Pause JPL HORIZONS  /  22 MAR 2027 01:03:50 UTC

@@ -1,0 +1,1 @@
+FAIL 7cd92eaa. On Chrome 159, pages.mjs against the pristine verify-weeks page confirmed Mercury picked but an empty distance string (browser/weeks.txt). CSS visibility hides innerText. The full suite was held.

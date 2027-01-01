@@ -1,0 +1,5 @@
+w-text-rhea-s0 | weeks 2x | FAIL Mercury was not picked
+w-text-rhea-s6 | weeks 2x | FAIL Mercury was not picked
+w-text-jupiter-s0 | weeks 2x | FAIL Mercury was not picked
+w-text-jupiter-s6 | weeks 2x | FAIL Mercury was not picked
+w-text-triton-bad | weeks 2x | FAIL Mercury was not picked

@@ -1,0 +1,5 @@
+p-count-twice | weeks 2x | FAIL Mercury was not picked
+p-light-reference-still | weeks 2x | FAIL Mercury was not picked
+p-rotation-reference-still | weeks 2x | FAIL Mercury was not picked
+p-text-reference-last-week | weeks 2x | FAIL Mercury was not picked
+p-trail-reference-day0 | weeks 2x | FAIL Mercury was not picked

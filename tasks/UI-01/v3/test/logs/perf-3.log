@@ -1,0 +1,11 @@
+run 3 Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 1280x800 at 2x, GPU timer true
+flights: 2257 frames, 1399 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 33.40 | script ms p50 0.40 p95 0.90 max 2.20 | GPU ms n 1399 p50 0.96 p95 1.24 max 4.80
+drag and zoom, Earth: 649 frames, 649 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 16.80 | script ms p50 0.50 p95 0.90 max 1.30 | GPU ms n 648 p50 1.15 p95 2.42 max 3.32
+drag and zoom, Saturn: 649 frames, 649 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 16.80 | script ms p50 0.60 p95 0.90 max 2.10 | GPU ms n 649 p50 1.16 p95 2.53 max 4.41
+drag and zoom, stars: 649 frames, 649 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 16.80 | script ms p50 0.70 p95 1.10 max 1.30 | GPU ms n 649 p50 0.97 p95 2.60 max 4.01
+playback x600, Saturn, with drag: 649 frames, 649 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 16.80 | script ms p50 1.00 p95 1.50 max 3.10 | GPU ms n 649 p50 0.89 p95 2.38 max 4.66
+playback x86400 across seams, Saturn: 990 frames, 990 drawn | interval ms p50 16.70 p95 16.80 p99 16.80 max 16.80 | script ms p50 1.20 p95 1.50 max 3.90 | GPU ms n 990 p50 1.76 p95 3.21 max 6.46
+played 2026-12-29 01:48:09 to 2027-01-14 13:47:09
+JS heap bytes 45109943
+process memory, MiB (recorded, no limit) {"browser":222,"gpu-process":188,"utility":101,"renderer":717}
+checks 21 RESULT PASS

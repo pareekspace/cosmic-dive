@@ -1,0 +1,189 @@
+      97 /private/tmp/ui01-test.SnHmVo/list
+     194 /Users/amitpareek/Documents/pareekspace/Cosmic Dive/tasks/UI-01/v3/test/fault-jobs.txt
+     291 total
+begin Fri Jan  1 14:56:36 IST 2027 /private/tmp/ui01-test.SnHmVo
+faults-bm exit 0 14 s
+faults-bk exit 0 103 s
+stress-play exit 0 126 s
+faults-bl exit 0 135 s
+stress-hour exit 0 176 s
+faults-bj exit 0 267 s
+faults-be exit 0 56 s
+faults-bi exit 0 282 s
+faults-bg exit 0 252 s
+faults-bh exit 0 274 s
+drops exit 0 407 s
+faults-bf exit 0 244 s
+faults-bd exit 0 152 s
+faults-bc exit 0 104 s
+faults-bb exit 0 129 s
+faults-ba exit 0 122 s
+faults-ay exit 0 135 s
+faults-az exit 0 155 s
+faults-ax exit 0 136 s
+faults-aw exit 0 161 s
+faults-av exit 0 143 s
+faults-au exit 0 151 s
+faults-at exit 0 120 s
+faults-as exit 0 141 s
+faults-ar exit 0 128 s
+faults-an exit 0 103 s
+faults-am exit 0 89 s
+faults-ap exit 0 135 s
+faults-aq exit 0 153 s
+faults-ah exit 0 18 s
+faults-ao exit 0 152 s
+faults-ai exit 0 38 s
+faults-af exit 0 23 s
+faults-ae exit 0 18 s
+faults-ag exit 0 30 s
+faults-al exit 0 100 s
+faults-aj exit 0 67 s
+faults-ad exit 0 20 s
+faults-ac exit 0 16 s
+faults-ak exit 0 92 s
+faults-aa exit 0 21 s
+faults-ab exit 0 42 s
+offline exit 0 34 s
+stress-navigation exit 0 37 s
+stress-data exit 0 49 s
+stress-scale exit 0 66 s
+slow-20 exit 0 35 s
+stress-moons exit 0 61 s
+keyboard exit 0 3 s
+slow-50 exit 0 18 s
+edges exit 0 7 s
+slow-10 exit 0 62 s
+note exit 0 16 s
+interaction exit 0 22 s
+dock exit 0 127 s
+page-earth-playback-1x exit 0 23 s
+slow-5 exit 0 118 s
+page-clock exit 0 22 s
+page-weeks exit 0 51 s
+page-satellites exit 0 16 s
+controls exit 0 71 s
+page-earth exit 0 3 s
+page-ephemeris exit 0 8 s
+page-earth-playback exit 0 31 s
+page-mars exit 0 3 s
+page-planets exit 0 5 s
+page-sun exit 0 3 s
+page-satellites-playback exit 0 23 s
+page-sky exit 0 4 s
+page-playback exit 0 4 s
+page-planets-playback exit 0 4 s
+page-orientation exit 0 17 s
+http exit 0 7 s
+shots exit 0 110 s
+messages exit 0 24 s
+page-orientation-playback exit 0 35 s
+page-loading exit 0 90 s
+viewer exit 0 46 s
+behind-599-47 exit 0 22 s
+moonpick-599-47 exit 0 28 s
+moonpick-699-47 exit 0 29 s
+behind-699-47 exit 0 23 s
+route exit 0 59 s
+late-mobile exit 0 49 s
+behind-899-47 exit 0 10 s
+behind-799-47 exit 0 22 s
+moonpick-799-47 exit 0 31 s
+moonpick-899-47 exit 0 29 s
+behind-599-90 exit 0 23 s
+moonpick-599-90 exit 0 29 s
+behind-699-90 exit 0 23 s
+moonpick-699-90 exit 0 30 s
+behind-899-90 exit 0 11 s
+moonpick-799-90 exit 0 30 s
+behind-799-90 exit 0 22 s
+moonpick-899-90 exit 0 29 s
+occlusion exit 0 47 s
+budget exit 0 62 s
+page-budget exit 0 58 s
+perf-1 exit 0 114 s
+perf-2 exit 0 114 s
+perf-3 exit 0 114 s
+end Fri Jan  1 15:29:23 IST 2027
+manifest 27f85e966bb2ba884d10e266cbcde40ed23d29ca66c799e11eeb6b76b7e99b33 714
+changed ['.gitignore', 'AGENTS.md', 'ARCHITECTURE.md', 'DATA-LICENSES.md', 'EXPLORER.md', 'README.md', 'public/coverage.html', 'public/explorer.css', 'public/explorer.js', 'public/index.html', 'public/verify-clock.js', 'public/verify-earth-playback.js', 'public/verify-tools.js']
+candidate 714 mismatch []
+nonzero exits:
+missing jobs: 0; fault results      194 of      194
+startup:
+alone port 18992: 80 of 80 started, 0 failed; 0 loads lost a connection, 0 files {}; slowest start 823 ms []
+concurrent port 18992: 120 of 120 started, 0 failed; 6 loads lost a connection, 10 files {"maps/8k_stars_milky_way.jpg":2,"dr4/points#.txt":3,"maps/2k_neptune.jpg":1,"maps/neutral.png":1,"maps/2k_saturn.jpg":1,"maps/2k_uranus.jpg":1,"maps/2k_moon.jpg":1}; slowest start 1494 ms []
+concurrent port 18992: 120 of 120 started, 0 failed; 14 loads lost a connection, 19 files {"maps/2k_uranus.jpg":4,"maps/8k_earth_daymap.jpg":1,"maps/2k_moon.jpg":2,"maps/2k_earth_clouds.jpg":2,"dr4/points#.txt":2,"maps/2k_jupiter.jpg":1,"maps/2k_saturn.jpg":1,"maps/rings.png":1,"maps/8k_stars_milky_way.jpg":1,"maps/neutral.png":3,"maps/2k_earth_nightmap.jpg":1}; slowest start 1203 ms []
+concurrent port 18992: 120 of 120 started, 0 failed; 23 loads lost a connection, 32 files {"maps/2k_moon.jpg":2,"maps/8k_stars_milky_way.jpg":3,"maps/2k_neptune.jpg":5,"maps/neutral.png":4,"maps/2k_saturn.jpg":3,"maps/2k_uranus.jpg":5,"dr4/points#.txt":3,"maps/2k_earth_nightmap.jpg":3,"maps/2k_earth_clouds.jpg":1,"maps/2k_jupiter.jpg":2,"load.js":1}; slowest start 1398 ms []
+/Users/amitpareek/Documents/pareekspace/Cosmic Dive/tasks/UI-01/v3/test/logs/offline.log:raw exit 0
+/Users/amitpareek/Documents/pareekspace/Cosmic Dive/tasks/UI-01/v3/test/logs/offline.log:engine exit 0
+/Users/amitpareek/Documents/pareekspace/Cosmic Dive/tasks/UI-01/v3/test/logs/offline.log:check_sample exit 0
+==> /Users/amitpareek/Documents/pareekspace/Cosmic Dive/tasks/UI-01/v3/test/rebuild.txt <==
+15 files identical of 15
+
+==> /Users/amitpareek/Documents/pareekspace/Cosmic Dive/tasks/UI-01/v3/test/raw.txt <==
+checks 316673 all PASS
+
+==> /Users/amitpareek/Documents/pareekspace/Cosmic Dive/tasks/UI-01/v3/test/engine.txt <==
+checks 23109 all PASS
+slow connections:
+PASS 10 Mbit/s: started after 14.7 s  catalog without message
+PASS 10 Mbit/s: started after 14.5 s  catalog without message
+PASS 10 Mbit/s: started after 14.7 s  catalog without message
+PASS 20 Mbit/s: started after 7.6 s  catalog without message
+PASS 20 Mbit/s: started after 7.6 s  catalog without message
+PASS 20 Mbit/s: started after 7.9 s  catalog without message
+PASS 5 Mbit/s: started after 28.8 s  catalog without message
+PASS 5 Mbit/s: started after 28.9 s  catalog without message
+PASS 5 Mbit/s: started after 29.0 s  catalog without message
+PASS 50 Mbit/s: started after 3.5 s  catalog without message
+PASS 50 Mbit/s: started after 3.4 s  catalog without message
+PASS 50 Mbit/s: started after 3.5 s  catalog without message
+performance:
+run 1 Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 1280x800 at 2x, GPU timer true
+flights: 2259 frames, 1400 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 16.80 | script ms p50 0.50 p95 1.10 max 2.90 | GPU ms n 1400 p50 0.97 p95 1.77 max 6.12
+drag and zoom, Earth: 649 frames, 649 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 16.80 | script ms p50 0.60 p95 1.00 max 1.30 | GPU ms n 648 p50 1.13 p95 2.45 max 3.49
+drag and zoom, Saturn: 649 frames, 649 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 16.80 | script ms p50 0.80 p95 1.10 max 2.30 | GPU ms n 649 p50 0.94 p95 2.51 max 5.03
+drag and zoom, stars: 649 frames, 649 drawn | interval ms p50 16.70 p95 16.80 p99 16.80 max 16.80 | script ms p50 0.60 p95 1.00 max 1.30 | GPU ms n 649 p50 0.94 p95 2.74 max 6.25
+playback x600, Saturn, with drag: 649 frames, 649 drawn | interval ms p50 16.70 p95 16.80 p99 16.80 max 16.80 | script ms p50 1.00 p95 1.40 max 4.30 | GPU ms n 649 p50 0.94 p95 2.12 max 4.58
+playback x86400 across seams, Saturn: 990 frames, 990 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 16.80 | script ms p50 1.00 p95 1.40 max 2.80 | GPU ms n 990 p50 1.69 p95 3.00 max 6.63
+played 2026-12-29 01:48:09 to 2027-01-14 13:47:17
+JS heap bytes 42796889
+process memory, MiB (recorded, no limit) {"browser":222,"gpu-process":185,"utility":104,"renderer":567}
+checks 21 RESULT PASS
+run 2 Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 1280x800 at 2x, GPU timer true
+flights: 2257 frames, 1399 drawn | interval ms p50 16.70 p95 16.80 p99 16.80 max 33.30 | script ms p50 0.50 p95 1.10 max 3.50 | GPU ms n 1399 p50 0.97 p95 1.91 max 4.27
+drag and zoom, Earth: 649 frames, 649 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 16.80 | script ms p50 0.70 p95 1.20 max 1.50 | GPU ms n 648 p50 1.16 p95 3.12 max 4.76
+drag and zoom, Saturn: 649 frames, 649 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 16.80 | script ms p50 0.80 p95 1.10 max 3.30 | GPU ms n 649 p50 1.49 p95 3.19 max 6.38
+drag and zoom, stars: 649 frames, 649 drawn | interval ms p50 16.70 p95 16.80 p99 16.80 max 16.80 | script ms p50 0.60 p95 0.80 max 1.30 | GPU ms n 649 p50 1.75 p95 4.27 max 8.23
+playback x600, Saturn, with drag: 649 frames, 649 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 16.80 | script ms p50 0.90 p95 1.20 max 4.20 | GPU ms n 649 p50 1.27 p95 3.11 max 5.95
+playback x86400 across seams, Saturn: 990 frames, 990 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 16.80 | script ms p50 1.00 p95 1.30 max 2.70 | GPU ms n 990 p50 3.41 p95 5.83 max 8.05
+played 2026-12-29 01:48:09 to 2027-01-14 13:47:09
+JS heap bytes 38857743
+process memory, MiB (recorded, no limit) {"browser":225,"gpu-process":186,"utility":102,"renderer":712}
+checks 21 RESULT PASS
+run 3 Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 1280x800 at 2x, GPU timer true
+flights: 2257 frames, 1399 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 33.40 | script ms p50 0.40 p95 0.90 max 2.20 | GPU ms n 1399 p50 0.96 p95 1.24 max 4.80
+drag and zoom, Earth: 649 frames, 649 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 16.80 | script ms p50 0.50 p95 0.90 max 1.30 | GPU ms n 648 p50 1.15 p95 2.42 max 3.32
+drag and zoom, Saturn: 649 frames, 649 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 16.80 | script ms p50 0.60 p95 0.90 max 2.10 | GPU ms n 649 p50 1.16 p95 2.53 max 4.41
+drag and zoom, stars: 649 frames, 649 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 16.80 | script ms p50 0.70 p95 1.10 max 1.30 | GPU ms n 649 p50 0.97 p95 2.60 max 4.01
+playback x600, Saturn, with drag: 649 frames, 649 drawn | interval ms p50 16.70 p95 16.70 p99 16.80 max 16.80 | script ms p50 1.00 p95 1.50 max 3.10 | GPU ms n 649 p50 0.89 p95 2.38 max 4.66
+playback x86400 across seams, Saturn: 990 frames, 990 drawn | interval ms p50 16.70 p95 16.80 p99 16.80 max 16.80 | script ms p50 1.20 p95 1.50 max 3.90 | GPU ms n 990 p50 1.76 p95 3.21 max 6.46
+played 2026-12-29 01:48:09 to 2027-01-14 13:47:09
+JS heap bytes 45109943
+process memory, MiB (recorded, no limit) {"browser":222,"gpu-process":188,"utility":101,"renderer":717}
+checks 21 RESULT PASS
+round 1: heap 22.851 MB, nodes 557, listeners 117, GPU objects made 19, freed 0
+round 2: heap 22.887 MB, nodes 560, listeners 117, GPU objects made 19, freed 0
+round 3: heap 22.883 MB, nodes 557, listeners 117, GPU objects made 19, freed 0
+round 4: heap 22.876 MB, nodes 557, listeners 117, GPU objects made 19, freed 0
+round 5: heap 22.892 MB, nodes 557, listeners 117, GPU objects made 19, freed 0
+round 6: heap 22.914 MB, nodes 557, listeners 117, GPU objects made 19, freed 0
+round 7: heap 22.945 MB, nodes 560, listeners 117, GPU objects made 19, freed 0
+round 8: heap 22.917 MB, nodes 557, listeners 117, GPU objects made 19, freed 0
+round 9: heap 22.940 MB, nodes 557, listeners 117, GPU objects made 19, freed 0
+round 10: heap 22.901 MB, nodes 554, listeners 117, GPU objects made 19, freed 0
+second to last round: heap 0.014 MB, nodes -6, listeners 0, GPU objects 0 (recorded, no limit)
+checks 293 RESULT PASS
+faults undetected or timed out:
+failures outside faults:

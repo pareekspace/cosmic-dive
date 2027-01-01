@@ -470,7 +470,7 @@ async function start(){
   yaw=aimYaw+Math.atan2(Math.sin(yaw-aimYaw),Math.cos(yaw-aimYaw));
   $('gaia').checked=true;update();
  }
- async function pickStar(x,y){
+ function pickStar(x,y){
   if(!catalog||!frame)return;
   const {points}=catalog,{origin,right,up,forward,focal}=frame;let best=(10*frame.ratio)**2,n=-1;
   for(let i=0;i<points.length;i+=5){
@@ -479,7 +479,7 @@ async function start(){
    const d=(origin[0]+focal*dot(right)/z-x)**2+(origin[1]+focal*dot(up)/z-y)**2;
    if(d<best){best=d;n=i/5}
   }
-  if(n>=0)aimStar(n)
+  if(n>=0)return ()=>aimStar(n)
  }
  $('gaia').onchange=async()=>{
   closeMenus();
@@ -501,8 +501,29 @@ async function start(){
  $('system').onclick=()=>go(sun,true);
  $('plus').onclick=()=>zoom(1.45);$('minus').onclick=()=>zoom(1/1.45);
  $('fullscreen').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{const text='Use your browser’s fullscreen command';say('other',text);setTimeout(()=>unsay(text),2500)}};
- const pointers=new Map();let moved=false;
- canvas.onpointerdown=e=>{closeMenus();canvas.setPointerCapture(e.pointerId);pointers.set(e.pointerId,[e.clientX,e.clientY]);moved=pointers.size>1};
+ function toggleControls(){
+  closeMenus();
+  $('viewHint').hidden=true;
+  document.body.classList.toggle('clean');
+ }
+ // A second tap must work even over Earth, where a single tap opens a dialog.
+ // Pick against the displayed frame immediately and defer only the touch action.
+ const pointers=new Map();let moved=false,pendingTap=null,secondTap=false;
+ function cancelTap(){
+  clearTimeout(pendingTap?.timer);
+  pendingTap=null;
+  secondTap=false;
+ }
+ document.addEventListener('pointerdown',e=>{
+  const first=pendingTap;
+  cancelTap();
+  secondTap=!!first&&e.target===canvas&&e.pointerType==='touch'&&
+   Math.hypot(e.clientX-first.x,e.clientY-first.y)<=30;
+ },true);
+ canvas.onpointerdown=e=>{
+  closeMenus();canvas.setPointerCapture(e.pointerId);
+  pointers.set(e.pointerId,[e.clientX,e.clientY]);moved=pointers.size>1;
+ };
  canvas.onpointermove=e=>{
   if(!pointers.has(e.pointerId))return;
   const [x,y]=pointers.get(e.pointerId),dx=e.clientX-x,dy=e.clientY-y;
@@ -512,15 +533,19 @@ async function start(){
   if(old)zoom(sep()/old);
   else{aimYaw-=dx*.005;aimPitch=clamp(aimPitch+dy*.005,-1.56,1.56);dirty=true}
  };
- canvas.onpointercancel=e=>pointers.delete(e.pointerId);
+ canvas.onpointercancel=e=>{pointers.delete(e.pointerId);cancelTap()};
  canvas.onpointerup=e=>{
-  pointers.delete(e.pointerId);if(moved||!frame)return;
+  const tracked=pointers.delete(e.pointerId);
+  if(moved||!frame||(e.pointerType==='touch'&&!tracked))return;
+  if(e.pointerType==='touch'&&secondTap){cancelTap();toggleControls();return}
   const x=e.clientX*frame.ratio,y=frame.height-e.clientY*frame.ratio;
   const hit=[...frame.objects].reverse().find(o=>!filtered(o.body)&&o.unobscured!==false&&(!moons.includes(o.body)||o.enhanced||o.radius>=.45)&&Math.hypot(x-o.x,y-o.y)<=Math.max(o.enhanced?9*frame.ratio:10,o.radius));
-  if(hit){if(hit.body===target&&!overview&&!skyMode)showInfo();else go(hit.body)}
-  else if($('gaia').checked)pickStar(x,y);
+  const select=hit ? (hit.body===target&&!overview&&!skyMode ? showInfo : ()=>go(hit.body))
+   : $('gaia').checked ? pickStar(x,y) : null;
+  if(e.pointerType!=='touch'){select?.();return}
+  pendingTap={x:e.clientX,y:e.clientY,timer:setTimeout(()=>{pendingTap=null;select?.()},320)};
  };
- canvas.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-clamp(e.deltaY,-130,130)*.0025))},{passive:false});
+ canvas.addEventListener('wheel',e=>{cancelTap();e.preventDefault();zoom(Math.exp(-clamp(e.deltaY,-130,130)*.0025))},{passive:false});
  function show(html){$('content').innerHTML=html;$('modal').showModal()}
  $('close').onclick=()=>$('modal').close();
  $('modal').onclick=e=>{if(e.target===$('modal'))$('modal').close()};
@@ -571,7 +596,7 @@ async function start(){
    '<p>'+(overview?'Surfaces and atmospheres are illustrative. The eight planets and the Moon turn by adopted rotation models; for Venus and the giant planets map longitude is illustrative. '+turning+' turn too, but their plain neutral surfaces show no real features. The '+still+' are shown without rotation.':'Surface, orientation and atmosphere are illustrative.')+' Not live imagery.</p><a href="horizons.json">Snapshot & query URLs ↗</a>');
  }
  $('details').onclick=()=>showInfo().catch(alertError);
- $('sources').onclick=()=>show(`<h2>About Cosmic Dive</h2><p>Drag to orbit, pinch or scroll to zoom. Use arrows, +/−, H for Earth, O for overview, N for nearby stars, R to refocus, F for fullscreen and / to search.</p>
+ $('sources').onclick=()=>show(`<h2>About Cosmic Dive</h2><p>Press C or double-tap the scene to toggle controls. Drag to orbit, pinch or scroll to zoom. Use arrows, +/−, H for Earth, O for overview, N for nearby stars, R to refocus, F for fullscreen and / to search.</p>
  <p><a href="ephemeris/manifest.json">NASA/JPL Horizons</a>, ${COVERAGE}, in weekly files. Geometric positions of the eight planets, Earth’s Moon, Phobos, Deimos, and moons of ${moonList} (one shared clock; illustrative lunar texture on Phobos and Deimos, plain neutral surfaces on the outer planets’ moons). The moons are a selection, not a complete list; camera flights are illustrative, not trajectories.</p>
  <p>Enhanced visibility adds marker rings to small moons. True scale removes these rings. Neither setting changes physical radii or positions. In Layers you can hide a system’s moon labels, markers, trails and destinations. Physical disks remain visible. Search for a moon to restore its system.</p>
  <p>Clock: TDB. UTC is TDB − ${TDB_UTC} s and assumes no new leap second.</p>
@@ -593,6 +618,7 @@ async function start(){
  }
  search.oninput=list;search.onfocus=list;
  document.addEventListener('keydown',e=>{
+  cancelTap();
   if($('modal').open)return;
   if(e.key==='Escape'){closeMenus();return}
   if(document.activeElement===search){
@@ -603,7 +629,11 @@ async function start(){
   }
   if(e.target.matches?.('input,select'))return;
   if(e.metaKey||e.ctrlKey||e.altKey)return;
-  const action={'/':()=>search.focus(),n:()=>visit(),r:()=>$('focus').click(),h:()=>$('home').click(),o:()=>$('system').click(),f:()=>$('fullscreen').click(),'+':()=>zoom(1.25),'=':()=>zoom(1.25),'-':()=>zoom(.8),arrowleft:()=>aimYaw-=.15,arrowright:()=>aimYaw+=.15,arrowup:()=>aimPitch=Math.min(1.56,aimPitch+.12),arrowdown:()=>aimPitch=Math.max(-1.56,aimPitch-.12)}[e.key.toLowerCase()];
+  if(e.key.toLowerCase()==='c'){
+   if(!e.repeat)toggleControls();
+   return;
+  }
+  const action={'/':()=>{if(document.body.classList.contains('clean'))toggleControls();search.focus()},n:()=>visit(),r:()=>$('focus').click(),h:()=>$('home').click(),o:()=>$('system').click(),f:()=>$('fullscreen').click(),'+':()=>zoom(1.25),'=':()=>zoom(1.25),'-':()=>zoom(.8),arrowleft:()=>aimYaw-=.15,arrowright:()=>aimYaw+=.15,arrowup:()=>aimPitch=Math.min(1.56,aimPitch+.12),arrowdown:()=>aimPitch=Math.max(-1.56,aimPitch-.12)}[e.key.toLowerCase()];
   if(action){e.preventDefault();action();dirty=true}
  });
  window.onresize=()=>{centerDock();if(framed&&!overview&&!skyMode)desired=range(target);dirty=true};
@@ -617,6 +647,10 @@ async function start(){
   for(const b of users)b.nav.firstChild.style.backgroundImage=`url(${url}#${file})`;
   if(!users.length)URL.revokeObjectURL(url);
  }));
+ if(document.body.classList.contains('clean')){
+  $('viewHint').hidden=false;
+  setTimeout(()=>{$('viewHint').hidden=true},6000);
+ }
  unsay(CATALOG);say('start','');earth.nav.scrollIntoView({block:"nearest",inline:"center"});requestAnimationFrame(animate);
 }
 start().catch(e=>alertError(e,true));

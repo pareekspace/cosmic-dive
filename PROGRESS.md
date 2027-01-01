@@ -6,6 +6,8 @@
 
 ## Next tasks
 
+- [UI-01](tasks/UI-01/README.md) v3 27f85e96, 2027-01-01, local only. Clean View starts with controls hidden. C or double-tap restores them, including scale and accuracy notes. Scene labels remain. [Automated checks](tasks/UI-01/v3/test/README.md) passed all 102 jobs and focused Chrome checks. Reviewer confirmed results. BLOCKED pending Safari, physical phone and owner walkthrough. No publication of UI-01.
+
 - **Open visual and device gates, all tasks:** owner walkthrough, physical phone and Safari were never done; accepted as open at the
   Milestone 1 sign-off. [Checklist](tasks/SS-09/WALKTHROUGH.md).
 - **SS-07, accepted by Amit as limitations, 2026-12-31:** slow connections could fail to start (fixed in SS-08); a click on a filtered moon's disk can select a star behind it; "no marker rings" shows while label dots remain;

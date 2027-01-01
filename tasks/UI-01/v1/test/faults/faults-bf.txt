@@ -1,0 +1,5 @@
+new-stale-live | weeks 2x | FAIL Mercury was not picked
+new-label-599-w6 | weeks 2x | FAIL Mercury was not picked
+new-pick-599-w6 | weeks 2x | FAIL Mercury was not picked
+new-behind-599-w6 | weeks 2x | FAIL Mercury was not picked
+new-label-699-w6 | weeks 2x | FAIL Mercury was not picked

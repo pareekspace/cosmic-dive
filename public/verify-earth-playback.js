@@ -163,6 +163,8 @@ async function layout(){
   w=frame.contentWindow;d=w.document;
   for(let i=0;!w.nextFrame&&i<300;i++)await new Promise(r=>setTimeout(r,50));
   check(w.nextFrame,'Layout startup');
+  if(d.body.classList.contains('clean'))d.dispatchEvent(new w.KeyboardEvent('keydown',{key:'c'}));
+  check(!d.body.classList.contains('clean'),'Layout controls visible');
   gl=d.getElementById('space').getContext('webgl2');
   tick();
  }

@@ -1,0 +1,5 @@
+w-trail-neptune-s6 | weeks 2x | FAIL trail of Triton at 7599000 s, point 0: 452.7,343.4, expected 542.4743184282856,289.9713345286373
+w-trail-last-bad | weeks 2x | FAIL trail of Oberon at 3911400 s, point 144: 645.4,524.1, expected 644.6280042159376,524.6197983038227
+w-trail-swap-bad | weeks 2x | FAIL trail of Triton at 7599000 s, point 0: 1536.9,-199.8, expected 542.4743184282856,289.9713345286373
+w-arc-mercury-s0 | weeks 2x | FAIL arc of Mercury at 3911400 s, point 0: -2331.2,30497.7, expected 133.00615381395568,244.7782302183527
+w-arc-mercury-s6 | weeks 2x | FAIL arc of Mercury at 7599000 s, point 0: -3707.8,-29870.9, expected 1321.7229754767561,175.90475947463375

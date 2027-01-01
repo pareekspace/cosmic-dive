@@ -1,0 +1,37 @@
+320x568 enhanced {"text":"Marker rings, not to scale","shown":true,"size":"10px","box":[98.53125,498,221.453125,509.5],"inside":true,"over":["date","previousDay","nextDay"],"rings":1}
+  touches boxes of date,previousDay,nextDay
+320x568 true {"text":"True scale, no marker rings","shown":true,"size":"10px","box":[94.5625,498,225.421875,509.5],"inside":true,"over":["date","previousDay","nextDay"],"rings":0}
+  touches boxes of date,previousDay,nextDay
+360x640 enhanced {"text":"Marker rings, not to scale","shown":true,"size":"10px","box":[118.5390625,526,241.4609375,537.5],"inside":true,"over":["date"],"rings":1}
+  touches boxes of date
+360x640 true {"text":"True scale, no marker rings","shown":true,"size":"10px","box":[114.5703125,526,245.4296875,537.5],"inside":true,"over":["date"],"rings":0}
+  touches boxes of date
+375x812 enhanced {"text":"Marker rings, not to scale","shown":true,"size":"10px","box":[126.0390625,650,248.9609375,661.5],"inside":true,"over":["date"],"rings":1}
+  touches boxes of date
+375x812 true {"text":"True scale, no marker rings","shown":true,"size":"10px","box":[122.0703125,650,252.9296875,661.5],"inside":true,"over":["date"],"rings":0}
+  touches boxes of date
+567x698 enhanced {"text":"Marker rings, not to scale","shown":true,"size":"10px","box":[222.0390625,536,344.9609375,547.5],"inside":true,"over":["date"],"rings":1}
+  touches boxes of date
+567x698 true {"text":"True scale, no marker rings","shown":true,"size":"10px","box":[218.0703125,536,348.9296875,547.5],"inside":true,"over":["date"],"rings":0}
+  touches boxes of date
+667x375 enhanced {"text":"Marker rings, not to scale","shown":true,"size":"10px","box":[272.0390625,305,394.9609375,316.5],"inside":true,"over":["previousDay","elapsed"],"rings":1}
+  touches boxes of previousDay,elapsed
+667x375 true {"text":"True scale, no marker rings","shown":true,"size":"10px","box":[268.0703125,305,398.9296875,316.5],"inside":true,"over":["previousDay","elapsed"],"rings":0}
+  touches boxes of previousDay,elapsed
+800x360 enhanced {"text":"Marker rings, not to scale","shown":true,"size":"10px","box":[338.5390625,290,461.4609375,301.5],"inside":true,"over":["elapsed"],"rings":1}
+  touches boxes of elapsed
+800x360 true {"text":"True scale, no marker rings","shown":true,"size":"10px","box":[334.5703125,290,465.4296875,301.5],"inside":true,"over":["elapsed"],"rings":0}
+  touches boxes of elapsed
+1024x768 enhanced {"text":"Marker rings, not to scale","shown":true,"size":"10px","box":[450.5390625,604,573.4609375,615.5],"inside":true,"over":["elapsed"],"rings":1}
+  touches boxes of elapsed
+1024x768 true {"text":"True scale, no marker rings","shown":true,"size":"10px","box":[446.5703125,604,577.4296875,615.5],"inside":true,"over":["elapsed"],"rings":0}
+  touches boxes of elapsed
+1440x900 enhanced {"text":"Marker rings, not to scale","shown":true,"size":"10px","box":[658.5390625,696,781.4609375,707.5],"inside":true,"over":["elapsed"],"rings":1}
+  touches boxes of elapsed
+1440x900 true {"text":"True scale, no marker rings","shown":true,"size":"10px","box":[654.5703125,696,785.4296875,707.5],"inside":true,"over":["elapsed"],"rings":0}
+  touches boxes of elapsed
+contrast over white ["252.1 km","rgba(6, 19, 33, 0.9)",14.57]
+contrast over white ["Saturn","rgba(6, 19, 33, 0.9)",14.57]
+contrast over white ["Marker rings, not to scale","rgba(9, 17, 29, 0.8)",7.19]
+console []
+checks 36 RESULT PASS

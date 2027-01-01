@@ -1,0 +1,8 @@
+http://127.0.0.1:8765/verify-weeks.html · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 dpr 2 · 1.4 s
+Running…
+FAIL Mercury was not picked
+Error: Mercury was not picked
+    at check (http://127.0.0.1:18770/verify-tools.js?v=week1:7:48)
+    at details (http://127.0.0.1:18770/verify-weeks.js:124:3)
+    at run (http://127.0.0.1:18770/verify-weeks.js:200:23)
+--- console ["error Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:18770/favicon.ico","error Error: Mercury was not picked\n    at check (http://127.0.0.1:18770/verify-tools.js?v=week1:7:48)\n    at details (http://127.0.0.1:18770/verify-weeks.js:124:3)\n    at run (http://127.0.0.1:18770/verify-weeks.js:200:23)"] http>=400 [[404,"http://127.0.0.1:18770/favicon.ico"]]

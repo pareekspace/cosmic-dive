@@ -78,6 +78,11 @@ export const edits={
 // The explorer's clock in a test frame. Times are TDB seconds from the start of coverage.
 export function clockIn(w,tick){
  const d=w.document,$=id=>d.getElementById(id),fire=(id,type)=>$(id).dispatchEvent(new w.Event(type));
+ // Render the controls for text and layout checks. Loading tests also attach before startup.
+ if(w.nextFrame&&d.body.classList.contains('clean')){
+  d.dispatchEvent(new w.KeyboardEvent('keydown',{key:'c'}));
+  check(!d.body.classList.contains('clean'),'Clock controls visible');
+ }
  const now=()=>dayFrom($('date').value)*DAY+ +$('elapsed').value;
  const shown=(t,where)=>{
   const day=dayOf(t,DURATION);

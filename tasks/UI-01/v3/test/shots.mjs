@@ -1,0 +1,10 @@
+// node shots.mjs <temp> <out>: real explorer on chosen dates.
+import {writeFileSync} from 'node:fs';import {open} from './cdp.mjs';const [T,out]=process.argv.slice(2);
+const b=await open({scale:2,width:1280,height:800,dir:T});await b.send('Page.navigate',{url:'http://127.0.0.1:8765/'});for(let i=0;i<200&&!(await b.run("document.getElementById('status')?.hidden").catch(()=>false));i++)await b.sleep(60);
+const date=async(d,t)=>{await b.run(`{const e=document.getElementById('date');e.value='${d}';e.dispatchEvent(new Event('change'))}`);await b.sleep(900);await b.run(`{const e=document.getElementById('elapsed');e.value=${t};e.dispatchEvent(new Event('input'))}`);await b.sleep(400)};
+const find=async q=>{await b.run(`{const s=document.getElementById('search');s.value='${q}';s.dispatchEvent(new Event('input'));document.getElementById('results').firstElementChild.click()}`);await b.sleep(5300)};
+const shot=async n=>{writeFileSync(`${out}/${n}.jpg`,await b.shot());console.log(n,await b.run("document.getElementById('credit').textContent+' | '+document.getElementById('facts').innerText.replace(/\\s+/g,' ')+' | '+(document.getElementById('status').hidden?'':document.getElementById('status').textContent)"))};
+for(const [d,t] of [['2026-12-29',0],['2026-12-31',45366],['2027-02-14',43200],['2027-03-27',43200]]){await date(d,t);for(const q of ['Earth','Moon','Jupiter','Mimas'])if(q==='Earth'||d!=='2026-12-31'){await find(q);await shot(d+'-'+q.toLowerCase())}
+ await find('Saturn');for(let i=0;i<4;i++)await b.run("document.getElementById('minus').click()");await b.sleep(1300);await shot(d+'-saturn-system')}
+await find('Earth');await b.run("{const e=document.getElementById('date');e.value='2027-04-20';e.dispatchEvent(new Event('change'))}");await b.sleep(400);await shot('outside-coverage');await b.run("document.getElementById('details').click()");await b.sleep(300);await shot('inspector-earth-late');await b.run("document.getElementById('modal').close();document.getElementById('sources').click()");await b.sleep(300);await shot('sources');
+console.log(JSON.stringify(b.log.filter(l=>!/favicon/.test(l))));await b.close();process.exit(0);

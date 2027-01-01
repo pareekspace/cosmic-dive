@@ -1,0 +1,5 @@
+new-pick-799-w12 | weeks 2x | FAIL Mercury was not picked
+new-behind-799-w12 | weeks 2x | FAIL Mercury was not picked
+new-label-899-w12 | weeks 2x | FAIL Mercury was not picked
+new-pick-899-w12 | weeks 2x | FAIL Mercury was not picked
+new-behind-899-w12 | weeks 2x | FAIL Mercury was not picked

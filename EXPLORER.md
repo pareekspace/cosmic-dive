@@ -5,6 +5,10 @@ Serve the prebuilt [public directory](public/) with
 [open the explorer](http://127.0.0.1:8765/). No remote service or API key is
 needed at runtime. Use HTTP rather than opening the file directly.
 
+- Each load starts in Clean View. Press **C** or double-tap the scene on a
+  touchscreen to show or hide controls. **/** shows controls and focuses search.
+  Labels and status messages remain available. A single touch selects after a
+  brief pause to allow a second tap. Mouse clicks select immediately.
 - Drag or use arrows to orbit, pinch/scroll or use +/− for range, H for Earth,
   O for the planetary overview, N for nearby stars, R to refocus and F for browser fullscreen. Fullscreen needs
   a user gesture. Choose destinations in the scrollable dock, on labels,

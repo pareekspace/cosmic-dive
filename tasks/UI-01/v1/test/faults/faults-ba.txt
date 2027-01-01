@@ -1,0 +1,4 @@
+w-marker-801-s0 | weeks 2x | FAIL Mercury was not picked
+w-marker-801-s6 | weeks 2x | FAIL Mercury was not picked
+w-marker-titan-bad | weeks 2x | FAIL Mercury was not picked
+w-text-phobos-s0 | weeks 2x | FAIL Mercury was not picked

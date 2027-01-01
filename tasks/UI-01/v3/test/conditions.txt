@@ -1,0 +1,12 @@
+Fri Jan  1 14:56:47 IST 2027
+ProductName:		macOS
+ProductVersion:		27.3.1
+BuildVersion:		26C91
+v26.15.1
+159.0.8154.113
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23527523)	80%; AC attached; not charging present: true
+ lowpowermode         0
+Apple M5
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23527523)	80%; AC attached; not charging present: true

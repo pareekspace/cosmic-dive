@@ -1,0 +1,5 @@
+hermite | ephemeris 2x | FAIL Mercury all 5199073.5410559755 mm, RMS 2787649.915129533, limit 1
+arrival-late | ephemeris 2x | FAIL Playback moved while waiting
+arrival-late | clock 2x | FAIL Waiting, shorter frames: 2027-01-25 86394 23:59:54, expected 2419170
+data-reversed-io | ephemeris 2x | FAIL Io all 843486355412.15 mm, RMS 599209713875.0516, limit 837
+data-reversed-io | satellites 2x | FAIL Io knots are not the source values

@@ -1,0 +1,9 @@
+12 seams, 29 bodies: largest departure from the seam velocity over 1 s 574.98 mm
+64 seeks equal new engines; 64 returns identical; most weeks held 3 , bytes 3659664
+races: burst of five, away and back, failure and retry, seek during a wait, late file, old failure; most weeks held 3
+UTC against 94 Horizons rows: worst 0.001637 s; label from 7516869.184
+80 file faults refused by the hash (both digests, 40 faults)
+with recomputed hashes the content checks refuse {"truncated":"Incompatible file length","zero bytes":"Incompatible file length","8 more bytes":"Incompatible file length","other week":"Incompatible orientation of Mimas","html page":"Incompatible file length","last bit":"Incompatible positions of Nereid","Moon turns 1.2% fast":"Incompatible orientation of Moon","Io turns 0.2% fast":"Incompatible orientation of Io","Phobos and Deimos exchanged":"Incompatible positions of Phobos","Titania velocity 0.3% wrong":"Incompatible positions of Titania","Io quaternions reversed":"Incompatible orientation of Io","Mimas rotation of week 4":"Incompatible orientation of Mimas"}
+with recomputed hashes accepted (hash is the only guard): first bit; middle bit; Moon turns 1% fast; Phobos velocity 0.3% wrong; Phobos velocity 0.15% wrong; Io 0.1% too far; Io mirrored; reversed orbit of Moon; reversed orbit of Phobos; reversed orbit of Deimos; reversed orbit of Io; reversed orbit of Europa; reversed orbit of Ganymede; reversed orbit of Callisto; reversed orbit of Mimas; reversed orbit of Enceladus; reversed orbit of Tethys; reversed orbit of Dione; reversed orbit of Rhea; reversed orbit of Titan; reversed orbit of Iapetus; reversed orbit of Miranda; reversed orbit of Ariel; reversed orbit of Umbriel; reversed orbit of Titania; reversed orbit of Oberon; reversed orbit of Triton; reversed orbit of Nereid
+14 manifest faults refused; wrong solution behind a new pin refused 58 of 58
+checks 23109 all PASS

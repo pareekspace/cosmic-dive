@@ -1,0 +1,5 @@
+w-text-time-s6 | weeks 2x | FAIL Mercury was not picked
+w-credit-bad | weeks 2x | FAIL Mercury was not picked
+p-skip-body | weeks 2x | FAIL Mercury was not picked
+p-skip-marker | weeks 2x | FAIL Mercury was not picked
+p-skip-visit | weeks 2x | FAIL Mercury was not picked

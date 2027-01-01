@@ -1,0 +1,13 @@
+faults-bk exit 0 11 s
+faults-bl exit 0 12 s
+faults-bm exit 0 13 s
+faults-bj exit 0 9 s
+faults-bi exit 0 10 s
+faults-bh exit 0 9 s
+faults-bg exit 0 10 s
+faults-bf exit 0 9 s
+faults-be exit 0 9 s
+faults-bd exit 0 9 s
+faults-bc exit 0 10 s
+faults-bb exit 0 9 s
+confirm-weeks exit 0 3 s
